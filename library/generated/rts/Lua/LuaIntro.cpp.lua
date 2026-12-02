@@ -7,15 +7,15 @@
 
 ---@class Intro : Callins
 ---@see Callins
----@see [LuaIntro.cpp#L49-L52](https://github.com/beyond-all-reason/RecoilEngine/blob/e4d23ea108/rts/Lua/LuaIntro.cpp#L49-L52)
+---@see [LuaIntro.cpp#L49-L52](https://github.com/beyond-all-reason/RecoilEngine/blob/f13a6c300d/rts/Lua/LuaIntro.cpp#L49-L52)
 local Intro = {}
 
 ---Draws custom load screens.
 ---
----@see [LuaIntro.cpp#L305-L309](https://github.com/beyond-all-reason/RecoilEngine/blob/e4d23ea108/rts/Lua/LuaIntro.cpp#L305-L309)
+---@see [LuaIntro.cpp#L305-L309](https://github.com/beyond-all-reason/RecoilEngine/blob/f13a6c300d/rts/Lua/LuaIntro.cpp#L305-L309)
 function Intro:DrawLoadScreen() end
 
 ---@param message string
 ---@param replaceLastLine boolean
----@see [LuaIntro.cpp#L332-L336](https://github.com/beyond-all-reason/RecoilEngine/blob/e4d23ea108/rts/Lua/LuaIntro.cpp#L332-L336)
+---@see [LuaIntro.cpp#L332-L336](https://github.com/beyond-all-reason/RecoilEngine/blob/f13a6c300d/rts/Lua/LuaIntro.cpp#L332-L336)
 function Intro:LoadProgress(message, replaceLastLine) end
