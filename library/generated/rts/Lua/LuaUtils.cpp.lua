@@ -9,7 +9,7 @@
 ---@param minMinorVer integer? (Default: `0`)
 ---@param minCommits integer? (Default: `0`)
 ---@return boolean satisfiesMin `true` if the engine version is greater or equal to the specified version, otherwise `false`.
----@see [LuaUtils.cpp#L523-L529](https://github.com/beyond-all-reason/RecoilEngine/blob/f13a6c300d/rts/Lua/LuaUtils.cpp#L523-L529)
+---@see [LuaUtils.cpp#L523-L529](https://github.com/beyond-all-reason/RecoilEngine/blob/da0542217a/rts/Lua/LuaUtils.cpp#L523-L529)
 function Script.IsEngineMinVersion(minMajorVer, minMinorVer, minCommits) end
 
 ---Full command options object for reading from a `Command`.
@@ -26,7 +26,7 @@ function Script.IsEngineMinVersion(minMajorVer, minMinorVer, minCommits) end
 ---@field right boolean Right mouse key pressed.
 ---@field meta boolean Meta key (space) pressed.
 ---@field internal boolean
----@see [LuaUtils.cpp#L935-L950](https://github.com/beyond-all-reason/RecoilEngine/blob/f13a6c300d/rts/Lua/LuaUtils.cpp#L935-L950)
+---@see [LuaUtils.cpp#L935-L950](https://github.com/beyond-all-reason/RecoilEngine/blob/da0542217a/rts/Lua/LuaUtils.cpp#L935-L950)
 local CommandOptions = {}
 
 ---@alias CommandOptionBit
@@ -36,7 +36,7 @@ local CommandOptions = {}
 ---| 32 # Shift key.
 ---| 64 # Control key.
 ---| 128 # Alt key.
----@see [LuaUtils.cpp#L985-L993](https://github.com/beyond-all-reason/RecoilEngine/blob/f13a6c300d/rts/Lua/LuaUtils.cpp#L985-L993)
+---@see [LuaUtils.cpp#L985-L993](https://github.com/beyond-all-reason/RecoilEngine/blob/da0542217a/rts/Lua/LuaUtils.cpp#L985-L993)
 
 ---@alias CommandOptionName
 ---| "right" # Right mouse key.
@@ -44,19 +44,19 @@ local CommandOptions = {}
 ---| "ctrl" # Control key.
 ---| "shift" # Shift key.
 ---| "meta" # Meta key (space).
----@see [LuaUtils.cpp#L995-L1002](https://github.com/beyond-all-reason/RecoilEngine/blob/f13a6c300d/rts/Lua/LuaUtils.cpp#L995-L1002)
+---@see [LuaUtils.cpp#L995-L1002](https://github.com/beyond-all-reason/RecoilEngine/blob/da0542217a/rts/Lua/LuaUtils.cpp#L995-L1002)
 
 ---@alias CreateCommandOptions
 ---| CommandOptionName[] # An array of option names.
 ---| table<CommandOptionName, boolean> # A map of command names to booleans, considered held when `true`.
 ---| CommandOptionBit # A specific integer value for a command option.
 ---| integer # A bit mask combination of `CommandOptionBit` values. Pass `0` for no options.
----@see [LuaUtils.cpp#L1004-L1010](https://github.com/beyond-all-reason/RecoilEngine/blob/f13a6c300d/rts/Lua/LuaUtils.cpp#L1004-L1010)
+---@see [LuaUtils.cpp#L1004-L1010](https://github.com/beyond-all-reason/RecoilEngine/blob/da0542217a/rts/Lua/LuaUtils.cpp#L1004-L1010)
 
 ---@alias CreateCommandParams
 ---| number[] # An array of parameters.
 ---| number # A single parameter.
----@see [LuaUtils.cpp#L1103-L1107](https://github.com/beyond-all-reason/RecoilEngine/blob/f13a6c300d/rts/Lua/LuaUtils.cpp#L1103-L1107)
+---@see [LuaUtils.cpp#L1103-L1107](https://github.com/beyond-all-reason/RecoilEngine/blob/da0542217a/rts/Lua/LuaUtils.cpp#L1103-L1107)
 
 ---Used when assigning multiple commands at once.
 ---
@@ -66,7 +66,7 @@ local CommandOptions = {}
 ---@field [2] CreateCommandParams? Parameters for the given command.
 ---@field [3] CreateCommandOptions? Command options.
 ---@field [4] integer? Timeout.
----@see [LuaUtils.cpp#L1156-L1165](https://github.com/beyond-all-reason/RecoilEngine/blob/f13a6c300d/rts/Lua/LuaUtils.cpp#L1156-L1165)
+---@see [LuaUtils.cpp#L1156-L1165](https://github.com/beyond-all-reason/RecoilEngine/blob/da0542217a/rts/Lua/LuaUtils.cpp#L1156-L1165)
 local CreateCommand = {}
 
 ---Facing direction represented by a string or number.
@@ -85,7 +85,7 @@ local CreateCommand = {}
 ---| "east" # East
 ---| "north" # North
 ---| "west" # West
----@see [LuaUtils.cpp#L1238-L1256](https://github.com/beyond-all-reason/RecoilEngine/blob/f13a6c300d/rts/Lua/LuaUtils.cpp#L1238-L1256)
+---@see [LuaUtils.cpp#L1238-L1256](https://github.com/beyond-all-reason/RecoilEngine/blob/da0542217a/rts/Lua/LuaUtils.cpp#L1238-L1256)
 
 ---Prints values in the spring chat console. Useful for debugging.
 ---
@@ -94,33 +94,33 @@ local CreateCommand = {}
 ---@param arg any
 ---@param ... any
 ---@return nil
----@see [LuaUtils.cpp#L1394-L1404](https://github.com/beyond-all-reason/RecoilEngine/blob/f13a6c300d/rts/Lua/LuaUtils.cpp#L1394-L1404)
+---@see [LuaUtils.cpp#L1394-L1404](https://github.com/beyond-all-reason/RecoilEngine/blob/da0542217a/rts/Lua/LuaUtils.cpp#L1394-L1404)
 function Spring.Echo(arg, ...) end
 
 ---@enum LOG
 ---@see Spring.Log
----@see [LuaUtils.cpp#L1411-L1421](https://github.com/beyond-all-reason/RecoilEngine/blob/f13a6c300d/rts/Lua/LuaUtils.cpp#L1411-L1421)
+---@see [LuaUtils.cpp#L1411-L1421](https://github.com/beyond-all-reason/RecoilEngine/blob/da0542217a/rts/Lua/LuaUtils.cpp#L1411-L1421)
 LOG = {
-	---@see [LuaUtils.cpp#L1411-L1421](https://github.com/beyond-all-reason/RecoilEngine/blob/f13a6c300d/rts/Lua/LuaUtils.cpp#L1411-L1421)
+	---@see [LuaUtils.cpp#L1411-L1421](https://github.com/beyond-all-reason/RecoilEngine/blob/da0542217a/rts/Lua/LuaUtils.cpp#L1411-L1421)
 	DEBUG = 20,
 
-	---@see [LuaUtils.cpp#L1411-L1421](https://github.com/beyond-all-reason/RecoilEngine/blob/f13a6c300d/rts/Lua/LuaUtils.cpp#L1411-L1421)
+	---@see [LuaUtils.cpp#L1411-L1421](https://github.com/beyond-all-reason/RecoilEngine/blob/da0542217a/rts/Lua/LuaUtils.cpp#L1411-L1421)
 	INFO = 30,
 
 	---Engine default.
-	---@see [LuaUtils.cpp#L1411-L1421](https://github.com/beyond-all-reason/RecoilEngine/blob/f13a6c300d/rts/Lua/LuaUtils.cpp#L1411-L1421)
+	---@see [LuaUtils.cpp#L1411-L1421](https://github.com/beyond-all-reason/RecoilEngine/blob/da0542217a/rts/Lua/LuaUtils.cpp#L1411-L1421)
 	NOTICE = 35,
 
-	---@see [LuaUtils.cpp#L1411-L1421](https://github.com/beyond-all-reason/RecoilEngine/blob/f13a6c300d/rts/Lua/LuaUtils.cpp#L1411-L1421)
+	---@see [LuaUtils.cpp#L1411-L1421](https://github.com/beyond-all-reason/RecoilEngine/blob/da0542217a/rts/Lua/LuaUtils.cpp#L1411-L1421)
 	DEPRECATED = 37,
 
-	---@see [LuaUtils.cpp#L1411-L1421](https://github.com/beyond-all-reason/RecoilEngine/blob/f13a6c300d/rts/Lua/LuaUtils.cpp#L1411-L1421)
+	---@see [LuaUtils.cpp#L1411-L1421](https://github.com/beyond-all-reason/RecoilEngine/blob/da0542217a/rts/Lua/LuaUtils.cpp#L1411-L1421)
 	WARNING = 40,
 
-	---@see [LuaUtils.cpp#L1411-L1421](https://github.com/beyond-all-reason/RecoilEngine/blob/f13a6c300d/rts/Lua/LuaUtils.cpp#L1411-L1421)
+	---@see [LuaUtils.cpp#L1411-L1421](https://github.com/beyond-all-reason/RecoilEngine/blob/da0542217a/rts/Lua/LuaUtils.cpp#L1411-L1421)
 	ERROR = 50,
 
-	---@see [LuaUtils.cpp#L1411-L1421](https://github.com/beyond-all-reason/RecoilEngine/blob/f13a6c300d/rts/Lua/LuaUtils.cpp#L1411-L1421)
+	---@see [LuaUtils.cpp#L1411-L1421](https://github.com/beyond-all-reason/RecoilEngine/blob/da0542217a/rts/Lua/LuaUtils.cpp#L1411-L1421)
 	FATAL = 60
 }
 
@@ -133,14 +133,14 @@ LOG = {
 ---| "deprecated" # LOG.DEPRECATED
 ---| "error"      # LOG.ERROR
 ---| "fatal"      # LOG.FATAL
----@see [LuaUtils.cpp#L1436-L1446](https://github.com/beyond-all-reason/RecoilEngine/blob/f13a6c300d/rts/Lua/LuaUtils.cpp#L1436-L1446)
+---@see [LuaUtils.cpp#L1436-L1446](https://github.com/beyond-all-reason/RecoilEngine/blob/da0542217a/rts/Lua/LuaUtils.cpp#L1436-L1446)
 
 ---Logs a message to the logfile/console.
 ---
 ---@param section string Sets an arbitrary section. Level filtering can be applied per-section
 ---@param logLevel (LogLevel|LOG)? (Default: `"notice"`)
 ---@param ... string messages
----@see [LuaUtils.cpp#L1474-L1481](https://github.com/beyond-all-reason/RecoilEngine/blob/f13a6c300d/rts/Lua/LuaUtils.cpp#L1474-L1481)
+---@see [LuaUtils.cpp#L1474-L1481](https://github.com/beyond-all-reason/RecoilEngine/blob/da0542217a/rts/Lua/LuaUtils.cpp#L1474-L1481)
 function Spring.Log(section, logLevel, ...) end
 
 ---Contains data about a command.
@@ -160,5 +160,5 @@ function Spring.Log(section, logLevel, ...) end
 ---@field showUnique boolean?
 ---@field onlyTexture boolean?
 ---@field params string[]?
----@see [LuaUtils.cpp#L1576-L1593](https://github.com/beyond-all-reason/RecoilEngine/blob/f13a6c300d/rts/Lua/LuaUtils.cpp#L1576-L1593)
+---@see [LuaUtils.cpp#L1576-L1593](https://github.com/beyond-all-reason/RecoilEngine/blob/da0542217a/rts/Lua/LuaUtils.cpp#L1576-L1593)
 local CommandDescription = {}

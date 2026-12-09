@@ -15,5 +15,5 @@
 ---@param nArray number hint for count of array elements
 ---@param nHashed number hint for count of hashtable elements
 ---@return table
----@see [LuaTableExtra.cpp#L10-L21](https://github.com/beyond-all-reason/RecoilEngine/blob/f13a6c300d/rts/Lua/LuaTableExtra.cpp#L10-L21)
+---@see [LuaTableExtra.cpp#L10-L21](https://github.com/beyond-all-reason/RecoilEngine/blob/da0542217a/rts/Lua/LuaTableExtra.cpp#L10-L21)
 function table.new(nArray, nHashed) end

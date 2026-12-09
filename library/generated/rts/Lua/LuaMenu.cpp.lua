@@ -7,17 +7,17 @@
 
 ---@class Menu : Callins
 ---@see Callins
----@see [LuaMenu.cpp#L33-L36](https://github.com/beyond-all-reason/RecoilEngine/blob/f13a6c300d/rts/Lua/LuaMenu.cpp#L33-L36)
+---@see [LuaMenu.cpp#L33-L36](https://github.com/beyond-all-reason/RecoilEngine/blob/da0542217a/rts/Lua/LuaMenu.cpp#L33-L36)
 local Menu = {}
 
 ---Called whenever LuaMenu is on with no game loaded.
 ---
----@see [LuaMenu.cpp#L329-L332](https://github.com/beyond-all-reason/RecoilEngine/blob/f13a6c300d/rts/Lua/LuaMenu.cpp#L329-L332)
+---@see [LuaMenu.cpp#L329-L332](https://github.com/beyond-all-reason/RecoilEngine/blob/da0542217a/rts/Lua/LuaMenu.cpp#L329-L332)
 function Menu:ActivateMenu() end
 
 ---Called whenever LuaMenu is on with a game loaded.
 ---
----@see [LuaMenu.cpp#L350-L353](https://github.com/beyond-all-reason/RecoilEngine/blob/f13a6c300d/rts/Lua/LuaMenu.cpp#L350-L353)
+---@see [LuaMenu.cpp#L350-L353](https://github.com/beyond-all-reason/RecoilEngine/blob/da0542217a/rts/Lua/LuaMenu.cpp#L350-L353)
 function Menu:ActivateGame() end
 
 ---Enables Draw{Genesis,Screen,ScreenPost} callins if true is returned,
@@ -25,5 +25,5 @@ function Menu:ActivateGame() end
 ---isn't running.
 ---
 ---@return boolean allowDraw
----@see [LuaMenu.cpp#L370-L377](https://github.com/beyond-all-reason/RecoilEngine/blob/f13a6c300d/rts/Lua/LuaMenu.cpp#L370-L377)
+---@see [LuaMenu.cpp#L370-L377](https://github.com/beyond-all-reason/RecoilEngine/blob/da0542217a/rts/Lua/LuaMenu.cpp#L370-L377)
 function Menu:AllowDraw() end
