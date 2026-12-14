@@ -6,13 +6,13 @@
 -- ------------
 
 ---@type ObjectRenderingTable
----@see [LuaRules.cpp#L95-L95](https://github.com/beyond-all-reason/RecoilEngine/blob/c3a18c530d/rts/Lua/LuaRules.cpp#L95-L95)
+---@see [LuaRules.cpp#L95-L95](https://github.com/beyond-all-reason/RecoilEngine/blob/801bf4f893/rts/Lua/LuaRules.cpp#L95-L95)
 Spring.UnitRendering = nil
 
 ---@type ObjectRenderingTable
----@see [LuaRules.cpp#L101-L101](https://github.com/beyond-all-reason/RecoilEngine/blob/c3a18c530d/rts/Lua/LuaRules.cpp#L101-L101)
+---@see [LuaRules.cpp#L101-L101](https://github.com/beyond-all-reason/RecoilEngine/blob/801bf4f893/rts/Lua/LuaRules.cpp#L101-L101)
 Spring.FeatureRendering = nil
 
 ---@param permit boolean
----@see [LuaRules.cpp#L120-L124](https://github.com/beyond-all-reason/RecoilEngine/blob/c3a18c530d/rts/Lua/LuaRules.cpp#L120-L124)
+---@see [LuaRules.cpp#L120-L124](https://github.com/beyond-all-reason/RecoilEngine/blob/801bf4f893/rts/Lua/LuaRules.cpp#L120-L124)
 function Script.PermitHelperAIs(permit) end
