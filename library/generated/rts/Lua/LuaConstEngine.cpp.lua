@@ -26,76 +26,76 @@
 ---@field modelVertexColor boolean Whether glTF `COLOR_0` is loaded into the models VBO (`color`, attribute 15; opaque white when absent)
 ---@field liveConfigChanges integer Version of the set of springsettings that apply without a restart, bumped when more are added (1: those listed in the 2026.09 changelog)
 ---@field selfDTimeInSeconds boolean Whether `Spring.GetUnitSelfDTime` returns seconds (half seconds if false)
----@see [LuaConstEngine.cpp#L16-L38](https://github.com/beyond-all-reason/RecoilEngine/blob/bf703434be/rts/Lua/LuaConstEngine.cpp#L16-L38)
+---@see [LuaConstEngine.cpp#L18-L40](https://github.com/beyond-all-reason/RecoilEngine/blob/6568fe6e77/rts/Lua/LuaConstEngine.cpp#L18-L40)
 local FeatureSupport = {}
 
 ---Engine specific information.
 ---
----@see [LuaConstEngine.cpp#L40-L55](https://github.com/beyond-all-reason/RecoilEngine/blob/bf703434be/rts/Lua/LuaConstEngine.cpp#L40-L55)
+---@see [LuaConstEngine.cpp#L42-L57](https://github.com/beyond-all-reason/RecoilEngine/blob/6568fe6e77/rts/Lua/LuaConstEngine.cpp#L42-L57)
 Engine = {
 	---"Major.Minor.PatchSet" for releases, "Major.Minor.PatchSet-CommitNum-gHash branch" otherwise
 	---
 	---@type string
-	---@see [LuaConstEngine.cpp#L40-L55](https://github.com/beyond-all-reason/RecoilEngine/blob/bf703434be/rts/Lua/LuaConstEngine.cpp#L40-L55)
+	---@see [LuaConstEngine.cpp#L42-L57](https://github.com/beyond-all-reason/RecoilEngine/blob/6568fe6e77/rts/Lua/LuaConstEngine.cpp#L42-L57)
 	version = nil,
 
 	---"Major.Minor.PatchSet" for releases, "Major.Minor.PatchSet-CommitNum-gHash branch" otherwise. Will also include (buildFlags), if there're any.
 	---
 	---@type string
-	---@see [LuaConstEngine.cpp#L40-L55](https://github.com/beyond-all-reason/RecoilEngine/blob/bf703434be/rts/Lua/LuaConstEngine.cpp#L40-L55)
+	---@see [LuaConstEngine.cpp#L42-L57](https://github.com/beyond-all-reason/RecoilEngine/blob/6568fe6e77/rts/Lua/LuaConstEngine.cpp#L42-L57)
 	versionFull = nil,
 
 	---Major part of the named release version
 	---
 	---@type string
-	---@see [LuaConstEngine.cpp#L40-L55](https://github.com/beyond-all-reason/RecoilEngine/blob/bf703434be/rts/Lua/LuaConstEngine.cpp#L40-L55)
+	---@see [LuaConstEngine.cpp#L42-L57](https://github.com/beyond-all-reason/RecoilEngine/blob/6568fe6e77/rts/Lua/LuaConstEngine.cpp#L42-L57)
 	versionMajor = nil,
 
 	---Minor part of the named release version
 	---
 	---@type string
-	---@see [LuaConstEngine.cpp#L40-L55](https://github.com/beyond-all-reason/RecoilEngine/blob/bf703434be/rts/Lua/LuaConstEngine.cpp#L40-L55)
+	---@see [LuaConstEngine.cpp#L42-L57](https://github.com/beyond-all-reason/RecoilEngine/blob/6568fe6e77/rts/Lua/LuaConstEngine.cpp#L42-L57)
 	versionMinor = nil,
 
 	---Build number of the named release version
 	---
 	---@type string
-	---@see [LuaConstEngine.cpp#L40-L55](https://github.com/beyond-all-reason/RecoilEngine/blob/bf703434be/rts/Lua/LuaConstEngine.cpp#L40-L55)
+	---@see [LuaConstEngine.cpp#L42-L57](https://github.com/beyond-all-reason/RecoilEngine/blob/6568fe6e77/rts/Lua/LuaConstEngine.cpp#L42-L57)
 	versionPatchSet = nil,
 
 	---Number of commits after the latest named release, non-zero indicates a "dev" build
 	---
 	---@type string
-	---@see [LuaConstEngine.cpp#L40-L55](https://github.com/beyond-all-reason/RecoilEngine/blob/bf703434be/rts/Lua/LuaConstEngine.cpp#L40-L55)
+	---@see [LuaConstEngine.cpp#L42-L57](https://github.com/beyond-all-reason/RecoilEngine/blob/6568fe6e77/rts/Lua/LuaConstEngine.cpp#L42-L57)
 	commitsNumber = nil,
 
 	---Gets additional engine buildflags, e.g. "Debug" or "Sync-Debug"
 	---
 	---@type string
-	---@see [LuaConstEngine.cpp#L40-L55](https://github.com/beyond-all-reason/RecoilEngine/blob/bf703434be/rts/Lua/LuaConstEngine.cpp#L40-L55)
+	---@see [LuaConstEngine.cpp#L42-L57](https://github.com/beyond-all-reason/RecoilEngine/blob/6568fe6e77/rts/Lua/LuaConstEngine.cpp#L42-L57)
 	buildFlags = nil,
 
 	---Table containing various engine features as keys; use for cross-version compat
 	---
 	---@type FeatureSupport
-	---@see [LuaConstEngine.cpp#L40-L55](https://github.com/beyond-all-reason/RecoilEngine/blob/bf703434be/rts/Lua/LuaConstEngine.cpp#L40-L55)
+	---@see [LuaConstEngine.cpp#L42-L57](https://github.com/beyond-all-reason/RecoilEngine/blob/6568fe6e77/rts/Lua/LuaConstEngine.cpp#L42-L57)
 	featureSupport = nil,
 
 	---Indicates the build type always 64 these days
 	---
 	---@type integer
-	---@see [LuaConstEngine.cpp#L40-L55](https://github.com/beyond-all-reason/RecoilEngine/blob/bf703434be/rts/Lua/LuaConstEngine.cpp#L40-L55)
+	---@see [LuaConstEngine.cpp#L42-L57](https://github.com/beyond-all-reason/RecoilEngine/blob/6568fe6e77/rts/Lua/LuaConstEngine.cpp#L42-L57)
 	wordSize = nil,
 
 	---Number of simulation gameframes per second
 	---
 	---@type integer
-	---@see [LuaConstEngine.cpp#L40-L55](https://github.com/beyond-all-reason/RecoilEngine/blob/bf703434be/rts/Lua/LuaConstEngine.cpp#L40-L55)
+	---@see [LuaConstEngine.cpp#L42-L57](https://github.com/beyond-all-reason/RecoilEngine/blob/6568fe6e77/rts/Lua/LuaConstEngine.cpp#L42-L57)
 	gameSpeed = nil,
 
 	---Table containing keys that represent the color code operations during font rendering
 	---
 	---@type TextColorCode
-	---@see [LuaConstEngine.cpp#L40-L55](https://github.com/beyond-all-reason/RecoilEngine/blob/bf703434be/rts/Lua/LuaConstEngine.cpp#L40-L55)
+	---@see [LuaConstEngine.cpp#L42-L57](https://github.com/beyond-all-reason/RecoilEngine/blob/6568fe6e77/rts/Lua/LuaConstEngine.cpp#L42-L57)
 	textColorCodes = nil
 }
