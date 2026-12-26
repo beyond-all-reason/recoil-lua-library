@@ -7,378 +7,378 @@
 
 ---Game specific information
 ---
----@see [LuaConstGame.cpp#L33-L36](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L33-L36)
+---@see [LuaConstGame.cpp#L33-L36](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L33-L36)
 Game = {
 	---Maximum number of teams, including the Gaia team.
 	---
 	---@type integer
-	---@see [LuaConstGame.cpp#L42-L42](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L42-L42)
+	---@see [LuaConstGame.cpp#L42-L42](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L42-L42)
 	maxTeams = nil,
 
 	---Maximum number of players.
 	---
 	---@type integer
-	---@see [LuaConstGame.cpp#L44-L44](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L44-L44)
+	---@see [LuaConstGame.cpp#L44-L44](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L44-L44)
 	maxPlayers = nil,
 
 	---Number of simulation gameframes per second
 	---
 	---@type integer
-	---@see [LuaConstGame.cpp#L46-L46](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L46-L46)
+	---@see [LuaConstGame.cpp#L46-L46](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L46-L46)
 	gameSpeed = nil,
 
 	---Divide Game.mapSizeX or Game.mapSizeZ by this to get engine's "mapDims" coordinates. The resolution of height, yard and type maps.
 	---
 	---@type integer
-	---@see [LuaConstGame.cpp#L48-L48](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L48-L48)
+	---@see [LuaConstGame.cpp#L48-L48](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L48-L48)
 	squareSize = nil,
 
 	---The resolution of metalmap (for use in API such as Spring.GetMetalAmount etc.)
 	---
 	---@type integer
-	---@see [LuaConstGame.cpp#L50-L50](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L50-L50)
+	---@see [LuaConstGame.cpp#L50-L50](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L50-L50)
 	metalMapSquareSize = nil,
 
 	---Size of a build grid square in elmos (`squareSize * buildGridResolution`).
 	---
 	---@type integer
-	---@see [LuaConstGame.cpp#L52-L52](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L52-L52)
+	---@see [LuaConstGame.cpp#L52-L52](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L52-L52)
 	buildSquareSize = nil,
 
 	---Resolution of the native build placement grid, in heightmap squares.
 	---
 	---@type integer
-	---@see [LuaConstGame.cpp#L54-L54](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L54-L54)
+	---@see [LuaConstGame.cpp#L54-L54](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L54-L54)
 	buildGridResolution = nil,
 
 	---Multiplier for unit, feature and move def footprint sizes, which are expressed in "TA units".
 	---
 	---@type integer
-	---@see [LuaConstGame.cpp#L56-L56](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L56-L56)
+	---@see [LuaConstGame.cpp#L56-L56](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L56-L56)
 	footprintScale = nil,
 
 	---`0` fixed, `1` random, `2` choose in game, `3` choose before game.
 	---
 	---@type (0|1|2|3)
-	---@see [LuaConstGame.cpp#L62-L62](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L62-L62)
+	---@see [LuaConstGame.cpp#L62-L62](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L62-L62)
 	startPosType = nil,
 
 	---@type boolean
-	---@see [LuaConstGame.cpp#L64-L64](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L64-L64)
+	---@see [LuaConstGame.cpp#L64-L64](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L64-L64)
 	ghostedBuildings = nil,
 
 	---Base name of the demo being played, or `nil` if not playing a demo.
 	---
 	---@type string?
-	---@see [LuaConstGame.cpp#L66-L66](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L66-L66)
+	---@see [LuaConstGame.cpp#L66-L66](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L66-L66)
 	demoPlayName = nil,
 
 	---@type integer
-	---@see [LuaConstGame.cpp#L75-L75](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L75-L75)
+	---@see [LuaConstGame.cpp#L75-L75](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L75-L75)
 	maxUnits = nil,
 
 	---@type number
-	---@see [LuaConstGame.cpp#L79-L79](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L79-L79)
+	---@see [LuaConstGame.cpp#L79-L79](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L79-L79)
 	windMin = nil,
 
 	---@type number
-	---@see [LuaConstGame.cpp#L81-L81](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L81-L81)
+	---@see [LuaConstGame.cpp#L81-L81](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L81-L81)
 	windMax = nil,
 
 	---Whether map damage (terrain deformation) is enabled.
 	---
 	---@type boolean
-	---@see [LuaConstGame.cpp#L85-L85](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L85-L85)
+	---@see [LuaConstGame.cpp#L85-L85](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L85-L85)
 	mapDamage = nil,
 
 	---Map size along the x axis, in map units (512 elmos).
 	---
 	---@type integer
-	---@see [LuaConstGame.cpp#L92-L92](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L92-L92)
+	---@see [LuaConstGame.cpp#L92-L92](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L92-L92)
 	mapX = nil,
 
 	---Map size along the z axis, in map units (512 elmos).
 	---
 	---@type integer
-	---@see [LuaConstGame.cpp#L94-L94](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L94-L94)
+	---@see [LuaConstGame.cpp#L94-L94](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L94-L94)
 	mapY = nil,
 
 	---Map size along the x axis in worldspace/opengl coords. Divide by Game.squareSize to get engine's "mapDims" coordinates
 	---
 	---@type integer
-	---@see [LuaConstGame.cpp#L96-L96](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L96-L96)
+	---@see [LuaConstGame.cpp#L96-L96](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L96-L96)
 	mapSizeX = nil,
 
 	---Map size along the z axis in worldspace/opengl coords. Divide by Game.squareSize to get engine's "mapDims" coordinates
 	---
 	---@type integer
-	---@see [LuaConstGame.cpp#L98-L98](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L98-L98)
+	---@see [LuaConstGame.cpp#L98-L98](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L98-L98)
 	mapSizeZ = nil,
 
 	---The map's human readable name.
 	---
 	---@type string
-	---@see [LuaConstGame.cpp#L104-L104](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L104-L104)
+	---@see [LuaConstGame.cpp#L104-L104](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L104-L104)
 	mapName = nil,
 
 	---The map's description.
 	---
 	---@type string
-	---@see [LuaConstGame.cpp#L106-L106](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L106-L106)
+	---@see [LuaConstGame.cpp#L106-L106](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L106-L106)
 	mapDescription = nil,
 
 	---@type number
-	---@see [LuaConstGame.cpp#L108-L108](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L108-L108)
+	---@see [LuaConstGame.cpp#L108-L108](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L108-L108)
 	mapHardness = nil,
 
 	---Extraction radius for mines.
 	---
 	---@type number
-	---@see [LuaConstGame.cpp#L110-L110](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L110-L110)
+	---@see [LuaConstGame.cpp#L110-L110](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L110-L110)
 	extractorRadius = nil,
 
 	---@type number
-	---@see [LuaConstGame.cpp#L112-L112](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L112-L112)
+	---@see [LuaConstGame.cpp#L112-L112](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L112-L112)
 	tidal = nil,
 
 	---@type number
-	---@see [LuaConstGame.cpp#L114-L114](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L114-L114)
+	---@see [LuaConstGame.cpp#L114-L114](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L114-L114)
 	waterDamage = nil,
 
 	---Gravity in elmos per second squared.
 	---
 	---@type number
-	---@see [LuaConstGame.cpp#L116-L116](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L116-L116)
+	---@see [LuaConstGame.cpp#L116-L116](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L116-L116)
 	gravity = nil,
 
 	---The game's human readable name, without version.
 	---
 	---@type string
-	---@see [LuaConstGame.cpp#L122-L122](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L122-L122)
+	---@see [LuaConstGame.cpp#L122-L122](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L122-L122)
 	gameName = nil,
 
 	---The game's short name, without version.
 	---
 	---@type string
-	---@see [LuaConstGame.cpp#L124-L124](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L124-L124)
+	---@see [LuaConstGame.cpp#L124-L124](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L124-L124)
 	gameShortName = nil,
 
 	---The game's version.
 	---
 	---@type string
-	---@see [LuaConstGame.cpp#L126-L126](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L126-L126)
+	---@see [LuaConstGame.cpp#L126-L126](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L126-L126)
 	gameVersion = nil,
 
 	---@type string
-	---@see [LuaConstGame.cpp#L128-L128](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L128-L128)
+	---@see [LuaConstGame.cpp#L128-L128](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L128-L128)
 	gameMutator = nil,
 
 	---The game's description.
 	---
 	---@type string
-	---@see [LuaConstGame.cpp#L130-L130](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L130-L130)
+	---@see [LuaConstGame.cpp#L130-L130](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L130-L130)
 	gameDesc = nil,
 
 	---The game's human readable name, including version.
 	---
 	---@type string
-	---@see [LuaConstGame.cpp#L133-L133](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L133-L133)
+	---@see [LuaConstGame.cpp#L133-L133](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L133-L133)
 	modName = nil,
 
 	---Same as `Game.gameShortName`.
 	---
 	---@type string
-	---@see [LuaConstGame.cpp#L135-L135](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L135-L135)
+	---@see [LuaConstGame.cpp#L135-L135](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L135-L135)
 	modShortName = nil,
 
 	---Same as `Game.gameVersion`.
 	---
 	---@type string
-	---@see [LuaConstGame.cpp#L137-L137](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L137-L137)
+	---@see [LuaConstGame.cpp#L137-L137](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L137-L137)
 	modVersion = nil,
 
 	---Same as `Game.gameMutator`.
 	---
 	---@type string
-	---@see [LuaConstGame.cpp#L139-L139](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L139-L139)
+	---@see [LuaConstGame.cpp#L139-L139](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L139-L139)
 	modMutator = nil,
 
 	---Same as `Game.gameDesc`.
 	---
 	---@type string
-	---@see [LuaConstGame.cpp#L141-L141](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L141-L141)
+	---@see [LuaConstGame.cpp#L141-L141](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L141-L141)
 	modDesc = nil,
 
 	---Whether constructions without builders decay.
 	---
 	---@type boolean
-	---@see [LuaConstGame.cpp#L144-L144](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L144-L144)
+	---@see [LuaConstGame.cpp#L144-L144](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L144-L144)
 	constructionDecay = nil,
 
 	---How long until constructions without builders start decaying.
 	---
 	---@type integer
-	---@see [LuaConstGame.cpp#L146-L146](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L146-L146)
+	---@see [LuaConstGame.cpp#L146-L146](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L146-L146)
 	constructionDecayTime = nil,
 
 	---How fast constructions without builders decay.
 	---
 	---@type number
-	---@see [LuaConstGame.cpp#L148-L148](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L148-L148)
+	---@see [LuaConstGame.cpp#L148-L148](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L148-L148)
 	constructionDecaySpeed = nil,
 
 	---Whether queued build overlap uses yardmap cells instead of full footprints.
 	---
 	---@type boolean
-	---@see [LuaConstGame.cpp#L150-L150](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L150-L150)
+	---@see [LuaConstGame.cpp#L150-L150](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L150-L150)
 	useYardmapsForQueuedBuildOverlap = nil,
 
 	---`0` = 1 reclaimer per feature max, otherwise unlimited.
 	---
 	---@type integer
-	---@see [LuaConstGame.cpp#L153-L153](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L153-L153)
+	---@see [LuaConstGame.cpp#L153-L153](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L153-L153)
 	multiReclaim = nil,
 
 	---`0` = gradual reclaim, `1` = all reclaimed at end, otherwise reclaim in `reclaimMethod` chunks.
 	---
 	---@type integer
-	---@see [LuaConstGame.cpp#L155-L155](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L155-L155)
+	---@see [LuaConstGame.cpp#L155-L155](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L155-L155)
 	reclaimMethod = nil,
 
 	---`0` = revert to wireframe and gradual reclaim, `1` = subtract HP and give full metal at end.
 	---
 	---@type integer
-	---@see [LuaConstGame.cpp#L157-L157](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L157-L157)
+	---@see [LuaConstGame.cpp#L157-L157](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L157-L157)
 	reclaimUnitMethod = nil,
 
 	---How much energy reclaiming a unit costs.
 	---
 	---@type number
-	---@see [LuaConstGame.cpp#L159-L159](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L159-L159)
+	---@see [LuaConstGame.cpp#L159-L159](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L159-L159)
 	reclaimUnitEnergyCostFactor = nil,
 
 	---How much metal reclaiming a unit returns.
 	---
 	---@type number
-	---@see [LuaConstGame.cpp#L161-L161](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L161-L161)
+	---@see [LuaConstGame.cpp#L161-L161](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L161-L161)
 	reclaimUnitEfficiency = nil,
 
 	---How much energy reclaiming a feature costs.
 	---
 	---@type number
-	---@see [LuaConstGame.cpp#L163-L163](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L163-L163)
+	---@see [LuaConstGame.cpp#L163-L163](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L163-L163)
 	reclaimFeatureEnergyCostFactor = nil,
 
 	---Whether wireframe reclaim drains health.
 	---
 	---@type boolean
-	---@see [LuaConstGame.cpp#L165-L165](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L165-L165)
+	---@see [LuaConstGame.cpp#L165-L165](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L165-L165)
 	reclaimUnitDrainHealth = nil,
 
 	---Whether enemy units can be reclaimed.
 	---
 	---@type boolean
-	---@see [LuaConstGame.cpp#L167-L167](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L167-L167)
+	---@see [LuaConstGame.cpp#L167-L167](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L167-L167)
 	reclaimAllowEnemies = nil,
 
 	---Whether allied units can be reclaimed.
 	---
 	---@type boolean
-	---@see [LuaConstGame.cpp#L169-L169](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L169-L169)
+	---@see [LuaConstGame.cpp#L169-L169](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L169-L169)
 	reclaimAllowAllies = nil,
 
 	---How much energy repair costs.
 	---
 	---@type number
-	---@see [LuaConstGame.cpp#L171-L171](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L171-L171)
+	---@see [LuaConstGame.cpp#L171-L171](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L171-L171)
 	repairEnergyCostFactor = nil,
 
 	---How much energy resurrection costs.
 	---
 	---@type number
-	---@see [LuaConstGame.cpp#L173-L173](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L173-L173)
+	---@see [LuaConstGame.cpp#L173-L173](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L173-L173)
 	resurrectEnergyCostFactor = nil,
 
 	---How much energy capture costs.
 	---
 	---@type number
-	---@see [LuaConstGame.cpp#L175-L175](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L175-L175)
+	---@see [LuaConstGame.cpp#L175-L175](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L175-L175)
 	captureEnergyCostFactor = nil,
 
 	---If `0`, every aircraft gets `cantBeTransported = true` in its unit def.
 	---
 	---@type integer
-	---@see [LuaConstGame.cpp#L179-L179](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L179-L179)
+	---@see [LuaConstGame.cpp#L179-L179](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L179-L179)
 	transportAir = nil,
 
 	---If `0`, every unit using a ship move def gets `cantBeTransported = true` in its unit def.
 	---
 	---@type integer
-	---@see [LuaConstGame.cpp#L181-L181](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L181-L181)
+	---@see [LuaConstGame.cpp#L181-L181](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L181-L181)
 	transportShip = nil,
 
 	---If `0`, every unit using a hovercraft move def gets `cantBeTransported = true` in its unit def.
 	---
 	---@type integer
-	---@see [LuaConstGame.cpp#L183-L183](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L183-L183)
+	---@see [LuaConstGame.cpp#L183-L183](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L183-L183)
 	transportHover = nil,
 
 	---If `0`, every unit using a tank or kbot move def gets `cantBeTransported = true` in its unit def.
 	---
 	---@type integer
-	---@see [LuaConstGame.cpp#L185-L185](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L185-L185)
+	---@see [LuaConstGame.cpp#L185-L185](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L185-L185)
 	transportGround = nil,
 
 	---`1` if units fire at enemies running their `Killed()` script, otherwise `0`.
 	---
 	---@type integer
-	---@see [LuaConstGame.cpp#L187-L187](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L187-L187)
+	---@see [LuaConstGame.cpp#L187-L187](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L187-L187)
 	fireAtKilled = nil,
 
 	---`1` if units fire at crashing aircraft, otherwise `0`.
 	---
 	---@type integer
-	---@see [LuaConstGame.cpp#L189-L189](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L189-L189)
+	---@see [LuaConstGame.cpp#L189-L189](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L189-L189)
 	fireAtCrashing = nil,
 
 	---`1` if underwater units are not in LOS unless also in sonar, otherwise `0`.
 	---
 	---@type integer
-	---@see [LuaConstGame.cpp#L191-L191](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L191-L191)
+	---@see [LuaConstGame.cpp#L191-L191](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L191-L191)
 	requireSonarUnderWater = nil,
 
 	---Whether paralysis depends on max health rather than current health.
 	---
 	---@type boolean
-	---@see [LuaConstGame.cpp#L194-L194](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L194-L194)
+	---@see [LuaConstGame.cpp#L194-L194](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L194-L194)
 	paralyzeOnMaxHealth = nil,
 
 	---Time it takes for paralysis to decay by 100%, in seconds.
 	---
 	---@type number
-	---@see [LuaConstGame.cpp#L196-L196](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L196-L196)
+	---@see [LuaConstGame.cpp#L196-L196](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L196-L196)
 	paralyzeDeclineRate = nil,
 
 	---@type boolean
-	---@see [LuaConstGame.cpp#L199-L199](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L199-L199)
+	---@see [LuaConstGame.cpp#L199-L199](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L199-L199)
 	allowEnginePlayerlist = nil,
 
 	---whether the engine handles excess resources overflow
 	---
 	---@type boolean
-	---@see [LuaConstGame.cpp#L201-L201](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L201-L201)
+	---@see [LuaConstGame.cpp#L201-L201](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L201-L201)
 	nativeExcessSharing = nil,
 
 	---SHA-512 checksum of the map archive, as hex.
 	---
 	---@type string
-	---@see [LuaConstGame.cpp#L212-L212](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L212-L212)
+	---@see [LuaConstGame.cpp#L212-L212](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L212-L212)
 	mapChecksum = nil,
 
 	---SHA-512 checksum of the game archive, as hex.
 	---
 	---@type string
-	---@see [LuaConstGame.cpp#L214-L214](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L214-L214)
+	---@see [LuaConstGame.cpp#L214-L214](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L214-L214)
 	modChecksum = nil,
 
 	---Example:
@@ -399,7 +399,7 @@ Game = {
 	---```
 	---
 	---@type table<string, integer>
-	---@see [LuaConstGame.cpp#L222-L241](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L222-L241)
+	---@see [LuaConstGame.cpp#L222-L241](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L222-L241)
 	springCategories = nil,
 
 	---(bidirectional)
@@ -420,202 +420,202 @@ Game = {
 	---```
 	---
 	---@type table<string|integer, integer|string>
-	---@see [LuaConstGame.cpp#L256-L273](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L256-L273)
+	---@see [LuaConstGame.cpp#L256-L273](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L256-L273)
 	armorTypes = nil,
 
 	---Table containing keys that represent the color code operations during font rendering.
 	---
 	---@type TextColorCode
-	---@see [LuaConstGame.cpp#L405-L408](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L405-L408)
+	---@see [LuaConstGame.cpp#L405-L408](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L405-L408)
 	textColorCodes = nil
 }
 
 ---Environmental damage types. {def}IDs of environmental-damage sources.
 ---
----@see [LuaConstGame.cpp#L290-L293](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L290-L293)
+---@see [LuaConstGame.cpp#L290-L293](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L290-L293)
 Game.envDamageTypes = {
 	---Piece-projectile explosion.
 	---
 	---@type integer
-	---@see [LuaConstGame.cpp#L296-L296](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L296-L296)
+	---@see [LuaConstGame.cpp#L296-L296](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L296-L296)
 	Debris = nil,
 
 	---Ground collision.
 	---
 	---@type integer
-	---@see [LuaConstGame.cpp#L298-L298](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L298-L298)
+	---@see [LuaConstGame.cpp#L298-L298](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L298-L298)
 	GroundCollision = nil,
 
 	---Object collision.
 	---
 	---@type integer
-	---@see [LuaConstGame.cpp#L300-L300](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L300-L300)
+	---@see [LuaConstGame.cpp#L300-L300](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L300-L300)
 	ObjectCollision = nil,
 
 	---@type integer
-	---@see [LuaConstGame.cpp#L302-L302](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L302-L302)
+	---@see [LuaConstGame.cpp#L302-L302](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L302-L302)
 	Fire = nil,
 
 	---Lava, acid, etc.
 	---
 	---@type integer
-	---@see [LuaConstGame.cpp#L304-L304](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L304-L304)
+	---@see [LuaConstGame.cpp#L304-L304](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L304-L304)
 	Water = nil,
 
 	---@type integer
-	---@see [LuaConstGame.cpp#L306-L306](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L306-L306)
+	---@see [LuaConstGame.cpp#L306-L306](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L306-L306)
 	Killed = nil,
 
 	---@type integer
-	---@see [LuaConstGame.cpp#L308-L308](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L308-L308)
+	---@see [LuaConstGame.cpp#L308-L308](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L308-L308)
 	Crushed = nil,
 
 	---@type integer
-	---@see [LuaConstGame.cpp#L310-L310](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L310-L310)
+	---@see [LuaConstGame.cpp#L310-L310](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L310-L310)
 	AircraftCrashed = nil,
 
 	---@type integer
-	---@see [LuaConstGame.cpp#L312-L312](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L312-L312)
+	---@see [LuaConstGame.cpp#L312-L312](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L312-L312)
 	Kamikaze = nil,
 
 	---@type integer
-	---@see [LuaConstGame.cpp#L314-L314](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L314-L314)
+	---@see [LuaConstGame.cpp#L314-L314](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L314-L314)
 	SelfD = nil,
 
 	---@type integer
-	---@see [LuaConstGame.cpp#L316-L316](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L316-L316)
+	---@see [LuaConstGame.cpp#L316-L316](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L316-L316)
 	ConstructionDecay = nil,
 
 	---@type integer
-	---@see [LuaConstGame.cpp#L318-L318](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L318-L318)
+	---@see [LuaConstGame.cpp#L318-L318](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L318-L318)
 	Reclaimed = nil,
 
 	---@type integer
-	---@see [LuaConstGame.cpp#L320-L320](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L320-L320)
+	---@see [LuaConstGame.cpp#L320-L320](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L320-L320)
 	TurnedIntoFeature = nil,
 
 	---@type integer
-	---@see [LuaConstGame.cpp#L322-L322](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L322-L322)
+	---@see [LuaConstGame.cpp#L322-L322](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L322-L322)
 	TransportKilled = nil,
 
 	---@type integer
-	---@see [LuaConstGame.cpp#L324-L324](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L324-L324)
+	---@see [LuaConstGame.cpp#L324-L324](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L324-L324)
 	FactoryKilled = nil,
 
 	---@type integer
-	---@see [LuaConstGame.cpp#L326-L326](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L326-L326)
+	---@see [LuaConstGame.cpp#L326-L326](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L326-L326)
 	FactoryCancel = nil,
 
 	---@type integer
-	---@see [LuaConstGame.cpp#L328-L328](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L328-L328)
+	---@see [LuaConstGame.cpp#L328-L328](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L328-L328)
 	UnitScript = nil,
 
 	---@type integer
-	---@see [LuaConstGame.cpp#L330-L330](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L330-L330)
+	---@see [LuaConstGame.cpp#L330-L330](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L330-L330)
 	SetNegativeHealth = nil,
 
 	---@type integer
-	---@see [LuaConstGame.cpp#L332-L332](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L332-L332)
+	---@see [LuaConstGame.cpp#L332-L332](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L332-L332)
 	OutOfBounds = nil,
 
 	---@type integer
-	---@see [LuaConstGame.cpp#L334-L334](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L334-L334)
+	---@see [LuaConstGame.cpp#L334-L334](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L334-L334)
 	KilledByCheat = nil,
 
 	---The lowest index. Games can add their own types below it, e.g. `KilledByLua - 1`.
 	---
 	---@type integer
-	---@see [LuaConstGame.cpp#L336-L336](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L336-L336)
+	---@see [LuaConstGame.cpp#L336-L336](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L336-L336)
 	KilledByLua = nil
 }
 
 ---Weapon avoidance and projectile collision flags.
 ---
----@see [LuaConstGame.cpp#L341-L344](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L341-L344)
+---@see [LuaConstGame.cpp#L341-L344](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L341-L344)
 Game.collisionFlags = {
 	---@type integer
-	---@see [LuaConstGame.cpp#L347-L347](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L347-L347)
+	---@see [LuaConstGame.cpp#L347-L347](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L347-L347)
 	noEnemies = nil,
 
 	---@type integer
-	---@see [LuaConstGame.cpp#L349-L349](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L349-L349)
+	---@see [LuaConstGame.cpp#L349-L349](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L349-L349)
 	noFriendlies = nil,
 
 	---@type integer
-	---@see [LuaConstGame.cpp#L351-L351](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L351-L351)
+	---@see [LuaConstGame.cpp#L351-L351](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L351-L351)
 	noFeatures = nil,
 
 	---@type integer
-	---@see [LuaConstGame.cpp#L353-L353](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L353-L353)
+	---@see [LuaConstGame.cpp#L353-L353](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L353-L353)
 	noNeutrals = nil,
 
 	---Ignored by raytraces; not added to `avoidFlags`.
 	---
 	---@type integer
-	---@see [LuaConstGame.cpp#L355-L355](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L355-L355)
+	---@see [LuaConstGame.cpp#L355-L355](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L355-L355)
 	noFireBases = nil,
 
 	---Ignored by raytraces; not added to `avoidFlags`.
 	---
 	---@type integer
-	---@see [LuaConstGame.cpp#L357-L357](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L357-L357)
+	---@see [LuaConstGame.cpp#L357-L357](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L357-L357)
 	noNonTargets = nil,
 
 	---@type integer
-	---@see [LuaConstGame.cpp#L359-L359](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L359-L359)
+	---@see [LuaConstGame.cpp#L359-L359](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L359-L359)
 	noGround = nil,
 
 	---@type integer
-	---@see [LuaConstGame.cpp#L361-L361](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L361-L361)
+	---@see [LuaConstGame.cpp#L361-L361](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L361-L361)
 	noCloaked = nil,
 
 	---`noEnemies`, `noFriendlies` and `noNeutrals` combined.
 	---
 	---@type integer
-	---@see [LuaConstGame.cpp#L363-L363](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L363-L363)
+	---@see [LuaConstGame.cpp#L363-L363](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L363-L363)
 	noUnits = nil
 }
 
 ---Move def speed-modifier types.
 ---
----@see [LuaConstGame.cpp#L368-L371](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L368-L371)
+---@see [LuaConstGame.cpp#L368-L371](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L368-L371)
 Game.speedModClasses = {
 	---@type integer
-	---@see [LuaConstGame.cpp#L374-L374](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L374-L374)
+	---@see [LuaConstGame.cpp#L374-L374](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L374-L374)
 	Tank = nil,
 
 	---@type integer
-	---@see [LuaConstGame.cpp#L376-L376](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L376-L376)
+	---@see [LuaConstGame.cpp#L376-L376](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L376-L376)
 	KBot = nil,
 
 	---@type integer
-	---@see [LuaConstGame.cpp#L378-L378](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L378-L378)
+	---@see [LuaConstGame.cpp#L378-L378](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L378-L378)
 	Hover = nil,
 
 	---Same as `Ship`.
 	---
 	---@type integer
-	---@see [LuaConstGame.cpp#L380-L380](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L380-L380)
+	---@see [LuaConstGame.cpp#L380-L380](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L380-L380)
 	Boat = nil,
 
 	---@type integer
-	---@see [LuaConstGame.cpp#L382-L382](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L382-L382)
+	---@see [LuaConstGame.cpp#L382-L382](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L382-L382)
 	Ship = nil
 }
 
 ---MoveCtrl script-notify types.
 ---
----@see [LuaConstGame.cpp#L387-L390](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L387-L390)
+---@see [LuaConstGame.cpp#L387-L390](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L387-L390)
 Game.scriptNotifyTypes = {
 	---@type integer
-	---@see [LuaConstGame.cpp#L393-L393](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L393-L393)
+	---@see [LuaConstGame.cpp#L393-L393](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L393-L393)
 	HitNothing = nil,
 
 	---@type integer
-	---@see [LuaConstGame.cpp#L395-L395](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L395-L395)
+	---@see [LuaConstGame.cpp#L395-L395](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L395-L395)
 	HitGround = nil,
 
 	---@type integer
-	---@see [LuaConstGame.cpp#L397-L397](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaConstGame.cpp#L397-L397)
+	---@see [LuaConstGame.cpp#L397-L397](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaConstGame.cpp#L397-L397)
 	HitLimit = nil
 }

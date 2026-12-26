@@ -8,14 +8,14 @@
 ---Synced Lua API
 ---
 ---@see rts/Lua/LuaSyncedCtrl.cpp
----@see [LuaSyncedCtrl.cpp#L120-L123](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L120-L123)
+---@see [LuaSyncedCtrl.cpp#L120-L123](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L120-L123)
 
 ---@type MoveCtrl
----@see [LuaSyncedCtrl.cpp#L394-L394](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L394-L394)
+---@see [LuaSyncedCtrl.cpp#L394-L394](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L394-L394)
 Spring.MoveCtrl = nil
 
 ---@type UnitScriptTable
----@see [LuaSyncedCtrl.cpp#L398-L398](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L398-L398)
+---@see [LuaSyncedCtrl.cpp#L398-L398](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L398-L398)
 Spring.UnitScript = nil
 
 ---Changes the value of the (one-sided) alliance between: firstAllyTeamID -> secondAllyTeamID.
@@ -24,7 +24,7 @@ Spring.UnitScript = nil
 ---@param secondAllyTeamID AllyTeamID
 ---@param ally boolean
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L891-L898](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L891-L898)
+---@see [LuaSyncedCtrl.cpp#L891-L898](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L891-L898)
 function Spring.SetAlly(firstAllyTeamID, secondAllyTeamID, ally) end
 
 ---Changes the start box position of an allyTeam.
@@ -35,7 +35,7 @@ function Spring.SetAlly(firstAllyTeamID, secondAllyTeamID, ally) end
 ---@param xMax number right start box boundary (elmos)
 ---@param zMax number bottom start box boundary (elmos)
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L914-L923](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L914-L923)
+---@see [LuaSyncedCtrl.cpp#L914-L923](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L914-L923)
 function Spring.SetAllyTeamStartBox(allyTeamID, xMin, zMin, xMax, zMax) end
 
 ---Assigns a player to a team.
@@ -43,7 +43,7 @@ function Spring.SetAllyTeamStartBox(allyTeamID, xMin, zMin, xMax, zMax) end
 ---@param playerID PlayerID
 ---@param teamID TeamID
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L946-L952](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L946-L952)
+---@see [LuaSyncedCtrl.cpp#L946-L952](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L946-L952)
 function Spring.AssignPlayerToTeam(playerID, teamID) end
 
 ---Set the starting position of a team.
@@ -55,7 +55,7 @@ function Spring.AssignPlayerToTeam(playerID, teamID) end
 ---@param y number vertical position (elmos)
 ---@param z number top position (elmos)
 ---@return boolean success true if the position was set, false if the teamID is invalid
----@see [LuaSyncedCtrl.cpp#L973-L983](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L973-L983)
+---@see [LuaSyncedCtrl.cpp#L973-L983](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L973-L983)
 function Spring.SetTeamStartPosition(teamID, x, y, z) end
 
 ---Set the ready state of a player.
@@ -65,7 +65,7 @@ function Spring.SetTeamStartPosition(teamID, x, y, z) end
 ---@param playerID PlayerID
 ---@param ready boolean
 ---@return boolean success true if the state was set, false if the playerID was invalid
----@see [LuaSyncedCtrl.cpp#L1006-L1014](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L1006-L1014)
+---@see [LuaSyncedCtrl.cpp#L1006-L1014](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L1006-L1014)
 function Spring.SetPlayerReadyState(playerID, ready) end
 
 ---Changes access to global line of sight for a team and its allies.
@@ -73,7 +73,7 @@ function Spring.SetPlayerReadyState(playerID, ready) end
 ---@param allyTeamID AllyTeamID
 ---@param globallos boolean
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L1031-L1037](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L1031-L1037)
+---@see [LuaSyncedCtrl.cpp#L1031-L1037](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L1031-L1037)
 function Spring.SetGlobalLos(allyTeamID, globallos) end
 
 ---Changes whether activating cheats is allowed.
@@ -81,7 +81,7 @@ function Spring.SetGlobalLos(allyTeamID, globallos) end
 ---
 ---@param cheatsEnabled boolean
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L1049-L1055](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L1049-L1055)
+---@see [LuaSyncedCtrl.cpp#L1049-L1055](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L1049-L1055)
 function Spring.SetCheatingEnabled(cheatsEnabled) end
 
 ---Toggles 'god mode', i.e. whether control of teams other than one's own is allowed.
@@ -90,13 +90,13 @@ function Spring.SetCheatingEnabled(cheatsEnabled) end
 ---@param controlAllies boolean?
 ---@param controlEnemies boolean?
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L1062-L1069](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L1062-L1069)
+---@see [LuaSyncedCtrl.cpp#L1062-L1069](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L1062-L1069)
 function Spring.SetGodMode(controlAllies, controlEnemies) end
 
 ---Game End
 ---
 ---@section gameend
----@see [LuaSyncedCtrl.cpp#L1084-L1087](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L1084-L1087)
+---@see [LuaSyncedCtrl.cpp#L1084-L1087](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L1084-L1087)
 
 ---Will declare a team to be dead (no further orders can be assigned to such teams units).
 ---
@@ -104,7 +104,7 @@ function Spring.SetGodMode(controlAllies, controlEnemies) end
 ---
 ---@param teamID TeamID
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L1089-L1097](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L1089-L1097)
+---@see [LuaSyncedCtrl.cpp#L1089-L1097](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L1089-L1097)
 function Spring.KillTeam(teamID) end
 
 ---Declare game over.
@@ -114,19 +114,19 @@ function Spring.KillTeam(teamID) end
 ---
 ---@param winningAllyTeamIDs AllyTeamID[] List of winning ally team IDs.
 ---@return integer teams Number of accepted (valid) ally teams.
----@see [LuaSyncedCtrl.cpp#L1120-L1128](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L1120-L1128)
+---@see [LuaSyncedCtrl.cpp#L1120-L1128](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L1120-L1128)
 function Spring.GameOver(winningAllyTeamIDs) end
 
 ---Resources
 ---
 ---@section resources
----@see [LuaSyncedCtrl.cpp#L1159-L1162](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L1159-L1162)
+---@see [LuaSyncedCtrl.cpp#L1159-L1162](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L1159-L1162)
 
 ---Set tidal strength
 ---
 ---@param strength number?
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L1165-L1170](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L1165-L1170)
+---@see [LuaSyncedCtrl.cpp#L1165-L1170](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L1165-L1170)
 function Spring.SetTidal(strength) end
 
 ---Set wind strength
@@ -134,7 +134,7 @@ function Spring.SetTidal(strength) end
 ---@param minStrength number?
 ---@param maxStrength number?
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L1178-L1184](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L1178-L1184)
+---@see [LuaSyncedCtrl.cpp#L1178-L1184](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L1178-L1184)
 function Spring.SetWind(minStrength, maxStrength) end
 
 ---Adds metal or energy resources to the specified team.
@@ -144,7 +144,7 @@ function Spring.SetWind(minStrength, maxStrength) end
 ---@param type ResourceName
 ---@param amount number
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L1191-L1199](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L1191-L1199)
+---@see [LuaSyncedCtrl.cpp#L1191-L1199](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L1191-L1199)
 function Spring.AddTeamResource(teamID, type, amount) end
 
 ---Consumes metal or energy resources of the specified team.
@@ -154,7 +154,7 @@ function Spring.AddTeamResource(teamID, type, amount) end
 ---@param type ResourceName Resource type.
 ---@param amount number Amount of resource to use.
 ---@return boolean hadEnough True if enough of the resource type was available and was consumed, otherwise false.
----@see [LuaSyncedCtrl.cpp#L1228-L1237](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L1228-L1237)
+---@see [LuaSyncedCtrl.cpp#L1228-L1237](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L1228-L1237)
 function Spring.UseTeamResource(teamID, type, amount) end
 
 ---Consumes metal and/or energy resources of the specified team.
@@ -163,14 +163,14 @@ function Spring.UseTeamResource(teamID, type, amount) end
 ---@param teamID TeamID
 ---@param amount ResourceUsage
 ---@return boolean hadEnough True if enough of the resource type(s) were available and was consumed, otherwise false.
----@see [LuaSyncedCtrl.cpp#L1238-L1246](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L1238-L1246)
+---@see [LuaSyncedCtrl.cpp#L1238-L1246](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L1238-L1246)
 function Spring.UseTeamResource(teamID, amount) end
 
 ---@param teamID TeamID
 ---@param resource ResourceName|StorageName
 ---@param amount number
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L1323-L1329](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L1323-L1329)
+---@see [LuaSyncedCtrl.cpp#L1323-L1329](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L1323-L1329)
 function Spring.SetTeamResource(teamID, resource, amount) end
 
 ---Changes the resource amount for a team beyond which resources aren't stored but transferred to other allied teams if possible.
@@ -179,7 +179,7 @@ function Spring.SetTeamResource(teamID, resource, amount) end
 ---@param type ResourceName
 ---@param amount number
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L1373-L1380](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L1373-L1380)
+---@see [LuaSyncedCtrl.cpp#L1373-L1380](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L1373-L1380)
 function Spring.SetTeamShareLevel(teamID, type, amount) end
 
 ---Records resource excess for a team without moving resources.
@@ -191,7 +191,7 @@ function Spring.SetTeamShareLevel(teamID, type, amount) end
 ---@param type ResourceName
 ---@param excess number Amount wasted this tick.
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L1410-L1421](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L1410-L1421)
+---@see [LuaSyncedCtrl.cpp#L1410-L1421](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L1410-L1421)
 function Spring.AddTeamResourceExcessStats(teamID, type, excess) end
 
 ---Transfers resources between two teams.
@@ -205,7 +205,7 @@ function Spring.AddTeamResourceExcessStats(teamID, type, excess) end
 ---@param type ResourceName
 ---@param amount number
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L1456-L1468](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L1456-L1468)
+---@see [LuaSyncedCtrl.cpp#L1456-L1468](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L1456-L1468)
 function Spring.ShareTeamResource(teamID_src, teamID_recv, type, amount) end
 
 ---Parameters for los access
@@ -227,14 +227,14 @@ function Spring.ShareTeamResource(teamID_src, teamID_recv, type, amount) end
 ---@field public inlos boolean? readable if the unit is in LOS
 ---@field public inradar boolean? readable if the unit is in AirLOS
 ---@field public public boolean? readable by all
----@see [LuaSyncedCtrl.cpp#L1531-L1552](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L1531-L1552)
+---@see [LuaSyncedCtrl.cpp#L1531-L1552](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L1531-L1552)
 local losAccess = {}
 
 ---@param paramName string
 ---@param paramValue (number|string|boolean)? numeric paramValues in quotes will be converted to number.
 ---@param losAccess losAccess?
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L1615-L1621](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L1615-L1621)
+---@see [LuaSyncedCtrl.cpp#L1615-L1621](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L1615-L1621)
 function Spring.SetGameRulesParam(paramName, paramValue, losAccess) end
 
 ---@param teamID TeamID
@@ -242,7 +242,7 @@ function Spring.SetGameRulesParam(paramName, paramValue, losAccess) end
 ---@param paramValue (number|string|boolean)? numeric paramValues in quotes will be converted to number.
 ---@param losAccess losAccess?
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L1629-L1636](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L1629-L1636)
+---@see [LuaSyncedCtrl.cpp#L1629-L1636](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L1629-L1636)
 function Spring.SetTeamRulesParam(teamID, paramName, paramValue, losAccess) end
 
 ---@param playerID PlayerID
@@ -250,7 +250,7 @@ function Spring.SetTeamRulesParam(teamID, paramName, paramValue, losAccess) end
 ---@param paramValue (number|string|boolean)? numeric paramValues in quotes will be converted to number.
 ---@param losAccess losAccess?
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L1647-L1654](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L1647-L1654)
+---@see [LuaSyncedCtrl.cpp#L1647-L1654](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L1647-L1654)
 function Spring.SetPlayerRulesParam(playerID, paramName, paramValue, losAccess) end
 
 ---@param unitID UnitID
@@ -258,7 +258,7 @@ function Spring.SetPlayerRulesParam(playerID, paramName, paramValue, losAccess) 
 ---@param paramValue (number|string|boolean)? numeric paramValues in quotes will be converted to number.
 ---@param losAccess losAccess?
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L1670-L1678](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L1670-L1678)
+---@see [LuaSyncedCtrl.cpp#L1670-L1678](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L1670-L1678)
 function Spring.SetUnitRulesParam(unitID, paramName, paramValue, losAccess) end
 
 ---@param featureID FeatureID
@@ -266,7 +266,7 @@ function Spring.SetUnitRulesParam(unitID, paramName, paramValue, losAccess) end
 ---@param paramValue (number|string|boolean)? numeric paramValues in quotes will be converted to number.
 ---@param losAccess losAccess?
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L1691-L1698](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L1691-L1698)
+---@see [LuaSyncedCtrl.cpp#L1691-L1698](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L1691-L1698)
 function Spring.SetFeatureRulesParam(featureID, paramName, paramValue, losAccess) end
 
 ---@param unitID UnitID
@@ -274,13 +274,13 @@ function Spring.SetFeatureRulesParam(featureID, paramName, paramValue, losAccess
 ---@param retArgs integer Number of values to return.
 ---@param ... any Arguments
 ---@return integer ...
----@see [LuaSyncedCtrl.cpp#L1755-L1762](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L1755-L1762)
+---@see [LuaSyncedCtrl.cpp#L1755-L1762](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L1755-L1762)
 function Spring.CallCOBScript(unitID, funcName, retArgs, ...) end
 
 ---@param unitID UnitID
 ---@param funcName string
 ---@return integer? funcID
----@see [LuaSyncedCtrl.cpp#L1815-L1820](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L1815-L1820)
+---@see [LuaSyncedCtrl.cpp#L1815-L1820](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L1815-L1820)
 function Spring.GetCOBScriptID(unitID, funcName) end
 
 ---@see Spring.DestroyUnit
@@ -297,7 +297,7 @@ function Spring.GetCOBScriptID(unitID, funcName) end
 ---@param unitID UnitID? Request a specific unitID.
 ---@param builderID UnitID?
 ---@return UnitID? unitID The ID of the created unit, or `nil` if the unit could not be created.
----@see [LuaSyncedCtrl.cpp#L1854-L1871](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L1854-L1871)
+---@see [LuaSyncedCtrl.cpp#L1854-L1871](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L1854-L1871)
 function Spring.CreateUnit(unitDef, posX, posY, posZ, facing, teamID, build, flattenGround, unitID, builderID) end
 
 ---@see Spring.CreateUnit
@@ -307,7 +307,7 @@ function Spring.CreateUnit(unitDef, posX, posY, posZ, facing, teamID, build, fla
 ---@param attackerID UnitID?
 ---@param cleanupImmediately boolean? (Default: `false`) stronger version of reclaimed, removes the unit unconditionally and makes its ID available for immediate reuse (otherwise it takes a few frames)
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L1954-L1963](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L1954-L1963)
+---@see [LuaSyncedCtrl.cpp#L1954-L1963](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L1954-L1963)
 function Spring.DestroyUnit(unitID, selfd, reclaimed, attackerID, cleanupImmediately) end
 
 ---@param unitID UnitID
@@ -315,7 +315,7 @@ function Spring.DestroyUnit(unitID, selfd, reclaimed, attackerID, cleanupImmedia
 ---@param given boolean? (Default: `true`) if false, the unit is captured.
 ---@param adjustUnitLimit boolean? (Default: `false`) if true, also transfer the limit slot
 ---@return boolean successfulTransfer
----@see [LuaSyncedCtrl.cpp#L1998-L2005](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L1998-L2005)
+---@see [LuaSyncedCtrl.cpp#L1998-L2005](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L1998-L2005)
 function Spring.TransferUnit(unitID, newTeamID, given, adjustUnitLimit) end
 
 ---Transfer capacity of units from one team to another
@@ -328,53 +328,53 @@ function Spring.TransferUnit(unitID, newTeamID, given, adjustUnitLimit) end
 ---@param newTeamID TeamID
 ---@param transferAmnt integer
 ---@return boolean successfulTransfer Whether the max unit limit was successfully transferred.
----@see [LuaSyncedCtrl.cpp#L2057-L2069](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L2057-L2069)
+---@see [LuaSyncedCtrl.cpp#L2057-L2069](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L2057-L2069)
 function Spring.TransferTeamMaxUnits(fromTeamID, newTeamID, transferAmnt) end
 
 ---@param unitID UnitID
 ---@param where table<number,number> keys and values are, respectively and in this order: buildTime=amount, metalCost=amount, energyCost=amount
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L2101-L2106](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L2101-L2106)
+---@see [LuaSyncedCtrl.cpp#L2101-L2106](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L2101-L2106)
 function Spring.SetUnitCosts(unitID, where) end
 
 ---Unit Resourcing
 ---
 ---@section unitresourcing
----@see [LuaSyncedCtrl.cpp#L2225-L2228](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L2225-L2228)
+---@see [LuaSyncedCtrl.cpp#L2225-L2228](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L2225-L2228)
 
 ---@param unitID UnitID
 ---@param res string
 ---@param amount number
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L2230-L2236](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L2230-L2236)
+---@see [LuaSyncedCtrl.cpp#L2230-L2236](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L2230-L2236)
 function Spring.SetUnitResourcing(unitID, res, amount) end
 
 ---@param unitID UnitID
 ---@param res table<string,number> keys are: "[u|c][u|m][m|e]" unconditional | conditional, use | make, metal | energy. Values are amounts
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L2238-L2243](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L2238-L2243)
+---@see [LuaSyncedCtrl.cpp#L2238-L2243](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L2238-L2243)
 function Spring.SetUnitResourcing(unitID, res) end
 
 ---Unit Storage
 ---
 ---@section unitstorage
----@see [LuaSyncedCtrl.cpp#L2271-L2274](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L2271-L2274)
+---@see [LuaSyncedCtrl.cpp#L2271-L2274](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L2271-L2274)
 
 ---@param unitID UnitID
 ---@param res string
 ---@param amount number
----@see [LuaSyncedCtrl.cpp#L2276-L2281](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L2276-L2281)
+---@see [LuaSyncedCtrl.cpp#L2276-L2281](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L2276-L2281)
 function Spring.SetUnitStorage(unitID, res, amount) end
 
 ---@param unitID UnitID
 ---@param res ResourceUsage keys are: "[m|e]" metal | energy. Values are amounts
----@see [LuaSyncedCtrl.cpp#L2283-L2287](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L2283-L2287)
+---@see [LuaSyncedCtrl.cpp#L2283-L2287](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L2283-L2287)
 function Spring.SetUnitStorage(unitID, res) end
 
 ---@param unitID UnitID
 ---@param tooltip string
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L2315-L2320](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L2315-L2320)
+---@see [LuaSyncedCtrl.cpp#L2315-L2320](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L2315-L2320)
 function Spring.SetUnitTooltip(unitID, tooltip) end
 
 ---@class SetUnitHealthAmounts
@@ -383,7 +383,7 @@ function Spring.SetUnitTooltip(unitID, tooltip) end
 ---@field capture number? Set the unit's capture progress.
 ---@field paralyze number? Set the unit's paralyze damage.
 ---@field build number? Set the unit's build progress.
----@see [LuaSyncedCtrl.cpp#L2338-L2345](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L2338-L2345)
+---@see [LuaSyncedCtrl.cpp#L2338-L2345](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L2338-L2345)
 local SetUnitHealthAmounts = {}
 
 ---Note, if your game's custom shading framework doesn't support reverting into nanoframes
@@ -393,20 +393,20 @@ local SetUnitHealthAmounts = {}
 ---@param health number|SetUnitHealthAmounts If a number, sets the units health to that value. Pass a table to update health, capture progress, paralyze damage, and build progress.
 ---@return nil
 ---@see SetUnitHealthAmounts
----@see [LuaSyncedCtrl.cpp#L2347-L2358](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L2347-L2358)
+---@see [LuaSyncedCtrl.cpp#L2347-L2358](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L2347-L2358)
 function Spring.SetUnitHealth(unitID, health) end
 
 ---@param unitID UnitID
 ---@param maxHealth number
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L2410-L2415](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L2410-L2415)
+---@see [LuaSyncedCtrl.cpp#L2410-L2415](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L2410-L2415)
 function Spring.SetUnitMaxHealth(unitID, maxHealth) end
 
 ---@param unitID UnitID
 ---@param stockpile integer?
 ---@param buildPercent number?
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L2429-L2435](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L2429-L2435)
+---@see [LuaSyncedCtrl.cpp#L2429-L2435](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L2429-L2435)
 function Spring.SetUnitStockpile(unitID, stockpile, buildPercent) end
 
 ---Parameter for weapon states
@@ -431,21 +431,21 @@ function Spring.SetUnitStockpile(unitID, stockpile, buildPercent) end
 ---@field avoidFlags integer?
 ---@field collisionFlags integer?
 ---@field ttl number? How many seconds the projectile should live
----@see [LuaSyncedCtrl.cpp#L2460-L2482](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L2460-L2482)
+---@see [LuaSyncedCtrl.cpp#L2460-L2482](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L2460-L2482)
 local WeaponState = {}
 
 ---@param unitID UnitID
 ---@param forceUseWeapons number?
 ---@param allowUseWeapons number?
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L2568-L2575](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L2568-L2575)
+---@see [LuaSyncedCtrl.cpp#L2568-L2575](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L2568-L2575)
 function Spring.SetUnitUseWeapons(unitID, forceUseWeapons, allowUseWeapons) end
 
 ---@param unitID UnitID
 ---@param weaponNum integer
 ---@param states WeaponState
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L2588-L2594](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L2588-L2594)
+---@see [LuaSyncedCtrl.cpp#L2588-L2594](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L2588-L2594)
 function Spring.SetUnitWeaponState(unitID, weaponNum, states) end
 
 ---@param unitID UnitID
@@ -453,7 +453,7 @@ function Spring.SetUnitWeaponState(unitID, weaponNum, states) end
 ---@param key string
 ---@param value number
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L2596-L2603](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L2596-L2603)
+---@see [LuaSyncedCtrl.cpp#L2596-L2603](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L2596-L2603)
 function Spring.SetUnitWeaponState(unitID, weaponNum, key, value) end
 
 ---Parameters for damage
@@ -473,14 +473,14 @@ function Spring.SetUnitWeaponState(unitID, weaponNum, key, value) end
 ---@field damageAreaOfEffect number
 ---@field edgeEffectiveness number
 ---@field explosionSpeed number
----@see [LuaSyncedCtrl.cpp#L2635-L2652](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L2635-L2652)
+---@see [LuaSyncedCtrl.cpp#L2635-L2652](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L2635-L2652)
 local WeaponDamages = {}
 
 ---@param unitID UnitID
 ---@param weaponNum integer|"selfDestruct"|"explode"
 ---@param damages WeaponDamages
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L2723-L2729](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L2723-L2729)
+---@see [LuaSyncedCtrl.cpp#L2723-L2729](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L2723-L2729)
 function Spring.SetUnitWeaponDamages(unitID, weaponNum, damages) end
 
 ---@param unitID UnitID
@@ -488,13 +488,13 @@ function Spring.SetUnitWeaponDamages(unitID, weaponNum, damages) end
 ---@param key string
 ---@param value number
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L2730-L2737](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L2730-L2737)
+---@see [LuaSyncedCtrl.cpp#L2730-L2737](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L2730-L2737)
 function Spring.SetUnitWeaponDamages(unitID, weaponNum, key, value) end
 
 ---@param unitID UnitID
 ---@param maxRange number
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L2783-L2788](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L2783-L2788)
+---@see [LuaSyncedCtrl.cpp#L2783-L2788](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L2783-L2788)
 function Spring.SetUnitMaxRange(unitID, maxRange) end
 
 ---@see Spring.AddUnitExperience
@@ -502,7 +502,7 @@ function Spring.SetUnitMaxRange(unitID, maxRange) end
 ---@param unitID UnitID
 ---@param experience number
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L2801-L2808](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L2801-L2808)
+---@see [LuaSyncedCtrl.cpp#L2801-L2808](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L2801-L2808)
 function Spring.SetUnitExperience(unitID, experience) end
 
 ---@see Spring.SetUnitExperience
@@ -510,37 +510,37 @@ function Spring.SetUnitExperience(unitID, experience) end
 ---@param unitID UnitID
 ---@param deltaExperience number Can be negative to subtract, but the unit will never have negative total afterwards
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L2820-L2827](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L2820-L2827)
+---@see [LuaSyncedCtrl.cpp#L2820-L2827](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L2820-L2827)
 function Spring.AddUnitExperience(unitID, deltaExperience) end
 
 ---@param unitID UnitID
 ---@param armored boolean?
 ---@param armorMultiple number?
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L2841-L2847](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L2841-L2847)
+---@see [LuaSyncedCtrl.cpp#L2841-L2847](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L2841-L2847)
 function Spring.SetUnitArmored(unitID, armored, armorMultiple) end
 
 ---@alias LosTable table<"los"|"radar"|"prevLos"|"contRadar",boolean>
----@see [LuaSyncedCtrl.cpp#L2914-L2916](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L2914-L2916)
+---@see [LuaSyncedCtrl.cpp#L2914-L2916](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L2914-L2916)
 
 ---@enum LosMask
 ---@x_helper
----@see [LuaSyncedCtrl.cpp#L2918-L2925](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L2918-L2925)
+---@see [LuaSyncedCtrl.cpp#L2918-L2925](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L2918-L2925)
 LosMask = {
 	---the unit is currently in the los of the allyteam
-	---@see [LuaSyncedCtrl.cpp#L2918-L2925](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L2918-L2925)
+	---@see [LuaSyncedCtrl.cpp#L2918-L2925](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L2918-L2925)
 	INLOS = 1,
 
 	---the unit is currently in radar from the allyteam
-	---@see [LuaSyncedCtrl.cpp#L2918-L2925](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L2918-L2925)
+	---@see [LuaSyncedCtrl.cpp#L2918-L2925](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L2918-L2925)
 	INRADAR = 2,
 
 	---the unit has previously been in los from the allyteam
-	---@see [LuaSyncedCtrl.cpp#L2918-L2925](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L2918-L2925)
+	---@see [LuaSyncedCtrl.cpp#L2918-L2925](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L2918-L2925)
 	PREVLOS = 4,
 
 	---the unit has continuously been in radar since it was last inlos by the allyteam
-	---@see [LuaSyncedCtrl.cpp#L2918-L2925](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L2918-L2925)
+	---@see [LuaSyncedCtrl.cpp#L2918-L2925](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L2918-L2925)
 	CONTRADAR = 8
 }
 
@@ -553,7 +553,7 @@ LosMask = {
 ---@param unitID UnitID
 ---@param allyTeam AllyTeamID
 ---@param losTypes LosTable|LosMask|integer A bitmask of `LosMask` bits or a table. True bits disable engine updates to visibility.
----@see [LuaSyncedCtrl.cpp#L2927-L2938](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L2927-L2938)
+---@see [LuaSyncedCtrl.cpp#L2927-L2938](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L2927-L2938)
 function Spring.SetUnitLosMask(unitID, allyTeam, losTypes) end
 
 ---Set current visibility status for a unit and team
@@ -576,7 +576,7 @@ function Spring.SetUnitLosMask(unitID, allyTeam, losTypes) end
 ---@param unitID UnitID
 ---@param allyTeam AllyTeamID
 ---@param losTypes LosTable|LosMask|integer A bitmask of `LosMask` bits or a table.
----@see [LuaSyncedCtrl.cpp#L2963-L2984](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L2963-L2984)
+---@see [LuaSyncedCtrl.cpp#L2963-L2984](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L2963-L2984)
 function Spring.SetUnitLosState(unitID, allyTeam, losTypes) end
 
 ---If the 2nd argument is a number, the value works like this:
@@ -594,25 +594,25 @@ function Spring.SetUnitLosState(unitID, allyTeam, losTypes) end
 ---@param cloak (boolean|number)?
 ---@param cloakArg (boolean|number)?
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L3006-L3024](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L3006-L3024)
+---@see [LuaSyncedCtrl.cpp#L3006-L3024](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L3006-L3024)
 function Spring.SetUnitCloak(unitID, cloak, cloakArg) end
 
 ---@param unitID UnitID
 ---@param stealth boolean
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L3055-L3060](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L3055-L3060)
+---@see [LuaSyncedCtrl.cpp#L3055-L3060](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L3055-L3060)
 function Spring.SetUnitStealth(unitID, stealth) end
 
 ---@param unitID UnitID
 ---@param sonarStealth boolean
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L3073-L3078](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L3073-L3078)
+---@see [LuaSyncedCtrl.cpp#L3073-L3078](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L3073-L3078)
 function Spring.SetUnitSonarStealth(unitID, sonarStealth) end
 
 ---@param unitID UnitID
 ---@param seismicSignature number
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L3090-L3095](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L3090-L3095)
+---@see [LuaSyncedCtrl.cpp#L3090-L3095](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L3090-L3095)
 function Spring.SetUnitSeismicSignature(unitID, seismicSignature) end
 
 ---Set whether unit leaves static radar ghosts.
@@ -620,7 +620,7 @@ function Spring.SetUnitSeismicSignature(unitID, seismicSignature) end
 ---@number unitID
 ---@param leavesGhost boolean
 ---@param leaveDeadGhost boolean? (Default: `false`) leave a dead ghost behind if disabling and the unit had a live static ghost.
----@see [LuaSyncedCtrl.cpp#L3106-L3113](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L3106-L3113)
+---@see [LuaSyncedCtrl.cpp#L3106-L3113](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L3106-L3113)
 function Spring.SetUnitLeavesGhost(leavesGhost, leaveDeadGhost) end
 
 ---Start, restart or cancel a unit's self-destruct countdown, whether or not its unit def has `canSelfD`.
@@ -630,26 +630,26 @@ function Spring.SetUnitLeavesGhost(leavesGhost, leaveDeadGhost) end
 ---@param unitID UnitID
 ---@param seconds number? Seconds until the unit self-destructs, `nil` cancels the countdown. `0` self-destructs it during this call unless it is stunned.
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L3128-L3136](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L3128-L3136)
+---@see [LuaSyncedCtrl.cpp#L3128-L3136](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L3128-L3136)
 function Spring.SetUnitSelfDTime(unitID, seconds) end
 
 ---@param unitID UnitID
 ---@param alwaysVisible boolean
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L3170-L3175](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L3170-L3175)
+---@see [LuaSyncedCtrl.cpp#L3170-L3175](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L3170-L3175)
 function Spring.SetUnitAlwaysVisible(unitID, alwaysVisible) end
 
 ---@param unitID UnitID
 ---@param useAirLos boolean
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L3182-L3188](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L3182-L3188)
+---@see [LuaSyncedCtrl.cpp#L3182-L3188](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L3182-L3188)
 function Spring.SetUnitUseAirLos(unitID, useAirLos) end
 
 ---@param unitID UnitID
 ---@param depth number corresponds to metal extraction rate
 ---@param range number? similar to "extractsMetal" in unitDefs.
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L3195-L3201](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L3195-L3201)
+---@see [LuaSyncedCtrl.cpp#L3195-L3201](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L3195-L3201)
 function Spring.SetUnitMetalExtraction(unitID, depth, range) end
 
 ---See also harvestStorage UnitDef tag.
@@ -657,14 +657,14 @@ function Spring.SetUnitMetalExtraction(unitID, depth, range) end
 ---@param unitID UnitID
 ---@param metal number?
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L3222-L3228](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L3222-L3228)
+---@see [LuaSyncedCtrl.cpp#L3222-L3228](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L3222-L3228)
 function Spring.SetUnitHarvestStorage(unitID, metal) end
 
 ---@param unitID UnitID
 ---@param paramName string one of `buildRange`|`buildDistance`|`buildRange3D`
 ---@param value (number|boolean)? boolean when `paramName` is `buildRange3D`, otherwise number.
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L3243-L3250](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L3243-L3250)
+---@see [LuaSyncedCtrl.cpp#L3243-L3250](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L3243-L3250)
 function Spring.SetUnitBuildParams(unitID, paramName, value) end
 
 ---@param builderID UnitID
@@ -674,7 +674,7 @@ function Spring.SetUnitBuildParams(unitID, paramName, value) end
 ---@param captureSpeed number?
 ---@param terraformSpeed number?
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L3277-L3286](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L3277-L3286)
+---@see [LuaSyncedCtrl.cpp#L3277-L3286](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L3277-L3286)
 function Spring.SetUnitBuildSpeed(builderID, buildSpeed, repairSpeed, reclaimSpeed, captureSpeed, terraformSpeed) end
 
 ---Sets what orders a builder or a factory can accept.
@@ -693,7 +693,7 @@ function Spring.SetUnitBuildSpeed(builderID, buildSpeed, repairSpeed, reclaimSpe
 ---@param canCapture boolean?
 ---@param canRestore boolean?
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L3327-L3345](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L3327-L3345)
+---@see [LuaSyncedCtrl.cpp#L3327-L3345](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L3327-L3345)
 function Spring.SetUnitWorkerCapabilities(unitID, canAssist, canRepair, canReclaim, canResurrect, canCapture, canRestore) end
 
 ---This saves a lot of engine calls, by replacing: function script.QueryNanoPiece() return currentpiece end
@@ -702,7 +702,7 @@ function Spring.SetUnitWorkerCapabilities(unitID, canAssist, canRepair, canRecla
 ---@param builderID UnitID
 ---@param pieces table
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L3368-L3378](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L3368-L3378)
+---@see [LuaSyncedCtrl.cpp#L3368-L3378](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L3368-L3378)
 function Spring.SetUnitNanoPieces(builderID, pieces) end
 
 ---@param unitID UnitID
@@ -714,13 +714,13 @@ function Spring.SetUnitNanoPieces(builderID, pieces) end
 ---@param blockEnemyPushing boolean? Enable or disable blocking enemy pushing, or no change if `nil`.
 ---@param blockHeightChanges boolean? Enable or disable blocking height changes, or no change if `nil`.
 ---@return boolean isBlocking
----@see [LuaSyncedCtrl.cpp#L3428-L3439](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L3428-L3439)
+---@see [LuaSyncedCtrl.cpp#L3428-L3439](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L3428-L3439)
 function Spring.SetUnitBlocking(unitID, isBlocking, isSolidObjectCollidable, isProjectileCollidable, isRaySegmentCollidable, crushable, blockEnemyPushing, blockHeightChanges) end
 
 ---@param unitID UnitID
 ---@param crashing boolean?
 ---@return boolean success
----@see [LuaSyncedCtrl.cpp#L3446-L3451](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L3446-L3451)
+---@see [LuaSyncedCtrl.cpp#L3446-L3451](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L3446-L3451)
 function Spring.SetUnitCrashing(unitID, crashing) end
 
 ---@param unitID UnitID
@@ -728,14 +728,14 @@ function Spring.SetUnitCrashing(unitID, crashing) end
 ---@param enabled boolean?
 ---@param power number?
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L3481-L3488](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L3481-L3488)
+---@see [LuaSyncedCtrl.cpp#L3481-L3488](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L3481-L3488)
 function Spring.SetUnitShieldState(unitID, weaponID, enabled, power) end
 
 ---@param unitID UnitID
 ---@param weaponID integer? (optional if the unit only has one shield)
 ---@param rechargeTime number? (in seconds; emulates a regular hit if nil)
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L3519-L3525](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L3519-L3525)
+---@see [LuaSyncedCtrl.cpp#L3519-L3525](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L3519-L3525)
 function Spring.SetUnitShieldRechargeDelay(unitID, weaponID, rechargeTime) end
 
 ---@param unitID UnitID
@@ -744,30 +744,30 @@ function Spring.SetUnitShieldRechargeDelay(unitID, weaponID, rechargeTime) end
 ---@param y number? only when type is "dir"
 ---@param z number? only when type is "dir"
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L3556-L3564](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L3556-L3564)
+---@see [LuaSyncedCtrl.cpp#L3556-L3564](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L3556-L3564)
 function Spring.SetUnitFlanking(unitID, type, arg1, y, z) end
 
 ---@param unitID UnitID
 ---@param Physical number[bit] state bit
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L3603-L3608](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L3603-L3608)
+---@see [LuaSyncedCtrl.cpp#L3603-L3608](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L3603-L3608)
 function Spring.SetUnitPhysicalStateBit(unitID, Physical) end
 
 ---@param unitID UnitID
 ---@return integer physicalState Unit's PhysicalState bitmask
----@see [LuaSyncedCtrl.cpp#L3622-L3626](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L3622-L3626)
+---@see [LuaSyncedCtrl.cpp#L3622-L3626](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L3622-L3626)
 function Spring.GetUnitPhysicalState(unitID) end
 
 ---@param unitID UnitID
 ---@param neutral boolean
 ---@return nil|boolean setNeutral
----@see [LuaSyncedCtrl.cpp#L3645-L3652](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L3645-L3652)
+---@see [LuaSyncedCtrl.cpp#L3645-L3652](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L3645-L3652)
 function Spring.SetUnitNeutral(unitID, neutral) end
 
 ---@param unitID UnitID
 ---@param reclaimable boolean
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L3664-L3669](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L3664-L3669)
+---@see [LuaSyncedCtrl.cpp#L3664-L3669](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L3664-L3669)
 function Spring.SetUnitReclaimable(unitID, reclaimable) end
 
 ---Defines a unit's target.
@@ -779,7 +779,7 @@ function Spring.SetUnitReclaimable(unitID, reclaimable) end
 ---@param dontForceTarget boolean?
 ---@param weaponNum integer? (Default: `-1`)
 ---@return boolean success
----@see [LuaSyncedCtrl.cpp#L3682-L3692](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L3682-L3692)
+---@see [LuaSyncedCtrl.cpp#L3682-L3692](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L3682-L3692)
 function Spring.SetUnitTarget(unitID, enemyUnitID, dgun, userTarget, dontForceTarget, weaponNum) end
 
 ---@param unitID UnitID
@@ -791,7 +791,7 @@ function Spring.SetUnitTarget(unitID, enemyUnitID, dgun, userTarget, dontForceTa
 ---@param dontForceTarget boolean?
 ---@param weaponNum integer? (Default: `-1`)
 ---@return boolean success
----@see [LuaSyncedCtrl.cpp#L3694-L3705](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L3694-L3705)
+---@see [LuaSyncedCtrl.cpp#L3694-L3705](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L3694-L3705)
 function Spring.SetUnitTarget(unitID, x, y, z, dgun, userTarget, dontForceTarget, weaponNum) end
 
 ---@param unitID UnitID
@@ -803,14 +803,14 @@ function Spring.SetUnitTarget(unitID, x, y, z, dgun, userTarget, dontForceTarget
 ---@param apZ number new positionZ that enemies aim at on this unit
 ---@param relative boolean? (Default: `false`) are the new coordinates relative to world (false) or unit (true) coordinates? Also, note that apy is inverted!
 ---@return boolean success
----@see [LuaSyncedCtrl.cpp#L3764-L3775](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L3764-L3775)
+---@see [LuaSyncedCtrl.cpp#L3764-L3775](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L3764-L3775)
 function Spring.SetUnitMidAndAimPos(unitID, mpX, mpY, mpZ, apX, apY, apZ, relative) end
 
 ---@param unitID UnitID
 ---@param radius number?
 ---@param height number?
 ---@return boolean success
----@see [LuaSyncedCtrl.cpp#L3812-L3818](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L3812-L3818)
+---@see [LuaSyncedCtrl.cpp#L3812-L3818](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L3812-L3818)
 function Spring.SetUnitRadiusAndHeight(unitID, radius, height) end
 
 ---Sets the unit's radius for when targeted by build, repair, reclaim-type commands.
@@ -818,7 +818,7 @@ function Spring.SetUnitRadiusAndHeight(unitID, radius, height) end
 ---@param unitID UnitID
 ---@param build number radius for when targeted by build, repair, reclaim-type commands.
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L3848-L3854](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L3848-L3854)
+---@see [LuaSyncedCtrl.cpp#L3848-L3854](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L3848-L3854)
 function Spring.SetUnitBuildeeRadius(unitID, build) end
 
 ---Changes the pieces hierarchy of a unit by attaching a piece to a new parent.
@@ -827,7 +827,7 @@ function Spring.SetUnitBuildeeRadius(unitID, build) end
 ---@param AlteredPiece integer
 ---@param ParentPiece integer
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L3868-L3875](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L3868-L3875)
+---@see [LuaSyncedCtrl.cpp#L3868-L3875](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L3868-L3875)
 function Spring.SetUnitPieceParent(unitID, AlteredPiece, ParentPiece) end
 
 ---Sets the local (i.e. parent-relative) matrix of the given piece.
@@ -838,7 +838,7 @@ function Spring.SetUnitPieceParent(unitID, AlteredPiece, ParentPiece) end
 ---@param pieceNum integer
 ---@param matrix number[] an array of 16 floats
 ---@return boolean? valid whether the matrix can be used for the purpose of defining the piece spatial transformation. Blocks the piece animation, if true.
----@see [LuaSyncedCtrl.cpp#L3909-L3919](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L3909-L3919)
+---@see [LuaSyncedCtrl.cpp#L3909-L3919](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L3909-L3919)
 function Spring.SetUnitPieceMatrix(unitID, pieceNum, matrix) end
 
 ---```cpp
@@ -874,7 +874,7 @@ function Spring.SetUnitPieceMatrix(unitID, pieceNum, matrix) end
 ---@param tType integer
 ---@param Axis integer
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L3927-L3962](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L3927-L3962)
+---@see [LuaSyncedCtrl.cpp#L3927-L3962](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L3927-L3962)
 function Spring.SetUnitCollisionVolumeData(unitID, scaleX, scaleY, scaleZ, offsetX, offsetY, offsetZ, vType, tType, Axis) end
 
 ---@param unitID UnitID
@@ -889,21 +889,21 @@ function Spring.SetUnitCollisionVolumeData(unitID, scaleX, scaleY, scaleZ, offse
 ---@param volumeType integer?
 ---@param primaryAxis integer?
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L3969-L3983](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L3969-L3983)
+---@see [LuaSyncedCtrl.cpp#L3969-L3983](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L3969-L3983)
 function Spring.SetUnitPieceCollisionVolumeData(unitID, pieceIndex, enable, scaleX, scaleY, scaleZ, offsetX, offsetY, offsetZ, volumeType, primaryAxis) end
 
 ---@param unitID UnitID
 ---@param pieceIndex integer
 ---@param visible boolean
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L3990-L3997](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L3990-L3997)
+---@see [LuaSyncedCtrl.cpp#L3990-L3997](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L3990-L3997)
 function Spring.SetUnitPieceVisible(unitID, pieceIndex, visible) end
 
 ---@param unitID UnitID
 ---@param type "los"|"airLos"|"radar"|"sonar"|"seismic"|"radarJammer"|"sonarJammer"
 ---@param radius integer
 ---@return integer? newRadius New radius, or `nil` if unit is invalid.
----@see [LuaSyncedCtrl.cpp#L4004-L4010](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L4004-L4010)
+---@see [LuaSyncedCtrl.cpp#L4004-L4010](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L4004-L4010)
 function Spring.SetUnitSensorRadius(unitID, type, radius) end
 
 ---Sets a unit's radar wobble
@@ -922,7 +922,7 @@ function Spring.SetUnitSensorRadius(unitID, type, radius) end
 ---@param posErrorDeltaZ number?
 ---@param nextPosErrorUpdate integer?
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L4053-L4070](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L4053-L4070)
+---@see [LuaSyncedCtrl.cpp#L4053-L4070](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L4053-L4070)
 function Spring.SetUnitPosErrorParams(unitID, posErrorVectorX, posErrorVectorY, posErrorVectorZ, posErrorDeltaX, posErrorDeltaY, posErrorDeltaZ, nextPosErrorUpdate) end
 
 ---Used by default commands to get in build-, attackrange etc.
@@ -935,7 +935,7 @@ function Spring.SetUnitPosErrorParams(unitID, posErrorVectorX, posErrorVectorY, 
 ---@param moveSpeed number?
 ---@param moveRaw boolean?
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L4094-L4105](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L4094-L4105)
+---@see [LuaSyncedCtrl.cpp#L4094-L4105](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L4094-L4105)
 function Spring.SetUnitMoveGoal(unitID, goalX, goalY, goalZ, goalRadius, moveSpeed, moveRaw) end
 
 ---Used in conjunction with Spring.UnitAttach et al. to re-implement old airbase & fuel system in Lua.
@@ -946,13 +946,13 @@ function Spring.SetUnitMoveGoal(unitID, goalX, goalY, goalZ, goalRadius, moveSpe
 ---@param goalZ number
 ---@param goalRadius number?
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L4130-L4139](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L4130-L4139)
+---@see [LuaSyncedCtrl.cpp#L4130-L4139](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L4130-L4139)
 function Spring.SetUnitLandGoal(unitID, goalX, goalY, goalZ, goalRadius) end
 
 ---@param unitID UnitID
 ---@param maneuver boolean?
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L4160-L4165](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L4160-L4165)
+---@see [LuaSyncedCtrl.cpp#L4160-L4165](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L4160-L4165)
 function Spring.ClearUnitGoal(unitID, maneuver) end
 
 ---@param unitID UnitID
@@ -969,13 +969,13 @@ function Spring.ClearUnitGoal(unitID, maneuver) end
 ---@param dragY number
 ---@param dragZ number
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L4178-L4194](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L4178-L4194)
+---@see [LuaSyncedCtrl.cpp#L4178-L4194](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L4178-L4194)
 function Spring.SetUnitPhysics(unitID, posX, posY, posZ, velX, velY, velZ, rotX, rotY, rotZ, dragX, dragY, dragZ) end
 
 ---@param unitID UnitID
 ---@param mass number
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L4200-L4205](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L4200-L4205)
+---@see [LuaSyncedCtrl.cpp#L4200-L4205](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L4200-L4205)
 function Spring.SetUnitMass(unitID, mass) end
 
 ---Set unit position (2D)
@@ -987,7 +987,7 @@ function Spring.SetUnitMass(unitID, mass) end
 ---@param z number
 ---@param floating boolean? (Default: `false`) If true, over water the position is on surface. If false, on seafloor.
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L4212-L4222](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L4212-L4222)
+---@see [LuaSyncedCtrl.cpp#L4212-L4222](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L4212-L4222)
 function Spring.SetUnitPosition(unitID, x, z, floating) end
 
 ---Set unit position (3D)
@@ -999,7 +999,7 @@ function Spring.SetUnitPosition(unitID, x, z, floating) end
 ---@param y number
 ---@param z number
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L4225-L4235](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L4225-L4235)
+---@see [LuaSyncedCtrl.cpp#L4225-L4235](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L4225-L4235)
 function Spring.SetUnitPosition(unitID, x, y, z) end
 
 ---Note: PYR order
@@ -1009,7 +1009,7 @@ function Spring.SetUnitPosition(unitID, x, y, z) end
 ---@param yaw number Rotation in Y axis
 ---@param roll number Rotation in Z axis
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L4267-L4275](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L4267-L4275)
+---@see [LuaSyncedCtrl.cpp#L4267-L4275](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L4267-L4275)
 function Spring.SetUnitRotation(unitID, pitch, yaw, roll) end
 
 ---Set unit front direction vector. The vector is normalized in
@@ -1022,7 +1022,7 @@ function Spring.SetUnitRotation(unitID, pitch, yaw, roll) end
 ---@param fronty number
 ---@param frontz number
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L4282-L4295](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L4282-L4295)
+---@see [LuaSyncedCtrl.cpp#L4282-L4295](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L4282-L4295)
 function Spring.SetUnitDirection(unitID, frontx, fronty, frontz) end
 
 ---Set unit front and right direction vectors.
@@ -1037,7 +1037,7 @@ function Spring.SetUnitDirection(unitID, frontx, fronty, frontz) end
 ---@param righty number
 ---@param rightz number
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L4297-L4311](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L4297-L4311)
+---@see [LuaSyncedCtrl.cpp#L4297-L4311](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L4297-L4311)
 function Spring.SetUnitDirection(unitID, frontx, fronty, frontz, rightx, righty, rightz) end
 
 ---Integer in range `[-32768, 32767]` that represents a 2D (xz plane) unit
@@ -1058,7 +1058,7 @@ function Spring.SetUnitDirection(unitID, frontx, fronty, frontz, rightx, righty,
 ---```
 ---
 ---@alias Heading integer
----@see [LuaSyncedCtrl.cpp#L4317-L4335](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L4317-L4335)
+---@see [LuaSyncedCtrl.cpp#L4317-L4335](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L4317-L4335)
 
 ---Use this call to set up unit direction in a robust way. If unit was
 ---completely upright, new `{upx, upy, upz}` direction will be used as new "up"
@@ -1070,7 +1070,7 @@ function Spring.SetUnitDirection(unitID, frontx, fronty, frontz, rightx, righty,
 ---@param upy number
 ---@param upz number
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L4337-L4349](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L4337-L4349)
+---@see [LuaSyncedCtrl.cpp#L4337-L4349](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L4337-L4349)
 function Spring.SetUnitHeadingAndUpDir(unitID, heading, upx, upy, upz) end
 
 ---Set the velocity of a Unit
@@ -1080,7 +1080,7 @@ function Spring.SetUnitHeadingAndUpDir(unitID, heading, upx, upy, upz) end
 ---@param velX number Velocity x component in elmos/frame.
 ---@param velY number Velocity y component in elmos/frame.
 ---@param velZ number Velocity z component in elmos/frame.
----@see [LuaSyncedCtrl.cpp#L4355-L4363](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L4355-L4363)
+---@see [LuaSyncedCtrl.cpp#L4355-L4363](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L4355-L4363)
 function Spring.SetUnitVelocity(unitID, velX, velY, velZ) end
 
 ---@param unitID UnitID
@@ -1091,7 +1091,7 @@ function Spring.SetUnitVelocity(unitID, velX, velY, velZ) end
 ---@param spherical boolean?
 ---@param forced boolean?
 ---@return nil|number buggerOff
----@see [LuaSyncedCtrl.cpp#L4370-L4381](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L4370-L4381)
+---@see [LuaSyncedCtrl.cpp#L4370-L4381](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L4370-L4381)
 function Spring.SetFactoryBuggerOff(unitID, buggerOff, offset, radius, relHeading, spherical, forced) end
 
 ---@param x number
@@ -1104,7 +1104,7 @@ function Spring.SetFactoryBuggerOff(unitID, buggerOff, offset, radius, relHeadin
 ---@param excludeUnitID UnitID?
 ---@param excludeUnitDefIDs UnitDefID[]?
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L4404-L4417](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L4404-L4417)
+---@see [LuaSyncedCtrl.cpp#L4404-L4417](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L4404-L4417)
 function Spring.BuggerOff(x, y, z, radius, teamID, spherical, forced, excludeUnitID, excludeUnitDefIDs) end
 
 ---Apply damage to feature
@@ -1126,7 +1126,7 @@ function Spring.BuggerOff(x, y, z, radius, teamID, spherical, forced, excludeUni
 ---@param impulseZ number?
 ---@see SyncedCallins:FeaturePreDamaged
 ---@see SyncedCallins:FeatureDamaged
----@see [LuaSyncedCtrl.cpp#L4473-L4495](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L4473-L4495)
+---@see [LuaSyncedCtrl.cpp#L4473-L4495](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L4473-L4495)
 function Spring.AddFeatureDamage(featureID, damage, paralyze, attackerID, weaponID, impulseX, impulseY, impulseZ) end
 
 ---@param unitID UnitID
@@ -1138,7 +1138,7 @@ function Spring.AddFeatureDamage(featureID, damage, paralyze, attackerID, weapon
 ---@param impulseY number?
 ---@param impulseZ number?
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L4518-L4530](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L4518-L4530)
+---@see [LuaSyncedCtrl.cpp#L4518-L4530](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L4518-L4530)
 function Spring.AddUnitDamage(unitID, damage, paralyze, attackerID, weaponID, impulseX, impulseY, impulseZ) end
 
 ---@param unitID UnitID
@@ -1147,55 +1147,55 @@ function Spring.AddUnitDamage(unitID, damage, paralyze, attackerID, weaponID, im
 ---@param z number
 ---@param decayRate number?
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L4555-L4563](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L4555-L4563)
+---@see [LuaSyncedCtrl.cpp#L4555-L4563](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L4555-L4563)
 function Spring.AddUnitImpulse(unitID, x, y, z, decayRate) end
 
 ---@param unitID UnitID
 ---@param pindSize number
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L4580-L4585](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L4580-L4585)
+---@see [LuaSyncedCtrl.cpp#L4580-L4585](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L4580-L4585)
 function Spring.AddUnitSeismicPing(unitID, pindSize) end
 
 ---@param unitID UnitID
 ---@param resource string "m" | "e"
 ---@param amount number
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L4600-L4606](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L4600-L4606)
+---@see [LuaSyncedCtrl.cpp#L4600-L4606](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L4600-L4606)
 function Spring.AddUnitResource(unitID, resource, amount) end
 
 ---@param unitID UnitID
 ---@param resource ResourceName
 ---@param amount number
 ---@return boolean? okay
----@see [LuaSyncedCtrl.cpp#L4629-L4635](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L4629-L4635)
+---@see [LuaSyncedCtrl.cpp#L4629-L4635](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L4629-L4635)
 function Spring.UseUnitResource(unitID, resource, amount) end
 
 ---@param unitID UnitID
 ---@param resources ResourceUsage
 ---@return boolean? okay
----@see [LuaSyncedCtrl.cpp#L4637-L4642](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L4637-L4642)
+---@see [LuaSyncedCtrl.cpp#L4637-L4642](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L4637-L4642)
 function Spring.UseUnitResource(unitID, resources) end
 
 ---@param unitID UnitID
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L4707-L4712](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L4707-L4712)
+---@see [LuaSyncedCtrl.cpp#L4707-L4712](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L4707-L4712)
 function Spring.AddObjectDecal(unitID) end
 
 ---@param unitID UnitID
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L4725-L4729](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L4725-L4729)
+---@see [LuaSyncedCtrl.cpp#L4725-L4729](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L4725-L4729)
 function Spring.RemoveObjectDecal(unitID) end
 
 ---@param x number
 ---@param z number
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L4748-L4753](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L4748-L4753)
+---@see [LuaSyncedCtrl.cpp#L4748-L4753](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L4748-L4753)
 function Spring.AddGrass(x, z) end
 
 ---@param x number
 ---@param z number
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L4763-L4768](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L4763-L4768)
+---@see [LuaSyncedCtrl.cpp#L4763-L4768](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L4763-L4768)
 function Spring.RemoveGrass(x, z) end
 
 ---@param featureDef string|integer name or id
@@ -1206,12 +1206,12 @@ function Spring.RemoveGrass(x, z) end
 ---@param teamID TeamID?
 ---@param featureID FeatureID?
 ---@return FeatureID? featureID returns nil if creation was unsuccessful
----@see [LuaSyncedCtrl.cpp#L4784-L4794](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L4784-L4794)
+---@see [LuaSyncedCtrl.cpp#L4784-L4794](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L4784-L4794)
 function Spring.CreateFeature(featureDef, x, y, z, heading, teamID, featureID) end
 
 ---@param featureID FeatureID
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L4882-L4886](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L4882-L4886)
+---@see [LuaSyncedCtrl.cpp#L4882-L4886](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L4882-L4886)
 function Spring.DestroyFeature(featureID) end
 
 ---Feature Control
@@ -1219,44 +1219,44 @@ function Spring.DestroyFeature(featureID) end
 ---@param featureID FeatureID
 ---@param teamID TeamID
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L4899-L4905](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L4899-L4905)
+---@see [LuaSyncedCtrl.cpp#L4899-L4905](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L4899-L4905)
 function Spring.TransferFeature(featureID, teamID) end
 
 ---@param featureID FeatureID
 ---@param enable boolean
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L4921-L4926](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L4921-L4926)
+---@see [LuaSyncedCtrl.cpp#L4921-L4926](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L4921-L4926)
 function Spring.SetFeatureAlwaysVisible(featureID, enable) end
 
 ---@param featureID FeatureID
 ---@param useAirLos boolean
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L4932-L4938](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L4932-L4938)
+---@see [LuaSyncedCtrl.cpp#L4932-L4938](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L4932-L4938)
 function Spring.SetFeatureUseAirLos(featureID, useAirLos) end
 
 ---@param featureID FeatureID
 ---@param health number
 ---@param checkDestruction boolean? (Default: `false`) Whether to destroy feature if feature goes below 0 health.
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L4945-L4951](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L4945-L4951)
+---@see [LuaSyncedCtrl.cpp#L4945-L4951](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L4945-L4951)
 function Spring.SetFeatureHealth(featureID, health, checkDestruction) end
 
 ---@param featureID FeatureID
 ---@param maxHealth number minimum 0.1
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L4968-L4974](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L4968-L4974)
+---@see [LuaSyncedCtrl.cpp#L4968-L4974](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L4968-L4974)
 function Spring.SetFeatureMaxHealth(featureID, maxHealth) end
 
 ---@param featureID FeatureID
 ---@param reclaimLeft number
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L4988-L4993](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L4988-L4993)
+---@see [LuaSyncedCtrl.cpp#L4988-L4993](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L4988-L4993)
 function Spring.SetFeatureReclaim(featureID, reclaimLeft) end
 
 ---@param featureID FeatureID
 ---@param reclaimable boolean
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L5005-L5010](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L5005-L5010)
+---@see [LuaSyncedCtrl.cpp#L5005-L5010](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L5005-L5010)
 function Spring.SetFeatureReclaimable(featureID, reclaimable) end
 
 ---@param featureID FeatureID
@@ -1267,7 +1267,7 @@ function Spring.SetFeatureReclaimable(featureID, reclaimable) end
 ---@param featureDefMetal number?
 ---@param featureDefEnergy number?
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L5022-L5032](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L5022-L5032)
+---@see [LuaSyncedCtrl.cpp#L5022-L5032](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L5022-L5032)
 function Spring.SetFeatureResources(featureID, metal, energy, reclaimTime, reclaimLeft, featureDefMetal, featureDefEnergy) end
 
 ---@param featureID FeatureID
@@ -1275,7 +1275,7 @@ function Spring.SetFeatureResources(featureID, metal, energy, reclaimTime, recla
 ---@param facing Facing? (Default: `"south"`)
 ---@param progress number? Set the level of progress.
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L5051-L5059](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L5051-L5059)
+---@see [LuaSyncedCtrl.cpp#L5051-L5059](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L5051-L5059)
 function Spring.SetFeatureResurrect(featureID, unitDef, facing, progress) end
 
 ---Enable feature movement control.
@@ -1288,7 +1288,7 @@ function Spring.SetFeatureResurrect(featureID, unitDef, facing, progress) end
 ---@param accelerationX number? Acceleration per frame on X axis, or `nil` for no change.
 ---@param accelerationY number? Acceleration per frame on Y axis, or `nil` for no change.
 ---@param accelerationZ number? Acceleration per frame on Z axis, or `nil` for no change.
----@see [LuaSyncedCtrl.cpp#L5087-L5099](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L5087-L5099)
+---@see [LuaSyncedCtrl.cpp#L5087-L5099](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L5087-L5099)
 function Spring.SetFeatureMoveCtrl(featureID, enabled, initialVelocityX, initialVelocityY, initialVelocityZ, accelerationX, accelerationY, accelerationZ) end
 
 ---Disable feature movement control.
@@ -1319,7 +1319,7 @@ function Spring.SetFeatureMoveCtrl(featureID, enabled, initialVelocityX, initial
 ---@param movementMaskX number? Lock move in X dimension when not using `MoveCtrl`. `0` to lock the axis, non-zero to allow, or `nil` for no change.
 ---@param movementMaskY number? Lock move in Y dimension when not using `MoveCtrl`. `0` to lock the axis, non-zero to allow, or `nil` for no change.
 ---@param movementMaskZ number? Lock move in Z dimension when not using `MoveCtrl`. `0` to lock the axis, non-zero to allow, or `nil` for no change.
----@see [LuaSyncedCtrl.cpp#L5101-L5131](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L5101-L5131)
+---@see [LuaSyncedCtrl.cpp#L5101-L5131](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L5101-L5131)
 function Spring.SetFeatureMoveCtrl(featureID, enabled, velocityMaskX, velocityMaskY, velocityMaskZ, impulseMaskX, impulseMaskY, impulseMaskZ, movementMaskX, movementMaskY, movementMaskZ) end
 
 ---@param featureID FeatureID
@@ -1336,13 +1336,13 @@ function Spring.SetFeatureMoveCtrl(featureID, enabled, velocityMaskX, velocityMa
 ---@param dragY number
 ---@param dragZ number
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L5162-L5178](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L5162-L5178)
+---@see [LuaSyncedCtrl.cpp#L5162-L5178](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L5162-L5178)
 function Spring.SetFeaturePhysics(featureID, posX, posY, posZ, velX, velY, velZ, rotX, rotY, rotZ, dragX, dragY, dragZ) end
 
 ---@param featureID FeatureID
 ---@param mass number
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L5185-L5190](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L5185-L5190)
+---@see [LuaSyncedCtrl.cpp#L5185-L5190](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L5185-L5190)
 function Spring.SetFeatureMass(featureID, mass) end
 
 ---@param featureID FeatureID
@@ -1351,7 +1351,7 @@ function Spring.SetFeatureMass(featureID, mass) end
 ---@param z number
 ---@param snapToGround boolean?
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L5197-L5205](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L5197-L5205)
+---@see [LuaSyncedCtrl.cpp#L5197-L5205](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L5197-L5205)
 function Spring.SetFeaturePosition(featureID, x, y, z, snapToGround) end
 
 ---Note: PYR order
@@ -1361,7 +1361,7 @@ function Spring.SetFeaturePosition(featureID, x, y, z, snapToGround) end
 ---@param yaw number Rotation in Y axis
 ---@param roll number Rotation in Z axis
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L5223-L5231](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L5223-L5231)
+---@see [LuaSyncedCtrl.cpp#L5223-L5231](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L5223-L5231)
 function Spring.SetFeatureRotation(featureID, pitch, yaw, roll) end
 
 ---Set feature front direction vector. The vector is normalized in
@@ -1374,7 +1374,7 @@ function Spring.SetFeatureRotation(featureID, pitch, yaw, roll) end
 ---@param fronty number
 ---@param frontz number
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L5238-L5251](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L5238-L5251)
+---@see [LuaSyncedCtrl.cpp#L5238-L5251](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L5238-L5251)
 function Spring.SetFeatureDirection(featureID, frontx, fronty, frontz) end
 
 ---Set feature front and right direction vectors.
@@ -1389,7 +1389,7 @@ function Spring.SetFeatureDirection(featureID, frontx, fronty, frontz) end
 ---@param righty number
 ---@param rightz number
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L5253-L5267](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L5253-L5267)
+---@see [LuaSyncedCtrl.cpp#L5253-L5267](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L5253-L5267)
 function Spring.SetFeatureDirection(featureID, frontx, fronty, frontz, rightx, righty, rightz) end
 
 ---Use this call to set up feature direction in a robust way. If feature was
@@ -1402,7 +1402,7 @@ function Spring.SetFeatureDirection(featureID, frontx, fronty, frontz, rightx, r
 ---@param upy number
 ---@param upz number
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L5273-L5285](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L5273-L5285)
+---@see [LuaSyncedCtrl.cpp#L5273-L5285](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L5273-L5285)
 function Spring.SetFeatureHeadingAndUpDir(featureID, heading, upx, upy, upz) end
 
 ---Set the velocity of a Feature
@@ -1412,7 +1412,7 @@ function Spring.SetFeatureHeadingAndUpDir(featureID, heading, upx, upy, upz) end
 ---@param velX number Velocity x component in elmos/frame.
 ---@param velY number Velocity y component in elmos/frame.
 ---@param velZ number Velocity z component in elmos/frame.
----@see [LuaSyncedCtrl.cpp#L5291-L5299](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L5291-L5299)
+---@see [LuaSyncedCtrl.cpp#L5291-L5299](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L5291-L5299)
 function Spring.SetFeatureVelocity(featureID, velX, velY, velZ) end
 
 ---@param featureID FeatureID
@@ -1424,13 +1424,13 @@ function Spring.SetFeatureVelocity(featureID, velX, velY, velZ) end
 ---@param blockEnemyPushing boolean? Enable or disable blocking enemy pushing, or no change if `nil`.
 ---@param blockHeightChanges boolean? Enable or disable blocking height changes, or no change if `nil`.
 ---@return boolean isBlocking
----@see [LuaSyncedCtrl.cpp#L5306-L5317](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L5306-L5317)
+---@see [LuaSyncedCtrl.cpp#L5306-L5317](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L5306-L5317)
 function Spring.SetFeatureBlocking(featureID, isBlocking, isSolidObjectCollidable, isProjectileCollidable, isRaySegmentCollidable, crushable, blockEnemyPushing, blockHeightChanges) end
 
 ---@param featureID FeatureID
 ---@param noSelect boolean
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L5324-L5329](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L5324-L5329)
+---@see [LuaSyncedCtrl.cpp#L5324-L5329](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L5324-L5329)
 function Spring.SetFeatureNoSelect(featureID, noSelect) end
 
 ---Check `Spring.SetUnitMidAndAimPos` for further explanation of the arguments.
@@ -1444,14 +1444,14 @@ function Spring.SetFeatureNoSelect(featureID, noSelect) end
 ---@param apZ number
 ---@param relative boolean?
 ---@return boolean success
----@see [LuaSyncedCtrl.cpp#L5342-L5356](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L5342-L5356)
+---@see [LuaSyncedCtrl.cpp#L5342-L5356](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L5342-L5356)
 function Spring.SetFeatureMidAndAimPos(featureID, mpX, mpY, mpZ, apX, apY, apZ, relative) end
 
 ---@param featureID FeatureID
 ---@param radius number?
 ---@param height number?
 ---@return boolean success
----@see [LuaSyncedCtrl.cpp#L5393-L5399](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L5393-L5399)
+---@see [LuaSyncedCtrl.cpp#L5393-L5399](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L5393-L5399)
 function Spring.SetFeatureRadiusAndHeight(featureID, radius, height) end
 
 ---Check `Spring.SetUnitCollisionVolumeData` for further explanation of the arguments.
@@ -1467,7 +1467,7 @@ function Spring.SetFeatureRadiusAndHeight(featureID, radius, height) end
 ---@param tType integer
 ---@param Axis integer
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L5428-L5444](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L5428-L5444)
+---@see [LuaSyncedCtrl.cpp#L5428-L5444](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L5428-L5444)
 function Spring.SetFeatureCollisionVolumeData(featureID, scaleX, scaleY, scaleZ, offsetX, offsetY, offsetZ, vType, tType, Axis) end
 
 ---@param featureID FeatureID
@@ -1483,14 +1483,14 @@ function Spring.SetFeatureCollisionVolumeData(featureID, scaleX, scaleY, scaleZ,
 ---@param volumeType number
 ---@param primaryAxis number?
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L5451-L5466](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L5451-L5466)
+---@see [LuaSyncedCtrl.cpp#L5451-L5466](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L5451-L5466)
 function Spring.SetFeaturePieceCollisionVolumeData(featureID, pieceIndex, enable, scaleX, scaleY, scaleZ, offsetX, offsetY, offsetZ, Axis, volumeType, primaryAxis) end
 
 ---@param featureID FeatureID
 ---@param pieceIndex integer
 ---@param visible boolean
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L5472-L5479](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L5472-L5479)
+---@see [LuaSyncedCtrl.cpp#L5472-L5479](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L5472-L5479)
 function Spring.SetFeaturePieceVisible(featureID, pieceIndex, visible) end
 
 ---Sets the local (i.e. parent-relative) matrix of the given piece, for a feature.
@@ -1499,7 +1499,7 @@ function Spring.SetFeaturePieceVisible(featureID, pieceIndex, visible) end
 ---@param pieceIndex integer
 ---@param matrix number[] an array of 16 floats
 ---@return boolean? valid whether the matrix can be used for the purpose of defining the piece spatial transformation
----@see [LuaSyncedCtrl.cpp#L5485-L5493](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L5485-L5493)
+---@see [LuaSyncedCtrl.cpp#L5485-L5493](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L5485-L5493)
 function Spring.SetFeaturePieceMatrix(featureID, pieceIndex, matrix) end
 
 ---Set the fire timer for a feature.
@@ -1509,7 +1509,7 @@ function Spring.SetFeaturePieceMatrix(featureID, pieceIndex, matrix) end
 ---
 ---@param featureID FeatureID
 ---@param fireTime number Fire timer duration in seconds.
----@see [LuaSyncedCtrl.cpp#L5501-L5510](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L5501-L5510)
+---@see [LuaSyncedCtrl.cpp#L5501-L5510](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L5501-L5510)
 function Spring.SetFeatureFireTime(featureID, fireTime) end
 
 ---Set the smoke timer for a feature.
@@ -1522,7 +1522,7 @@ function Spring.SetFeatureFireTime(featureID, fireTime) end
 ---
 ---@param featureID FeatureID
 ---@param smokeTime number Smoke timer duration in seconds.
----@see [LuaSyncedCtrl.cpp#L5533-L5545](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L5533-L5545)
+---@see [LuaSyncedCtrl.cpp#L5533-L5545](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L5533-L5545)
 function Spring.SetFeatureSmokeTime(featureID, smokeTime) end
 
 ---Create a wreck from a unit
@@ -1531,7 +1531,7 @@ function Spring.SetFeatureSmokeTime(featureID, smokeTime) end
 ---@param wreckLevel integer? (Default: `1`) Wreck index to use.
 ---@param doSmoke boolean? (Default: `true`) Wreck emits smoke when `true`.
 ---@return FeatureID? featureID The wreck featureID, or nil if it couldn't be created or unit doesn't exist.
----@see [LuaSyncedCtrl.cpp#L5574-L5582](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L5574-L5582)
+---@see [LuaSyncedCtrl.cpp#L5574-L5582](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L5574-L5582)
 function Spring.CreateUnitWreck(unitID, wreckLevel, doSmoke) end
 
 ---Create a wreck from a feature
@@ -1540,19 +1540,19 @@ function Spring.CreateUnitWreck(unitID, wreckLevel, doSmoke) end
 ---@param wreckLevel integer? (Default: `1`) Wreck index to use.
 ---@param doSmoke boolean? (Default: `false`) Wreck emits smoke when `true`.
 ---@return FeatureID? featureID The wreck featureID, or nil if it couldn't be created or unit doesn't exist.
----@see [LuaSyncedCtrl.cpp#L5604-L5612](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L5604-L5612)
+---@see [LuaSyncedCtrl.cpp#L5604-L5612](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L5604-L5612)
 function Spring.CreateFeatureWreck(featureID, wreckLevel, doSmoke) end
 
 ---@param projectileID ProjectileID
 ---@param alwaysVisible boolean
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L5639-L5644](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L5639-L5644)
+---@see [LuaSyncedCtrl.cpp#L5639-L5644](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L5639-L5644)
 function Spring.SetProjectileAlwaysVisible(projectileID, alwaysVisible) end
 
 ---@param projectileID ProjectileID
 ---@param useAirLos boolean
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L5651-L5657](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L5651-L5657)
+---@see [LuaSyncedCtrl.cpp#L5651-L5657](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L5651-L5657)
 function Spring.SetProjectileUseAirLos(projectileID, useAirLos) end
 
 ---Set whether engine should process position and speed for a projectile
@@ -1564,7 +1564,7 @@ function Spring.SetProjectileUseAirLos(projectileID, useAirLos) end
 ---
 ---@param projectileID ProjectileID
 ---@param enable boolean?
----@see [LuaSyncedCtrl.cpp#L5664-L5675](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L5664-L5675)
+---@see [LuaSyncedCtrl.cpp#L5664-L5675](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L5664-L5675)
 function Spring.SetProjectileMoveControl(projectileID, enable) end
 
 ---Set the position of a projectile
@@ -1573,7 +1573,7 @@ function Spring.SetProjectileMoveControl(projectileID, enable) end
 ---@param posX number? (Default: `0`)
 ---@param posY number? (Default: `0`)
 ---@param posZ number? (Default: `0`)
----@see [LuaSyncedCtrl.cpp#L5689-L5696](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L5689-L5696)
+---@see [LuaSyncedCtrl.cpp#L5689-L5696](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L5689-L5696)
 function Spring.SetProjectilePosition(projectileID, posX, posY, posZ) end
 
 ---Set the velocity of a projectile
@@ -1588,27 +1588,27 @@ function Spring.SetProjectilePosition(projectileID, posX, posY, posZ) end
 ---@param velX number Velocity x component in elmos/frame.
 ---@param velY number Velocity y component in elmos/frame.
 ---@param velZ number Velocity z component in elmos/frame.
----@see [LuaSyncedCtrl.cpp#L5711-L5724](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L5711-L5724)
+---@see [LuaSyncedCtrl.cpp#L5711-L5724](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L5711-L5724)
 function Spring.SetProjectileVelocity(projectileID, velX, velY, velZ) end
 
 ---@param projectileID ProjectileID
----@see [LuaSyncedCtrl.cpp#L5730-L5733](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L5730-L5733)
+---@see [LuaSyncedCtrl.cpp#L5730-L5733](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L5730-L5733)
 function Spring.SetProjectileCollision(projectileID) end
 
 ---@enum ProjectileTargetType
 ---@x_helper
----@see [LuaSyncedCtrl.cpp#L5745-L5751](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L5745-L5751)
+---@see [LuaSyncedCtrl.cpp#L5745-L5751](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L5745-L5751)
 ProjectileTargetType = {
 	---ASCII number for the character `f`
-	---@see [LuaSyncedCtrl.cpp#L5745-L5751](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L5745-L5751)
+	---@see [LuaSyncedCtrl.cpp#L5745-L5751](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L5745-L5751)
 	feature = 102,
 
 	---ASCII number for the character `p`
-	---@see [LuaSyncedCtrl.cpp#L5745-L5751](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L5745-L5751)
+	---@see [LuaSyncedCtrl.cpp#L5745-L5751](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L5745-L5751)
 	projectile = 112,
 
 	---ASCII number for the character `u`
-	---@see [LuaSyncedCtrl.cpp#L5745-L5751](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L5745-L5751)
+	---@see [LuaSyncedCtrl.cpp#L5745-L5751](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L5745-L5751)
 	unit = 117
 }
 
@@ -1618,7 +1618,7 @@ ProjectileTargetType = {
 ---@param targetID UnitID|FeatureID|ProjectileID
 ---@param targetType ProjectileTargetType
 ---@return boolean? validTarget
----@see [LuaSyncedCtrl.cpp#L5753-L5760](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L5753-L5760)
+---@see [LuaSyncedCtrl.cpp#L5753-L5760](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L5753-L5760)
 function Spring.SetProjectileTarget(projectileID, targetID, targetType) end
 
 ---Set projectile target (position)
@@ -1628,36 +1628,36 @@ function Spring.SetProjectileTarget(projectileID, targetID, targetType) end
 ---@param posY number
 ---@param posZ number
 ---@return boolean? validTarget
----@see [LuaSyncedCtrl.cpp#L5762-L5771](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L5762-L5771)
+---@see [LuaSyncedCtrl.cpp#L5762-L5771](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L5762-L5771)
 function Spring.SetProjectileTarget(projectileID, posX, posY, posZ) end
 
 ---Set Time To Live for a projectile
 ---
 ---@param projectileID ProjectileID
 ---@param ttl integer Remaining time to live in frames
----@see [LuaSyncedCtrl.cpp#L5846-L5851](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L5846-L5851)
+---@see [LuaSyncedCtrl.cpp#L5846-L5851](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L5846-L5851)
 function Spring.SetProjectileTimeToLive(projectileID, ttl) end
 
 ---@param projectileID ProjectileID
----@see [LuaSyncedCtrl.cpp#L5868-L5871](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L5868-L5871)
+---@see [LuaSyncedCtrl.cpp#L5868-L5871](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L5868-L5871)
 function Spring.SetProjectileIsIntercepted(projectileID) end
 
 ---@param projectileID ProjectileID
 ---@param weaponNum integer
 ---@param key string
 ---@param value number
----@see [LuaSyncedCtrl.cpp#L5887-L5893](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L5887-L5893)
+---@see [LuaSyncedCtrl.cpp#L5887-L5893](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L5887-L5893)
 function Spring.SetProjectileDamages(projectileID, weaponNum, key, value) end
 
 ---@param projectileID ProjectileID
 ---@param ignore boolean
----@see [LuaSyncedCtrl.cpp#L5923-L5927](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L5923-L5927)
+---@see [LuaSyncedCtrl.cpp#L5923-L5927](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L5923-L5927)
 function Spring.SetProjectileIgnoreTrackingError(projectileID, ignore) end
 
 ---@param projectileID ProjectileID
 ---@param grav number? (Default: `0`)
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L5952-L5957](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L5952-L5957)
+---@see [LuaSyncedCtrl.cpp#L5952-L5957](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L5952-L5957)
 function Spring.SetProjectileGravity(projectileID, grav) end
 
 ---Set piece projectile params
@@ -1671,13 +1671,13 @@ function Spring.SetProjectileGravity(projectileID, grav) end
 ---@param spinVectorX number?
 ---@param spinVectorY number?
 ---@param spinVectorZ number?
----@see [LuaSyncedCtrl.cpp#L5975-L5987](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L5975-L5987)
+---@see [LuaSyncedCtrl.cpp#L5975-L5987](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L5975-L5987)
 function Spring.SetPieceProjectileParams(projectileID, explosionFlags, spinAngle, spinSpeed, spinVectorX, spinVectorY, spinVectorZ) end
 
 ---@param projectileID ProjectileID
 ---@param ceg_name string
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L6009-L6014](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L6009-L6014)
+---@see [LuaSyncedCtrl.cpp#L6009-L6014](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L6009-L6014)
 function Spring.SetProjectileCEG(projectileID, ceg_name) end
 
 ---Give Order
@@ -1685,10 +1685,10 @@ function Spring.SetProjectileCEG(projectileID, ceg_name) end
 ---@section giveorder
 ---Options can also be a bitmask; e.g. 0 instead of an empty table (can avoid performance hit on table creation)
 ---See `Constants.CMD` for relevant constants.
----@see [LuaSyncedCtrl.cpp#L6040-L6045](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L6040-L6045)
+---@see [LuaSyncedCtrl.cpp#L6040-L6045](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L6040-L6045)
 
 ---@param unitID UnitID
----@see [LuaSyncedCtrl.cpp#L6048-L6051](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L6048-L6051)
+---@see [LuaSyncedCtrl.cpp#L6048-L6051](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L6048-L6051)
 function Spring.UnitFinishCommand(unitID) end
 
 ---@param unitID UnitID
@@ -1697,7 +1697,7 @@ function Spring.UnitFinishCommand(unitID) end
 ---@param options CreateCommandOptions?
 ---@param timeout integer? Absolute frame number. The command will be discarded after this frame. Only respected by mobile units.
 ---@return boolean unitOrdered
----@see [LuaSyncedCtrl.cpp#L6065-L6074](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L6065-L6074)
+---@see [LuaSyncedCtrl.cpp#L6065-L6074](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L6065-L6074)
 function Spring.GiveOrderToUnit(unitID, cmdID, params, options, timeout) end
 
 ---Give order to multiple units, specified by table keys.
@@ -1708,7 +1708,7 @@ function Spring.GiveOrderToUnit(unitID, cmdID, params, options, timeout) end
 ---@param options CreateCommandOptions?
 ---@param timeout integer? Absolute frame number. The command will be discarded after this frame. Only respected by mobile units.
 ---@return integer unitsOrdered The number of units ordered.
----@see [LuaSyncedCtrl.cpp#L6101-L6111](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L6101-L6111)
+---@see [LuaSyncedCtrl.cpp#L6101-L6111](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L6101-L6111)
 function Spring.GiveOrderToUnitMap(unitMap, cmdID, params, options, timeout) end
 
 ---@param unitIDs UnitID[] An array of unit IDs.
@@ -1717,19 +1717,19 @@ function Spring.GiveOrderToUnitMap(unitMap, cmdID, params, options, timeout) end
 ---@param options CreateCommandOptions?
 ---@param timeout integer? Absolute frame number. The command will be discarded after this frame. Only respected by mobile units.
 ---@return integer unitsOrdered The number of units ordered.
----@see [LuaSyncedCtrl.cpp#L6144-L6153](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L6144-L6153)
+---@see [LuaSyncedCtrl.cpp#L6144-L6153](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L6144-L6153)
 function Spring.GiveOrderToUnitArray(unitIDs, cmdID, params, options, timeout) end
 
 ---@param unitID UnitID
 ---@param commands CreateCommand[]
 ---@return boolean ordersGiven
----@see [LuaSyncedCtrl.cpp#L6188-L6194](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L6188-L6194)
+---@see [LuaSyncedCtrl.cpp#L6188-L6194](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L6188-L6194)
 function Spring.GiveOrderArrayToUnit(unitID, commands) end
 
 ---@param unitMap table<UnitID, any> A table with unit IDs as keys.
 ---@param commands CreateCommand[]
 ---@return integer unitsOrdered The number of units ordered.
----@see [LuaSyncedCtrl.cpp#L6227-L6232](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L6227-L6232)
+---@see [LuaSyncedCtrl.cpp#L6227-L6232](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L6227-L6232)
 function Spring.GiveOrderArrayToUnitMap(unitMap, commands) end
 
 ---When `pairwise` is `false`, assign all commands to each unit.
@@ -1743,7 +1743,7 @@ function Spring.GiveOrderArrayToUnitMap(unitMap, commands) end
 ---@param commands CreateCommand[]
 ---@param pairwise boolean? (Default: `false`) When `true`, assign commands to units by index.
 ---@return integer unitsOrdered The number of units ordered.
----@see [LuaSyncedCtrl.cpp#L6267-L6281](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L6267-L6281)
+---@see [LuaSyncedCtrl.cpp#L6267-L6281](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L6267-L6281)
 function Spring.GiveOrderArrayToUnitArray(unitIDs, commands, pairwise) end
 
 ---Set the height of a point in the world.
@@ -1751,7 +1751,7 @@ function Spring.GiveOrderArrayToUnitArray(unitIDs, commands, pairwise) end
 ---@param x number
 ---@param z number
 ---@param height number
----@see [LuaSyncedCtrl.cpp#L6397-L6404](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L6397-L6404)
+---@see [LuaSyncedCtrl.cpp#L6397-L6404](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L6397-L6404)
 function Spring.LevelHeightMap(x, z, height) end
 
 ---Set the height of a rectangle area in the world.
@@ -1762,7 +1762,7 @@ function Spring.LevelHeightMap(x, z, height) end
 ---@param z2 number
 ---@param height number?
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L6405-L6415](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L6405-L6415)
+---@see [LuaSyncedCtrl.cpp#L6405-L6415](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L6405-L6415)
 function Spring.LevelHeightMap(x1, z1, x2, z2, height) end
 
 ---Add height to a point in the world.
@@ -1770,7 +1770,7 @@ function Spring.LevelHeightMap(x1, z1, x2, z2, height) end
 ---@param x number
 ---@param z number
 ---@param height number
----@see [LuaSyncedCtrl.cpp#L6436-L6443](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L6436-L6443)
+---@see [LuaSyncedCtrl.cpp#L6436-L6443](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L6436-L6443)
 function Spring.AdjustHeightMap(x, z, height) end
 
 ---Add height to a rectangle in the world.
@@ -1781,7 +1781,7 @@ function Spring.AdjustHeightMap(x, z, height) end
 ---@param z2 number
 ---@param height number?
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L6445-L6455](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L6445-L6455)
+---@see [LuaSyncedCtrl.cpp#L6445-L6455](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L6445-L6455)
 function Spring.AdjustHeightMap(x1, z1, x2, z2, height) end
 
 ---Restore map height at a point in the world.
@@ -1789,7 +1789,7 @@ function Spring.AdjustHeightMap(x1, z1, x2, z2, height) end
 ---@param x number
 ---@param z number
 ---@param height number
----@see [LuaSyncedCtrl.cpp#L6477-L6484](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L6477-L6484)
+---@see [LuaSyncedCtrl.cpp#L6477-L6484](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L6477-L6484)
 function Spring.RevertHeightMap(x, z, height) end
 
 ---Restore map height of a rectangle area in the world.
@@ -1800,7 +1800,7 @@ function Spring.RevertHeightMap(x, z, height) end
 ---@param z2 number
 ---@param height number?
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L6485-L6495](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L6485-L6495)
+---@see [LuaSyncedCtrl.cpp#L6485-L6495](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L6485-L6495)
 function Spring.RevertHeightMap(x1, z1, x2, z2, height) end
 
 ---Can only be called in `Spring.SetHeightMapFunc`
@@ -1809,7 +1809,7 @@ function Spring.RevertHeightMap(x1, z1, x2, z2, height) end
 ---@param z number
 ---@param height number
 ---@return integer? newHeight
----@see [LuaSyncedCtrl.cpp#L6534-L6541](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L6534-L6541)
+---@see [LuaSyncedCtrl.cpp#L6534-L6541](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L6534-L6541)
 function Spring.AddHeightMap(x, z, height) end
 
 ---Can only be called in `Spring.SetHeightMapFunc`.
@@ -1819,7 +1819,7 @@ function Spring.AddHeightMap(x, z, height) end
 ---@param height number
 ---@param terraform number? (Default: `1`) Scaling factor.
 ---@return integer? absHeightDiff If `0`, nothing will be changed (the terraform starts), if `1` the terraform will be finished.
----@see [LuaSyncedCtrl.cpp#L6579-L6591](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L6579-L6591)
+---@see [LuaSyncedCtrl.cpp#L6579-L6591](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L6579-L6591)
 function Spring.SetHeightMap(x, z, height, terraform) end
 
 ---Example code:
@@ -1837,7 +1837,7 @@ function Spring.SetHeightMap(x, z, height, terraform) end
 ---@param luaFunction function
 ---@param ... number
 ---@return integer? absTotalHeightMapAmountChanged
----@see [LuaSyncedCtrl.cpp#L6638-L6656](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L6638-L6656)
+---@see [LuaSyncedCtrl.cpp#L6638-L6656](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L6638-L6656)
 function Spring.SetHeightMapFunc(luaFunction, ...) end
 
 ---Set the height of a point in the original map height cache.
@@ -1845,7 +1845,7 @@ function Spring.SetHeightMapFunc(luaFunction, ...) end
 ---@param x number
 ---@param z number
 ---@param height number
----@see [LuaSyncedCtrl.cpp#L6702-L6709](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L6702-L6709)
+---@see [LuaSyncedCtrl.cpp#L6702-L6709](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L6702-L6709)
 function Spring.LevelOriginalHeightMap(x, z, height) end
 
 ---Set the height of a rectangle area in the original map height cache.
@@ -1855,7 +1855,7 @@ function Spring.LevelOriginalHeightMap(x, z, height) end
 ---@param x2 number
 ---@param z2 number
 ---@param height number
----@see [LuaSyncedCtrl.cpp#L6710-L6719](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L6710-L6719)
+---@see [LuaSyncedCtrl.cpp#L6710-L6719](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L6710-L6719)
 function Spring.LevelOriginalHeightMap(x1, z1, x2, z2, height) end
 
 ---Add height to a point in the original map height cache.
@@ -1863,7 +1863,7 @@ function Spring.LevelOriginalHeightMap(x1, z1, x2, z2, height) end
 ---@param x number
 ---@param z number
 ---@param height number
----@see [LuaSyncedCtrl.cpp#L6738-L6745](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L6738-L6745)
+---@see [LuaSyncedCtrl.cpp#L6738-L6745](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L6738-L6745)
 function Spring.AdjustOriginalHeightMap(x, z, height) end
 
 ---Add height to a rectangle area in the original map height cache.
@@ -1873,7 +1873,7 @@ function Spring.AdjustOriginalHeightMap(x, z, height) end
 ---@param x2 number
 ---@param z2 number
 ---@param height number
----@see [LuaSyncedCtrl.cpp#L6746-L6755](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L6746-L6755)
+---@see [LuaSyncedCtrl.cpp#L6746-L6755](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L6746-L6755)
 function Spring.AdjustOriginalHeightMap(x1, z1, x2, z2, height) end
 
 ---Restore original map height at a point in the world.
@@ -1881,7 +1881,7 @@ function Spring.AdjustOriginalHeightMap(x1, z1, x2, z2, height) end
 ---@param x number
 ---@param z number
 ---@param height number
----@see [LuaSyncedCtrl.cpp#L6777-L6784](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L6777-L6784)
+---@see [LuaSyncedCtrl.cpp#L6777-L6784](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L6777-L6784)
 function Spring.RevertOriginalHeightMap(x, z, height) end
 
 ---Restore original map height over a rectangle in the world.
@@ -1892,7 +1892,7 @@ function Spring.RevertOriginalHeightMap(x, z, height) end
 ---@param z2 number
 ---@param height number?
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L6785-L6795](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L6785-L6795)
+---@see [LuaSyncedCtrl.cpp#L6785-L6795](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L6785-L6795)
 function Spring.RevertOriginalHeightMap(x1, z1, x2, z2, height) end
 
 ---Can only be called in `Spring.SetOriginalHeightMapFunc`
@@ -1901,7 +1901,7 @@ function Spring.RevertOriginalHeightMap(x1, z1, x2, z2, height) end
 ---@param y number
 ---@param height number
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L6833-L6843](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L6833-L6843)
+---@see [LuaSyncedCtrl.cpp#L6833-L6843](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L6833-L6843)
 function Spring.AddOriginalHeightMap(x, y, height) end
 
 ---Can only be called in `Spring.SetOriginalHeightMapFunc`
@@ -1911,27 +1911,27 @@ function Spring.AddOriginalHeightMap(x, y, height) end
 ---@param height number
 ---@param factor number?
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L6875-L6886](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L6875-L6886)
+---@see [LuaSyncedCtrl.cpp#L6875-L6886](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L6875-L6886)
 function Spring.SetOriginalHeightMap(x, y, height, factor) end
 
 ---Cannot recurse on itself
 ---
 ---@param heightMapFunc function
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L6927-L6935](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L6927-L6935)
+---@see [LuaSyncedCtrl.cpp#L6927-L6935](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L6927-L6935)
 function Spring.SetOriginalHeightMapFunc(heightMapFunc) end
 
 ---Heightmap changes normally take up to 25s to propagate to the smooth mesh.
 ---Use to force a mapwide update immediately.
 ---
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L6979-L6986](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L6979-L6986)
+---@see [LuaSyncedCtrl.cpp#L6979-L6986](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L6979-L6986)
 function Spring.RebuildSmoothMesh() end
 
 ---@param x number
 ---@param z number
 ---@param height number
----@see [LuaSyncedCtrl.cpp#L6994-L6999](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L6994-L6999)
+---@see [LuaSyncedCtrl.cpp#L6994-L6999](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L6994-L6999)
 function Spring.LevelSmoothMesh(x, z, height) end
 
 ---@param x1 number
@@ -1939,13 +1939,13 @@ function Spring.LevelSmoothMesh(x, z, height) end
 ---@param x2 number
 ---@param z2 number
 ---@param height number
----@see [LuaSyncedCtrl.cpp#L7000-L7007](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L7000-L7007)
+---@see [LuaSyncedCtrl.cpp#L7000-L7007](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L7000-L7007)
 function Spring.LevelSmoothMesh(x1, z1, x2, z2, height) end
 
 ---@param x number
 ---@param z number
 ---@param height number
----@see [LuaSyncedCtrl.cpp#L7026-L7031](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L7026-L7031)
+---@see [LuaSyncedCtrl.cpp#L7026-L7031](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L7026-L7031)
 function Spring.AdjustSmoothMesh(x, z, height) end
 
 ---@param x1 number
@@ -1953,13 +1953,13 @@ function Spring.AdjustSmoothMesh(x, z, height) end
 ---@param x2 number
 ---@param z2 number
 ---@param height number
----@see [LuaSyncedCtrl.cpp#L7032-L7039](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L7032-L7039)
+---@see [LuaSyncedCtrl.cpp#L7032-L7039](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L7032-L7039)
 function Spring.AdjustSmoothMesh(x1, z1, x2, z2, height) end
 
 ---@param x number
 ---@param z number
 ---@param origFactor number
----@see [LuaSyncedCtrl.cpp#L7056-L7061](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L7056-L7061)
+---@see [LuaSyncedCtrl.cpp#L7056-L7061](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L7056-L7061)
 function Spring.RevertSmoothMesh(x, z, origFactor) end
 
 ---@param x1 number
@@ -1967,7 +1967,7 @@ function Spring.RevertSmoothMesh(x, z, origFactor) end
 ---@param x2 number
 ---@param z2 number
 ---@param origFactor number
----@see [LuaSyncedCtrl.cpp#L7062-L7069](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L7062-L7069)
+---@see [LuaSyncedCtrl.cpp#L7062-L7069](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L7062-L7069)
 function Spring.RevertSmoothMesh(x1, z1, x2, z2, origFactor) end
 
 ---Can only be called in `Spring.SetSmoothMeshFunc`.
@@ -1976,7 +1976,7 @@ function Spring.RevertSmoothMesh(x1, z1, x2, z2, origFactor) end
 ---@param z number
 ---@param height number
 ---@return number? height The new height, or `nil` if coordinates are invalid.
----@see [LuaSyncedCtrl.cpp#L7103-L7110](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L7103-L7110)
+---@see [LuaSyncedCtrl.cpp#L7103-L7110](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L7103-L7110)
 function Spring.AddSmoothMesh(x, z, height) end
 
 ---Can only be called in `Spring.SetSmoothMeshFunc`.
@@ -1986,21 +1986,21 @@ function Spring.AddSmoothMesh(x, z, height) end
 ---@param height number
 ---@param terraform number? (Default: `1`)
 ---@return number? heightDifference The absolute height difference, or `nil` if coordinates are invalid.
----@see [LuaSyncedCtrl.cpp#L7141-L7149](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L7141-L7149)
+---@see [LuaSyncedCtrl.cpp#L7141-L7149](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L7141-L7149)
 function Spring.SetSmoothMesh(x, z, height, terraform) end
 
 ---@param luaFunction function
 ---@param arg any?
 ---@param ... any?
 ---@return number? absTotalHeightMapAmountChanged
----@see [LuaSyncedCtrl.cpp#L7189-L7195](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L7189-L7195)
+---@see [LuaSyncedCtrl.cpp#L7189-L7195](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L7189-L7195)
 function Spring.SetSmoothMeshFunc(luaFunction, arg, ...) end
 
 ---@param x number
 ---@param z number
 ---@param newType integer
 ---@return integer? oldType
----@see [LuaSyncedCtrl.cpp#L7230-L7236](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L7230-L7236)
+---@see [LuaSyncedCtrl.cpp#L7230-L7236](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L7230-L7236)
 function Spring.SetMapSquareTerrainType(x, z, newType) end
 
 ---@param typeIndex integer
@@ -2009,7 +2009,7 @@ function Spring.SetMapSquareTerrainType(x, z, newType) end
 ---@param speedHovers number? (Default: nil)
 ---@param speedShips number? (Default: nil)
 ---@return boolean? true
----@see [LuaSyncedCtrl.cpp#L7260-L7268](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L7260-L7268)
+---@see [LuaSyncedCtrl.cpp#L7260-L7268](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L7260-L7268)
 function Spring.SetTerrainTypeData(typeIndex, speedTanks, speedKBOts, speedHovers, speedShips) end
 
 ---See also buildingMask unitdef tag.
@@ -2018,19 +2018,19 @@ function Spring.SetTerrainTypeData(typeIndex, speedTanks, speedKBOts, speedHover
 ---@param z integer
 ---@param mask integer
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L7307-L7315](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L7307-L7315)
+---@see [LuaSyncedCtrl.cpp#L7307-L7315](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L7307-L7315)
 function Spring.SetSquareBuildingMask(x, z, mask) end
 
 ---@param unitID UnitID
 ---@param weaponID integer
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L7339-L7344](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L7339-L7344)
+---@see [LuaSyncedCtrl.cpp#L7339-L7344](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L7339-L7344)
 function Spring.UnitWeaponFire(unitID, weaponID) end
 
 ---@param unitID UnitID
 ---@param weaponID integer
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L7362-L7367](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L7362-L7367)
+---@see [LuaSyncedCtrl.cpp#L7362-L7367](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L7362-L7367)
 function Spring.UnitWeaponHoldFire(unitID, weaponID) end
 
 ---Prevent collision checks from working on outdated data
@@ -2046,7 +2046,7 @@ function Spring.UnitWeaponHoldFire(unitID, weaponID) end
 ---
 ---@param unitID UnitID
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L7383-L7397](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L7383-L7397)
+---@see [LuaSyncedCtrl.cpp#L7383-L7397](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L7383-L7397)
 function Spring.ForceUnitCollisionUpdate(unitID) end
 
 ---@param transporterID UnitID
@@ -2054,17 +2054,17 @@ function Spring.ForceUnitCollisionUpdate(unitID) end
 ---@param pieceNum integer
 ---@param force boolean?
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L7410-L7418](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L7410-L7418)
+---@see [LuaSyncedCtrl.cpp#L7410-L7418](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L7410-L7418)
 function Spring.UnitAttach(transporterID, passengerID, pieceNum, force) end
 
 ---@param passengerID UnitID
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L7452-L7456](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L7452-L7456)
+---@see [LuaSyncedCtrl.cpp#L7452-L7456](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L7452-L7456)
 function Spring.UnitDetach(passengerID) end
 
 ---@param passengerID UnitID
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L7474-L7478](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L7474-L7478)
+---@see [LuaSyncedCtrl.cpp#L7474-L7478](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L7474-L7478)
 function Spring.UnitDetachFromAir(passengerID) end
 
 ---Disables collisions between the two units to allow colvol intersection during the approach.
@@ -2072,7 +2072,7 @@ function Spring.UnitDetachFromAir(passengerID) end
 ---@param passengerID UnitID
 ---@param transportID UnitID
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L7506-L7512](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L7506-L7512)
+---@see [LuaSyncedCtrl.cpp#L7506-L7512](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L7506-L7512)
 function Spring.SetUnitLoadingTransport(passengerID, transportID) end
 
 ---@class ProjectileParams
@@ -2092,20 +2092,20 @@ function Spring.SetUnitLoadingTransport(passengerID, transportID) end
 ---@field endAlpha number?
 ---@field model string?
 ---@field cegTag string?
----@see [LuaSyncedCtrl.cpp#L7535-L7553](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L7535-L7553)
+---@see [LuaSyncedCtrl.cpp#L7535-L7553](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L7535-L7553)
 local ProjectileParams = {}
 
 ---@param weaponDefID WeaponDefID
 ---@param projectileParams ProjectileParams
 ---@return ProjectileID? projectileID
----@see [LuaSyncedCtrl.cpp#L7555-L7561](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L7555-L7561)
+---@see [LuaSyncedCtrl.cpp#L7555-L7561](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L7555-L7561)
 function Spring.SpawnProjectile(weaponDefID, projectileParams) end
 
 ---Silently removes projectiles (no explosion).
 ---
 ---@param projectileID ProjectileID
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L7577-L7582](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L7577-L7582)
+---@see [LuaSyncedCtrl.cpp#L7577-L7582](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L7577-L7582)
 function Spring.DeleteProjectile(projectileID) end
 
 ---Parameters for explosion.
@@ -2127,7 +2127,7 @@ function Spring.DeleteProjectile(projectileID) end
 ---@field impactOnly boolean?
 ---@field ignoreOwner boolean?
 ---@field damageGround boolean?
----@see [LuaSyncedCtrl.cpp#L7706-L7726](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L7706-L7726)
+---@see [LuaSyncedCtrl.cpp#L7706-L7726](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L7706-L7726)
 local ExplosionParams = {}
 
 ---@param posX number? (Default: `0`)
@@ -2138,7 +2138,7 @@ local ExplosionParams = {}
 ---@param dirZ number? (Default: `0`)
 ---@param explosionParams ExplosionParams?
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L7728-L7738](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L7728-L7738)
+---@see [LuaSyncedCtrl.cpp#L7728-L7738](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L7728-L7738)
 function Spring.SpawnExplosion(posX, posY, posZ, dirX, dirY, dirZ, explosionParams) end
 
 ---@param cegname string
@@ -2152,7 +2152,7 @@ function Spring.SpawnExplosion(posX, posY, posZ, dirX, dirY, dirZ, explosionPara
 ---@param damage number? (Default: `0`)
 ---@return boolean? success
 ---@return integer cegID
----@see [LuaSyncedCtrl.cpp#L7800-L7813](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L7800-L7813)
+---@see [LuaSyncedCtrl.cpp#L7800-L7813](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L7800-L7813)
 function Spring.SpawnCEG(cegname, posX, posY, posZ, dirX, dirY, dirZ, radius, damage) end
 
 ---Equal to the UnitScript versions of EmitSFX, but takes position and direction arguments (in either unit- or piece-space) instead of a piece index.
@@ -2169,12 +2169,12 @@ function Spring.SpawnCEG(cegname, posX, posY, posZ, dirX, dirY, dirZ, radius, da
 ---@param damage number? (Default: `0`)
 ---@param absolute boolean?
 ---@return boolean? success
----@see [LuaSyncedCtrl.cpp#L7841-L7856](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L7841-L7856)
+---@see [LuaSyncedCtrl.cpp#L7841-L7856](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L7841-L7856)
 function Spring.SpawnSFX(unitID, sfxID, posX, posY, posZ, dirX, dirY, dirZ, radius, damage, absolute) end
 
 ---@param noPause boolean
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L7881-L7885](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L7881-L7885)
+---@see [LuaSyncedCtrl.cpp#L7881-L7885](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L7881-L7885)
 function Spring.SetNoPause(noPause) end
 
 ---Defines how often `Callins.UnitExperience` will be called.
@@ -2184,7 +2184,7 @@ function Spring.SetNoPause(noPause) end
 ---@param ExpHealthScale number?
 ---@param ExpReloadScale number?
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L7899-L7907](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L7899-L7907)
+---@see [LuaSyncedCtrl.cpp#L7899-L7907](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L7899-L7907)
 function Spring.SetExperienceGrade(expGrade, ExpPowerScale, ExpHealthScale, ExpReloadScale) end
 
 ---@param allyTeamID AllyTeamID
@@ -2192,13 +2192,13 @@ function Spring.SetExperienceGrade(expGrade, ExpPowerScale, ExpHealthScale, ExpR
 ---@param baseErrorSize number?
 ---@param baseErrorMult number?
 ---@return nil
----@see [LuaSyncedCtrl.cpp#L7930-L7938](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L7930-L7938)
+---@see [LuaSyncedCtrl.cpp#L7930-L7938](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L7930-L7938)
 function Spring.SetRadarErrorParams(allyTeamID, allyteamErrorSize, baseErrorSize, baseErrorMult) end
 
 ---@param unitID UnitID
 ---@param cmdDescID integer
 ---@param cmdArray CommandDescription
----@see [LuaSyncedCtrl.cpp#L8065-L8070](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L8065-L8070)
+---@see [LuaSyncedCtrl.cpp#L8065-L8070](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L8065-L8070)
 function Spring.EditUnitCmdDesc(unitID, cmdDescID, cmdArray) end
 
 ---Insert a command description at a specific index.
@@ -2206,17 +2206,17 @@ function Spring.EditUnitCmdDesc(unitID, cmdDescID, cmdArray) end
 ---@param unitID UnitID
 ---@param index integer
 ---@param cmdDesc CommandDescription
----@see [LuaSyncedCtrl.cpp#L8097-L8104](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L8097-L8104)
+---@see [LuaSyncedCtrl.cpp#L8097-L8104](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L8097-L8104)
 function Spring.InsertUnitCmdDesc(unitID, index, cmdDesc) end
 
 ---Insert a command description at the last position.
 ---
 ---@param unitID UnitID
 ---@param cmdDesc CommandDescription
----@see [LuaSyncedCtrl.cpp#L8105-L8111](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L8105-L8111)
+---@see [LuaSyncedCtrl.cpp#L8105-L8111](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L8105-L8111)
 function Spring.InsertUnitCmdDesc(unitID, cmdDesc) end
 
 ---@param unitID UnitID
 ---@param cmdDescID integer?
----@see [LuaSyncedCtrl.cpp#L8146-L8150](https://github.com/beyond-all-reason/RecoilEngine/blob/a1dbb93fab/rts/Lua/LuaSyncedCtrl.cpp#L8146-L8150)
+---@see [LuaSyncedCtrl.cpp#L8146-L8150](https://github.com/beyond-all-reason/RecoilEngine/blob/d9fa66be87/rts/Lua/LuaSyncedCtrl.cpp#L8146-L8150)
 function Spring.RemoveUnitCmdDesc(unitID, cmdDescID) end
