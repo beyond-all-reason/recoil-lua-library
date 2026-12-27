@@ -6,69 +6,69 @@
 -- ------------
 
 ---@type integer
----@see [LuaSyncedRead.cpp#L104-L104](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L104-L104)
+---@see [LuaSyncedRead.cpp#L105-L105](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L105-L105)
 Spring.ALL_UNITS = nil
 
 ---@type integer
----@see [LuaSyncedRead.cpp#L106-L106](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L106-L106)
+---@see [LuaSyncedRead.cpp#L107-L107](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L107-L107)
 Spring.MY_UNITS = nil
 
 ---@type integer
----@see [LuaSyncedRead.cpp#L108-L108](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L108-L108)
+---@see [LuaSyncedRead.cpp#L109-L109](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L109-L109)
 Spring.ALLY_UNITS = nil
 
 ---@type integer
----@see [LuaSyncedRead.cpp#L110-L110](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L110-L110)
+---@see [LuaSyncedRead.cpp#L111-L111](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L111-L111)
 Spring.ENEMY_UNITS = nil
 
 ---@return boolean enabled
----@see [LuaSyncedRead.cpp#L780-L785](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L780-L785)
+---@see [LuaSyncedRead.cpp#L781-L786](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L781-L786)
 function Spring.IsCheatingEnabled() end
 
 ---@return boolean enabled
----@see [LuaSyncedRead.cpp#L793-L798](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L793-L798)
+---@see [LuaSyncedRead.cpp#L794-L799](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L794-L799)
 function Spring.IsGodModeEnabled() end
 
 ---@return boolean enabled
----@see [LuaSyncedRead.cpp#L808-L813](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L808-L813)
+---@see [LuaSyncedRead.cpp#L809-L814](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L809-L814)
 function Spring.IsDevLuaEnabled() end
 
 ---@return boolean enabled
----@see [LuaSyncedRead.cpp#L821-L826](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L821-L826)
+---@see [LuaSyncedRead.cpp#L822-L827](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L822-L827)
 function Spring.IsEditDefsEnabled() end
 
 ---@return boolean enabled
----@see [LuaSyncedRead.cpp#L834-L839](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L834-L839)
+---@see [LuaSyncedRead.cpp#L835-L840](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L835-L840)
 function Spring.IsNoCostEnabled() end
 
 ---@param teamID TeamID?
 ---@return boolean enabled
----@see [LuaSyncedRead.cpp#L847-L854](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L847-L854)
+---@see [LuaSyncedRead.cpp#L848-L855](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L848-L855)
 function Spring.GetGlobalLos(teamID) end
 
 ---@return boolean enabled
----@see [LuaSyncedRead.cpp#L866-L871](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L866-L871)
+---@see [LuaSyncedRead.cpp#L867-L872](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L867-L872)
 function Spring.AreHelperAIsEnabled() end
 
 ---@return boolean? enabled
----@see [LuaSyncedRead.cpp#L879-L884](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L879-L884)
+---@see [LuaSyncedRead.cpp#L880-L885](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L880-L885)
 function Spring.FixedAllies() end
 
 ---@return boolean isGameOver
----@see [LuaSyncedRead.cpp#L892-L897](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L892-L897)
+---@see [LuaSyncedRead.cpp#L893-L898](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L893-L898)
 function Spring.IsGameOver() end
 
 ---@return integer t1 frameNum % dayFrames
 ---@return integer t2 frameNum / dayFrames
----@see [LuaSyncedRead.cpp#L914-L920](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L914-L920)
+---@see [LuaSyncedRead.cpp#L915-L921](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L915-L921)
 function Spring.GetGameFrame() end
 
 ---@return number seconds
----@see [LuaSyncedRead.cpp#L932-L937](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L932-L937)
+---@see [LuaSyncedRead.cpp#L933-L938](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L933-L938)
 function Spring.GetGameSeconds() end
 
 ---@return number tidalStrength
----@see [LuaSyncedRead.cpp#L951-L956](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L951-L956)
+---@see [LuaSyncedRead.cpp#L952-L957](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L952-L957)
 function Spring.GetTidal() end
 
 ---@return number windSpeedX
@@ -78,104 +78,104 @@ function Spring.GetTidal() end
 ---@return number windDirX (Normalized windSpeed)
 ---@return number windDirY (Always 0)
 ---@return number windDirZ
----@see [LuaSyncedRead.cpp#L964-L975](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L964-L975)
+---@see [LuaSyncedRead.cpp#L965-L976](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L965-L976)
 function Spring.GetWind() end
 
 ---@class RulesParams : table<string, integer>
----@see [LuaSyncedRead.cpp#L998-L1000](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L998-L1000)
+---@see [LuaSyncedRead.cpp#L999-L1001](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L999-L1001)
 local RulesParams = {}
 
 ---@return RulesParams rulesParams map with rules names as key and values as values
----@see [LuaSyncedRead.cpp#L1002-L1007](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L1002-L1007)
+---@see [LuaSyncedRead.cpp#L1003-L1008](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L1003-L1008)
 function Spring.GetGameRulesParams() end
 
 ---@param teamID TeamID
 ---@return RulesParams rulesParams map with rules names as key and values as values
----@see [LuaSyncedRead.cpp#L1015-L1022](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L1015-L1022)
+---@see [LuaSyncedRead.cpp#L1016-L1023](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L1016-L1023)
 function Spring.GetTeamRulesParams(teamID) end
 
 ---@param playerID PlayerID
 ---@return RulesParams rulesParams map with rules names as key and values as values
----@see [LuaSyncedRead.cpp#L1041-L1048](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L1041-L1048)
+---@see [LuaSyncedRead.cpp#L1042-L1049](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L1042-L1049)
 function Spring.GetPlayerRulesParams(playerID) end
 
 ---@param unitID UnitID
 ---@return RulesParams rulesParams map with rules names as key and values as values
----@see [LuaSyncedRead.cpp#L1110-L1117](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L1110-L1117)
+---@see [LuaSyncedRead.cpp#L1111-L1118](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L1111-L1118)
 function Spring.GetUnitRulesParams(unitID) end
 
 ---@param featureID FeatureID
 ---@return RulesParams rulesParams map with rules names as key and values as values
----@see [LuaSyncedRead.cpp#L1128-L1135](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L1128-L1135)
+---@see [LuaSyncedRead.cpp#L1129-L1136](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L1129-L1136)
 function Spring.GetFeatureRulesParams(featureID) end
 
 ---@param name string rules-parameter key (only this argument is read)
 ---@return number|boolean|string|nil value
----@see [LuaSyncedRead.cpp#L1164-L1171](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L1164-L1171)
+---@see [LuaSyncedRead.cpp#L1165-L1172](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L1165-L1172)
 function Spring.GetGameRulesParam(name) end
 
 ---@param teamID TeamID
 ---@param ruleRef number|string the rule index or name
 ---@return number|string|nil value
----@see [LuaSyncedRead.cpp#L1179-L1187](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L1179-L1187)
+---@see [LuaSyncedRead.cpp#L1180-L1188](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L1180-L1188)
 function Spring.GetTeamRulesParam(teamID, ruleRef) end
 
 ---@param playerID PlayerID
 ---@param ruleRef number|string the rule index or name
 ---@return number|string|nil value
----@see [LuaSyncedRead.cpp#L1207-L1215](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L1207-L1215)
+---@see [LuaSyncedRead.cpp#L1208-L1216](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L1208-L1216)
 function Spring.GetPlayerRulesParam(playerID, ruleRef) end
 
 ---@param unitID UnitID
 ---@param ruleRef number|string the rule index or name
 ---@return number|string|nil value
----@see [LuaSyncedRead.cpp#L1238-L1246](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L1238-L1246)
+---@see [LuaSyncedRead.cpp#L1239-L1247](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L1239-L1247)
 function Spring.GetUnitRulesParam(unitID, ruleRef) end
 
 ---@param featureID FeatureID
 ---@param ruleRef number|string the rule index or name
 ---@return number|string|nil value
----@see [LuaSyncedRead.cpp#L1257-L1265](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L1257-L1265)
+---@see [LuaSyncedRead.cpp#L1258-L1266](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L1258-L1266)
 function Spring.GetFeatureRulesParam(featureID, ruleRef) end
 
 ---@param mapOption string
 ---@return string value Value of `modOption`.
----@see [LuaSyncedRead.cpp#L1333-L1340](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L1333-L1340)
+---@see [LuaSyncedRead.cpp#L1334-L1341](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L1334-L1341)
 function Spring.GetMapOption(mapOption) end
 
 ---@return table<string, string> mapOptions Table with options names as keys and values as values.
----@see [LuaSyncedRead.cpp#L1345-L1350](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L1345-L1350)
+---@see [LuaSyncedRead.cpp#L1346-L1351](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L1346-L1351)
 function Spring.GetMapOptions() end
 
 ---@param modOption string
 ---@return string value Value of `modOption`.
----@see [LuaSyncedRead.cpp#L1357-L1364](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L1357-L1364)
+---@see [LuaSyncedRead.cpp#L1358-L1365](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L1358-L1365)
 function Spring.GetModOption(modOption) end
 
 ---@return table<string, string> modOptions Table with options names as keys and values as values.
----@see [LuaSyncedRead.cpp#L1371-L1376](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L1371-L1376)
+---@see [LuaSyncedRead.cpp#L1372-L1377](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L1372-L1377)
 function Spring.GetModOptions() end
 
 ---@param x number
 ---@param z number
 ---@return integer heading
----@see [LuaSyncedRead.cpp#L1390-L1398](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L1390-L1398)
+---@see [LuaSyncedRead.cpp#L1391-L1399](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L1391-L1399)
 function Spring.GetHeadingFromVector(x, z) end
 
 ---@param heading integer
 ---@return number x
 ---@return number z
----@see [LuaSyncedRead.cpp#L1409-L1417](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L1409-L1417)
+---@see [LuaSyncedRead.cpp#L1410-L1418](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L1410-L1418)
 function Spring.GetVectorFromHeading(heading) end
 
 ---@param heading integer
 ---@return FacingInteger facing
----@see [LuaSyncedRead.cpp#L1427-L1431](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L1427-L1431)
+---@see [LuaSyncedRead.cpp#L1428-L1432](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L1428-L1432)
 function Spring.GetFacingFromHeading(heading) end
 
 ---@param facing FacingInteger
 ---@return integer heading
----@see [LuaSyncedRead.cpp#L1438-L1442](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L1438-L1442)
+---@see [LuaSyncedRead.cpp#L1439-L1443](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L1439-L1443)
 function Spring.GetHeadingFromFacing(facing) end
 
 ---Side spec
@@ -188,28 +188,28 @@ function Spring.GetHeadingFromFacing(facing) end
 ---@field caseName string Original case side name.
 ---@field startUnit string
 ---@see Spring.GetSideData
----@see [LuaSyncedRead.cpp#L1457-L1469](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L1457-L1469)
+---@see [LuaSyncedRead.cpp#L1458-L1470](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L1458-L1470)
 local SideSpec = {}
 
 ---@param sideName string Case-insensitive side name.
 ---@return string? startUnit
 ---@return string? caseName Original case side name.
----@see [LuaSyncedRead.cpp#L1471-L1477](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L1471-L1477)
+---@see [LuaSyncedRead.cpp#L1472-L1478](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L1472-L1478)
 function Spring.GetSideData(sideName) end
 
 ---@param sideID integer
 ---@return string? sideName Lowercase side name.
 ---@return string? startUnit
 ---@return string? caseName Original case side name.
----@see [LuaSyncedRead.cpp#L1479-L1485](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L1479-L1485)
+---@see [LuaSyncedRead.cpp#L1480-L1486](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L1480-L1486)
 function Spring.GetSideData(sideID) end
 
 ---@return SideSpec[] sideArray
----@see [LuaSyncedRead.cpp#L1487-L1490](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L1487-L1490)
+---@see [LuaSyncedRead.cpp#L1488-L1491](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L1488-L1491)
 function Spring.GetSideData() end
 
 ---@return TeamID teamID
----@see [LuaSyncedRead.cpp#L1537-L1542](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L1537-L1542)
+---@see [LuaSyncedRead.cpp#L1538-L1543](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L1538-L1543)
 function Spring.GetGaiaTeamID() end
 
 ---@param allyID AllyTeamID
@@ -217,42 +217,42 @@ function Spring.GetGaiaTeamID() end
 ---@return number? zMin
 ---@return number? xMax
 ---@return number? zMax
----@see [LuaSyncedRead.cpp#L1553-L1563](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L1553-L1563)
+---@see [LuaSyncedRead.cpp#L1554-L1564](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L1554-L1564)
 function Spring.GetAllyTeamStartBox(allyID) end
 
 ---@param teamID TeamID
 ---@return number? x
 ---@return number? y
 ---@return number? x
----@see [LuaSyncedRead.cpp#L1585-L1594](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L1585-L1594)
+---@see [LuaSyncedRead.cpp#L1586-L1595](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L1586-L1595)
 function Spring.GetTeamStartPosition(teamID) end
 
 ---@return float3[] startPositions array of positions indexed by teamID
----@see [LuaSyncedRead.cpp#L1613-L1617](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L1613-L1617)
+---@see [LuaSyncedRead.cpp#L1614-L1618](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L1614-L1618)
 function Spring.GetMapStartPositions() end
 
 ---@return AllyTeamID[] allyTeamIDs
----@see [LuaSyncedRead.cpp#L1639-L1643](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L1639-L1643)
+---@see [LuaSyncedRead.cpp#L1640-L1644](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L1640-L1644)
 function Spring.GetAllyTeamList() end
 
 ---Get all team IDs.
 ---
 ---@param allyTeamID -1|nil (Default: `-1`)
 ---@return TeamID[] teamIDs List of team IDs.
----@see [LuaSyncedRead.cpp#L1659-L1665](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L1659-L1665)
+---@see [LuaSyncedRead.cpp#L1660-L1666](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L1660-L1666)
 function Spring.GetTeamList(allyTeamID) end
 
 ---Get team IDs in a specific ally team.
 ---
 ---@param allyTeamID AllyTeamID The ally team ID to filter teams by. A value less than 0 will return all teams.
 ---@return TeamID[]? teamIDs List of team IDs or `nil` if `allyTeamID` is invalid.
----@see [LuaSyncedRead.cpp#L1667-L1673](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L1667-L1673)
+---@see [LuaSyncedRead.cpp#L1668-L1674](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L1668-L1674)
 function Spring.GetTeamList(allyTeamID) end
 
 ---@param teamID TeamID? (Default: `-1`) to filter by when >= 0
 ---@param active boolean? (Default: `false`) whether to filter only active teams
 ---@return PlayerID[]? playerIDs List of playerIDs.
----@see [LuaSyncedRead.cpp#L1706-L1712](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L1706-L1712)
+---@see [LuaSyncedRead.cpp#L1707-L1713](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L1707-L1713)
 function Spring.GetPlayerList(teamID, active) end
 
 ---@param teamID TeamID
@@ -265,12 +265,12 @@ function Spring.GetPlayerList(teamID, active) end
 ---@return AllyTeamID allyTeam
 ---@return number incomeMultiplier
 ---@return table<string,string> customTeamKeys when getTeamKeys is true, otherwise nil
----@see [LuaSyncedRead.cpp#L1760-L1773](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L1760-L1773)
+---@see [LuaSyncedRead.cpp#L1761-L1774](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L1761-L1774)
 function Spring.GetTeamInfo(teamID, getTeamKeys) end
 
 ---@param teamID TeamID
 ---@return AllyTeamID? allyTeamID
----@see [LuaSyncedRead.cpp#L1811-L1816](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L1811-L1816)
+---@see [LuaSyncedRead.cpp#L1812-L1817](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L1812-L1817)
 function Spring.GetTeamAllyTeamID(teamID) end
 
 ---@param teamID TeamID
@@ -284,7 +284,7 @@ function Spring.GetTeamAllyTeamID(teamID) end
 ---@return number sent          The total amount of the resource that has actually been sent to allies (via sharing or manual transfer).
 ---@return number received      The total amount of the resource that has actually been received from allies (via sharing or manual transfer).
 ---@return number excess        The amount of the resource that was lost due to storage overflow (wasted).
----@see [LuaSyncedRead.cpp#L1832-L1846](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L1832-L1846)
+---@see [LuaSyncedRead.cpp#L1833-L1847](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L1833-L1847)
 function Spring.GetTeamResources(teamID, resource) end
 
 ---@param teamID TeamID
@@ -294,7 +294,7 @@ function Spring.GetTeamResources(teamID, resource) end
 ---@return integer capturedFrom
 ---@return integer received
 ---@return integer sent
----@see [LuaSyncedRead.cpp#L1891-L1901](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L1891-L1901)
+---@see [LuaSyncedRead.cpp#L1892-L1902](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L1892-L1902)
 function Spring.GetTeamUnitStats(teamID) end
 
 ---@param teamID TeamID
@@ -304,7 +304,7 @@ function Spring.GetTeamUnitStats(teamID) end
 ---@return number excessed
 ---@return number received
 ---@return number sent
----@see [LuaSyncedRead.cpp#L1926-L1936](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L1926-L1936)
+---@see [LuaSyncedRead.cpp#L1927-L1937](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L1927-L1937)
 function Spring.GetTeamResourceStats(teamID, resource) end
 
 ---Gets team damage dealt/received totals
@@ -315,7 +315,7 @@ function Spring.GetTeamResourceStats(teamID, resource) end
 ---@param teamID TeamID
 ---@return number damageDealt
 ---@return number damageReceived
----@see [LuaSyncedRead.cpp#L1975-L1985](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L1975-L1985)
+---@see [LuaSyncedRead.cpp#L1976-L1986](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L1976-L1986)
 function Spring.GetTeamDamageStats(teamID) end
 
 ---@class TeamStats
@@ -340,14 +340,14 @@ function Spring.GetTeamDamageStats(teamID) end
 ---@field unitsSent integer
 ---@field unitsCaptured integer
 ---@field unitsOutCaptured integer
----@see [LuaSyncedRead.cpp#L2006-L2029](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L2006-L2029)
+---@see [LuaSyncedRead.cpp#L2007-L2030](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L2007-L2030)
 local TeamStats = {}
 
 ---Get the number of history entries.
 ---
 ---@param teamID TeamID
 ---@return integer? historyCount The number of history entries, or `nil` if unable to resolve team.
----@see [LuaSyncedRead.cpp#L2031-L2036](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L2031-L2036)
+---@see [LuaSyncedRead.cpp#L2032-L2037](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L2032-L2037)
 function Spring.GetTeamStatsHistory(teamID) end
 
 ---Get team stats history.
@@ -356,12 +356,12 @@ function Spring.GetTeamStatsHistory(teamID) end
 ---@param startIndex integer
 ---@param endIndex integer? (Default: startIndex)
 ---@return TeamStats[] teamStatsHistory The team stats history, or `nil` if unable to resolve team.
----@see [LuaSyncedRead.cpp#L2037-L2044](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L2037-L2044)
+---@see [LuaSyncedRead.cpp#L2038-L2045](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L2038-L2045)
 function Spring.GetTeamStatsHistory(teamID, startIndex, endIndex) end
 
 ---@param teamID TeamID
 ---@return string
----@see [LuaSyncedRead.cpp#L2130-L2135](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L2130-L2135)
+---@see [LuaSyncedRead.cpp#L2131-L2136](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L2131-L2136)
 function Spring.GetTeamLuaAI(teamID) end
 
 ---Returns a team's unit cap.
@@ -371,7 +371,7 @@ function Spring.GetTeamLuaAI(teamID) end
 ---@param teamID TeamID
 ---@return integer maxUnits
 ---@return integer? currentUnits
----@see [LuaSyncedRead.cpp#L2163-L2171](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L2163-L2171)
+---@see [LuaSyncedRead.cpp#L2164-L2172](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L2164-L2172)
 function Spring.GetTeamMaxUnits(teamID) end
 
 ---@param playerID PlayerID
@@ -388,14 +388,14 @@ function Spring.GetTeamMaxUnits(teamID) end
 ---@return boolean hasSkirmishAIsInTeam
 ---@return {[string]: string} playerOpts when playerOpts is true
 ---@return boolean desynced
----@see [LuaSyncedRead.cpp#L2188-L2205](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L2188-L2205)
+---@see [LuaSyncedRead.cpp#L2189-L2206](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L2189-L2206)
 function Spring.GetPlayerInfo(playerID, getPlayerOpts) end
 
 ---Returns unit controlled by player on FPS mode
 ---
 ---@param playerID PlayerID
 ---@return UnitID?
----@see [LuaSyncedRead.cpp#L2253-L2258](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L2253-L2258)
+---@see [LuaSyncedRead.cpp#L2254-L2259](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L2254-L2259)
 function Spring.GetPlayerControlledUnit(playerID) end
 
 ---@param teamID TeamID
@@ -405,24 +405,24 @@ function Spring.GetPlayerControlledUnit(playerID) end
 ---@return string shortName When synced `"SYNCED_NOSHORTNAME"`, otherwise the AI shortname or `"UNKNOWN"`.
 ---@return string version When synced `"SYNCED_NOVERSION"`, otherwise the AI version or `"UNKNOWN"`.
 ---@return table<string,string> options
----@see [LuaSyncedRead.cpp#L2289-L2299](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L2289-L2299)
+---@see [LuaSyncedRead.cpp#L2290-L2300](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L2290-L2300)
 function Spring.GetAIInfo(teamID) end
 
 ---@param allyTeamID AllyTeamID
 ---@return table<string,string>?
----@see [LuaSyncedRead.cpp#L2348-L2353](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L2348-L2353)
+---@see [LuaSyncedRead.cpp#L2349-L2354](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L2349-L2354)
 function Spring.GetAllyTeamInfo(allyTeamID) end
 
 ---@param teamID1 TeamID
 ---@param teamID2 TeamID
 ---@return boolean?
----@see [LuaSyncedRead.cpp#L2374-L2380](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L2374-L2380)
+---@see [LuaSyncedRead.cpp#L2375-L2381](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L2375-L2381)
 function Spring.AreTeamsAllied(teamID1, teamID2) end
 
 ---@param playerID1 PlayerID
 ---@param playerID2 PlayerID
 ---@return boolean?
----@see [LuaSyncedRead.cpp#L2394-L2400](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L2394-L2400)
+---@see [LuaSyncedRead.cpp#L2395-L2401](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L2395-L2401)
 function Spring.ArePlayersAllied(playerID1, playerID2) end
 
 ---Get a list of all unitIDs
@@ -435,39 +435,39 @@ function Spring.ArePlayersAllied(playerID1, playerID2) end
 ---
 ---@see UnsyncedRead.GetVisibleUnits
 ---@return UnitID[] unitIDs
----@see [LuaSyncedRead.cpp#L2430-L2443](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L2430-L2443)
+---@see [LuaSyncedRead.cpp#L2431-L2444](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L2431-L2444)
 function Spring.GetAllUnits() end
 
 ---@param teamID TeamID
 ---@return UnitID[]? unitIDs
----@see [LuaSyncedRead.cpp#L2468-L2473](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L2468-L2473)
+---@see [LuaSyncedRead.cpp#L2469-L2474](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L2469-L2474)
 function Spring.GetTeamUnits(teamID) end
 
 ---@param teamID TeamID
 ---@return table<UnitDefID,UnitID[]> unitsByDef A table where keys are unitDefIDs and values are arrays of unitIDs
----@see [LuaSyncedRead.cpp#L2568-L2573](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L2568-L2573)
+---@see [LuaSyncedRead.cpp#L2569-L2574](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L2569-L2574)
 function Spring.GetTeamUnitsSorted(teamID) end
 
 ---@param teamID TeamID
 ---@return table<UnitDefID,integer>? countByUnit A table where keys are unitDefIDs and values are counts.
----@see [LuaSyncedRead.cpp#L2664-L2669](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L2664-L2669)
+---@see [LuaSyncedRead.cpp#L2665-L2670](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L2665-L2670)
 function Spring.GetTeamUnitsCounts(teamID) end
 
 ---@param teamID TeamID
 ---@param unitDefIDs UnitDefID|UnitDefID[]
 ---@return UnitID[]? unitIDs
----@see [LuaSyncedRead.cpp#L2747-L2753](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L2747-L2753)
+---@see [LuaSyncedRead.cpp#L2748-L2754](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L2748-L2754)
 function Spring.GetTeamUnitsByDefs(teamID, unitDefIDs) end
 
 ---@param teamID TeamID
 ---@param unitDefID UnitDefID
 ---@return integer? count
----@see [LuaSyncedRead.cpp#L2823-L2829](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L2823-L2829)
+---@see [LuaSyncedRead.cpp#L2824-L2830](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L2824-L2830)
 function Spring.GetTeamUnitDefCount(teamID, unitDefID) end
 
 ---@param teamID TeamID
 ---@return integer? count
----@see [LuaSyncedRead.cpp#L2884-L2889](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L2884-L2889)
+---@see [LuaSyncedRead.cpp#L2885-L2890](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L2885-L2890)
 function Spring.GetTeamUnitCount(teamID) end
 
 ---@param xmin number
@@ -476,7 +476,7 @@ function Spring.GetTeamUnitCount(teamID) end
 ---@param zmax number
 ---@param allegiance integer?
 ---@return UnitID[] unitIDs
----@see [LuaSyncedRead.cpp#L2987-L2996](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L2987-L2996)
+---@see [LuaSyncedRead.cpp#L2988-L2997](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L2988-L2997)
 function Spring.GetUnitsInRectangle(xmin, zmin, xmax, zmax, allegiance) end
 
 ---@param xmin number
@@ -487,7 +487,7 @@ function Spring.GetUnitsInRectangle(xmin, zmin, xmax, zmax, allegiance) end
 ---@param zmax number
 ---@param allegiance integer?
 ---@return UnitID[] unitIDs
----@see [LuaSyncedRead.cpp#L3033-L3044](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L3033-L3044)
+---@see [LuaSyncedRead.cpp#L3034-L3045](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L3034-L3045)
 function Spring.GetUnitsInBox(xmin, ymin, zmin, xmax, ymax, zmax, allegiance) end
 
 ---@param x number
@@ -495,7 +495,7 @@ function Spring.GetUnitsInBox(xmin, ymin, zmin, xmax, ymax, zmax, allegiance) en
 ---@param radius number
 ---@param teamID TeamID? filter by team, defaults to all units
 ---@return UnitID[] unitIDs
----@see [LuaSyncedRead.cpp#L3078-L3086](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L3078-L3086)
+---@see [LuaSyncedRead.cpp#L3079-L3087](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L3079-L3087)
 function Spring.GetUnitsInCylinder(x, z, radius, teamID) end
 
 ---@param x number
@@ -503,7 +503,7 @@ function Spring.GetUnitsInCylinder(x, z, radius, teamID) end
 ---@param z number
 ---@param radius number
 ---@return UnitID[] unitIDs
----@see [LuaSyncedRead.cpp#L3119-L3127](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L3119-L3127)
+---@see [LuaSyncedRead.cpp#L3120-L3128](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L3120-L3128)
 function Spring.GetUnitsInSphere(x, y, z, radius) end
 
 ---@class Plane
@@ -512,7 +512,7 @@ function Spring.GetUnitsInSphere(x, y, z, radius) end
 ---@field normalVecY number
 ---@field normalVecZ number
 ---@field d number
----@see [LuaSyncedRead.cpp#L3177-L3184](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L3177-L3184)
+---@see [LuaSyncedRead.cpp#L3178-L3185](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L3178-L3185)
 local Plane = {}
 
 ---Plane normals point towards accepted space, so the acceptance criteria for each plane is:
@@ -526,7 +526,7 @@ local Plane = {}
 ---@param planes Plane[]
 ---@param allegiance integer?
 ---@return UnitID[] unitIDs
----@see [LuaSyncedRead.cpp#L3186-L3201](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L3186-L3201)
+---@see [LuaSyncedRead.cpp#L3187-L3202](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L3187-L3202)
 function Spring.GetUnitsInPlanes(planes, allegiance) end
 
 ---Returns the centroid of an array of units
@@ -537,7 +537,7 @@ function Spring.GetUnitsInPlanes(planes, allegiance) end
 ---@return number centerX
 ---@return number centerY
 ---@return number centerZ
----@see [LuaSyncedRead.cpp#L3290-L3299](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L3290-L3299)
+---@see [LuaSyncedRead.cpp#L3291-L3300](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L3291-L3300)
 function Spring.GetUnitArrayCentroid(units) end
 
 ---Returns the centroid of a map of units
@@ -548,13 +548,13 @@ function Spring.GetUnitArrayCentroid(units) end
 ---@return number centerX
 ---@return number centerY
 ---@return number centerZ
----@see [LuaSyncedRead.cpp#L3305-L3314](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L3305-L3314)
+---@see [LuaSyncedRead.cpp#L3306-L3315](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L3306-L3315)
 function Spring.GetUnitMapCentroid(units) end
 
 ---@param unitID UnitID
 ---@param range number? (Default: `1.0e9`)
 ---@return UnitID? unitID
----@see [LuaSyncedRead.cpp#L3321-L3327](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L3321-L3327)
+---@see [LuaSyncedRead.cpp#L3322-L3328](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L3322-L3328)
 function Spring.GetUnitNearestAlly(unitID, range) end
 
 ---@param unitID UnitID
@@ -563,7 +563,7 @@ function Spring.GetUnitNearestAlly(unitID, range) end
 ---@param sphereDistTest boolean? (Default: `false`) determines if using spherical(3D, includes target radius) or cylindrical(2D) search.
 ---@param checkSightDist boolean? (Default: `false`) determine if during filter process, if candidate distance to be within candidate LOS radius.
 ---@return UnitID? unitID
----@see [LuaSyncedRead.cpp#L3346-L3355](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L3346-L3355)
+---@see [LuaSyncedRead.cpp#L3347-L3356](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L3347-L3356)
 function Spring.GetUnitNearestEnemy(unitID, range, useLOS, sphereDistTest, checkSightDist) end
 
 ---Returns the enemy unit closest to a position.
@@ -577,7 +577,7 @@ function Spring.GetUnitNearestEnemy(unitID, range, useLOS, sphereDistTest, check
 ---@param sphereDistTest boolean? (Default: `false`) For non-LOS mode only. Determines if using spherical(3D, includes target radius) or cylindrical(2D) search
 ---@param checkSightDist boolean? (Default: `false`) For non-LOS mode only. Determine if during filter process, if candidate distance to be within candidate LOS radius
 ---@return UnitID? unitID
----@see [LuaSyncedRead.cpp#L3381-L3393](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L3381-L3393)
+---@see [LuaSyncedRead.cpp#L3382-L3394](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L3382-L3394)
 function Spring.GetClosestEnemyUnit(x, y, z, range, allyTeamID, useLOS, sphereDistTest, checkSightDist) end
 
 ---@param xmin number
@@ -585,7 +585,7 @@ function Spring.GetClosestEnemyUnit(x, y, z, range, allyTeamID, useLOS, sphereDi
 ---@param xmax number
 ---@param zmax number
 ---@return FeatureID[] featureIDs
----@see [LuaSyncedRead.cpp#L3466-L3474](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L3466-L3474)
+---@see [LuaSyncedRead.cpp#L3467-L3475](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L3467-L3475)
 function Spring.GetFeaturesInRectangle(xmin, zmin, xmax, zmax) end
 
 ---@param x number
@@ -593,7 +593,7 @@ function Spring.GetFeaturesInRectangle(xmin, zmin, xmax, zmax) end
 ---@param z number
 ---@param radius number
 ---@return FeatureID[] featureIDs
----@see [LuaSyncedRead.cpp#L3492-L3500](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L3492-L3500)
+---@see [LuaSyncedRead.cpp#L3493-L3501](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L3493-L3501)
 function Spring.GetFeaturesInSphere(x, y, z, radius) end
 
 ---@param x number
@@ -601,13 +601,13 @@ function Spring.GetFeaturesInSphere(x, y, z, radius) end
 ---@param radius number
 ---@param allegiance integer?
 ---@return FeatureID[] featureIDs
----@see [LuaSyncedRead.cpp#L3517-L3525](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L3517-L3525)
+---@see [LuaSyncedRead.cpp#L3518-L3526](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L3518-L3526)
 function Spring.GetFeaturesInCylinder(x, z, radius, allegiance) end
 
 ---@param excludeWeaponProjectiles boolean? (Default: `false`)
 ---@param excludePieceProjectiles boolean? (Default: `false`)
 ---@return ProjectileID[] projectileIDs
----@see [LuaSyncedRead.cpp#L3585-L3591](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L3585-L3591)
+---@see [LuaSyncedRead.cpp#L3586-L3592](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L3586-L3592)
 function Spring.GetAllProjectiles(excludeWeaponProjectiles, excludePieceProjectiles) end
 
 ---@param xmin number
@@ -617,7 +617,7 @@ function Spring.GetAllProjectiles(excludeWeaponProjectiles, excludePieceProjecti
 ---@param excludeWeaponProjectiles boolean? (Default: `false`)
 ---@param excludePieceProjectiles boolean? (Default: `false`)
 ---@return ProjectileID[] projectileIDs
----@see [LuaSyncedRead.cpp#L3601-L3611](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L3601-L3611)
+---@see [LuaSyncedRead.cpp#L3602-L3612](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L3602-L3612)
 function Spring.GetProjectilesInRectangle(xmin, zmin, xmax, zmax, excludeWeaponProjectiles, excludePieceProjectiles) end
 
 ---@param x number
@@ -627,7 +627,7 @@ function Spring.GetProjectilesInRectangle(xmin, zmin, xmax, zmax, excludeWeaponP
 ---@param excludeWeaponProjectiles boolean? (Default: false)
 ---@param excludePieceProjectiles boolean? (Default: false)
 ---@return ProjectileID[] projectileIDs
----@see [LuaSyncedRead.cpp#L3631-L3641](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L3631-L3641)
+---@see [LuaSyncedRead.cpp#L3632-L3642](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L3632-L3642)
 function Spring.GetProjectilesInSphere(x, y, z, radius, excludeWeaponProjectiles, excludePieceProjectiles) end
 
 ---Get whether a unitID is valid
@@ -636,7 +636,7 @@ function Spring.GetProjectilesInSphere(x, y, z, radius, excludeWeaponProjectiles
 ---
 ---@param unitID UnitID
 ---@return boolean
----@see [LuaSyncedRead.cpp#L3663-L3670](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L3663-L3670)
+---@see [LuaSyncedRead.cpp#L3664-L3671](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L3664-L3671)
 function Spring.ValidUnitID(unitID) end
 
 ---@class UnitState
@@ -650,7 +650,7 @@ function Spring.ValidUnitID(unitID) end
 ---@field autoland boolean?
 ---@field autorepairlevel number?
 ---@field loopbackattack boolean?
----@see [LuaSyncedRead.cpp#L3678-L3690](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L3678-L3690)
+---@see [LuaSyncedRead.cpp#L3679-L3691](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L3679-L3691)
 local UnitState = {}
 
 ---Gets various states for the given unit.
@@ -672,53 +672,53 @@ local UnitState = {}
 ---@overload fun(unitID: UnitID, retTable: false, binState: true, amtState: false?): number, number, number, boolean, boolean, boolean, boolean
 ---@overload fun(unitID: UnitID, retTable: false, binState: false?, amtState: true): number, number, number, boolean?, boolean?
 ---@overload fun(unitID: UnitID, retTable: true?, binState: boolean?, amtState: boolean?): UnitState
----@see [LuaSyncedRead.cpp#L3693-L3715](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L3693-L3715)
+---@see [LuaSyncedRead.cpp#L3694-L3716](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L3694-L3716)
 function Spring.GetUnitStates(unitID, retTable, binState, amtState) end
 
 ---@param unitID UnitID
 ---@return boolean? armored
 ---@return number armorMultiple
----@see [LuaSyncedRead.cpp#L3803-L3809](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L3803-L3809)
+---@see [LuaSyncedRead.cpp#L3804-L3810](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L3804-L3810)
 function Spring.GetUnitArmored(unitID) end
 
 ---@param unitID UnitID
 ---@return boolean? isActive
----@see [LuaSyncedRead.cpp#L3822-L3827](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L3822-L3827)
+---@see [LuaSyncedRead.cpp#L3823-L3828](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L3823-L3828)
 function Spring.GetUnitIsActive(unitID) end
 
 ---@param unitID UnitID
 ---@return boolean? isCloaked
----@see [LuaSyncedRead.cpp#L3839-L3844](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L3839-L3844)
+---@see [LuaSyncedRead.cpp#L3840-L3845](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L3840-L3845)
 function Spring.GetUnitIsCloaked(unitID) end
 
 ---@param unitID UnitID
 ---@return number? seismicSignature
----@see [LuaSyncedRead.cpp#L3856-L3861](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L3856-L3861)
+---@see [LuaSyncedRead.cpp#L3857-L3862](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L3857-L3862)
 function Spring.GetUnitSeismicSignature(unitID) end
 
 ---Get whether unit leaves static radar ghosts.
 ---
 ---@number unitID
 ---@return number?
----@see [LuaSyncedRead.cpp#L3872-L3877](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L3872-L3877)
+---@see [LuaSyncedRead.cpp#L3873-L3878](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L3873-L3878)
 function Spring.GetUnitLeavesGhost() end
 
 ---@param unitID UnitID
 ---@return number? selfDTime Seconds until the unit self-destructs, `nil` if it is not counting down.
----@see [LuaSyncedRead.cpp#L3888-L3893](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L3888-L3893)
+---@see [LuaSyncedRead.cpp#L3889-L3894](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L3889-L3894)
 function Spring.GetUnitSelfDTime(unitID) end
 
 ---@param unitID UnitID
 ---@return integer? numStockpiled
 ---@return integer? numStockpileQued
 ---@return number? buildPercent
----@see [LuaSyncedRead.cpp#L3910-L3917](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L3910-L3917)
+---@see [LuaSyncedRead.cpp#L3911-L3918](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L3911-L3918)
 function Spring.GetUnitStockpile(unitID) end
 
 ---@param unitID UnitID
 ---@param type string one of los, airLos, radar, sonar, seismic, radarJammer, sonarJammer
 ---@return integer? radius
----@see [LuaSyncedRead.cpp#L3934-L3940](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L3934-L3940)
+---@see [LuaSyncedRead.cpp#L3935-L3941](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L3935-L3941)
 function Spring.GetUnitSensorRadius(unitID, type) end
 
 ---@param unitID UnitID
@@ -731,17 +731,17 @@ function Spring.GetUnitSensorRadius(unitID, type) end
 ---@return number posErrorDeltaZ
 ---@return integer nextPosErrorUpdate
 ---@return boolean posErrorBit
----@see [LuaSyncedRead.cpp#L3977-L3990](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L3977-L3990)
+---@see [LuaSyncedRead.cpp#L3978-L3991](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L3978-L3991)
 function Spring.GetUnitPosErrorParams(unitID, allyTeamID) end
 
 ---@param unitID UnitID
 ---@return string?
----@see [LuaSyncedRead.cpp#L4014-L4019](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L4014-L4019)
+---@see [LuaSyncedRead.cpp#L4015-L4020](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L4015-L4020)
 function Spring.GetUnitTooltip(unitID) end
 
 ---@param unitID UnitID
 ---@return UnitDefID?
----@see [LuaSyncedRead.cpp#L4054-L4059](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L4054-L4059)
+---@see [LuaSyncedRead.cpp#L4055-L4060](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L4055-L4060)
 function Spring.GetUnitDefID(unitID) end
 
 ---Returns a numerical movedef ID and its name. For things that have
@@ -753,17 +753,17 @@ function Spring.GetUnitDefID(unitID) end
 ---@param unitID UnitID
 ---@return integer|false|nil moveDefID
 ---@return string|nil moveDefName
----@see [LuaSyncedRead.cpp#L4078-L4091](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L4078-L4091)
+---@see [LuaSyncedRead.cpp#L4079-L4092](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L4079-L4092)
 function Spring.GetUnitMoveDefID(unitID) end
 
 ---@param unitID UnitID
 ---@return TeamID?
----@see [LuaSyncedRead.cpp#L4112-L4117](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L4112-L4117)
+---@see [LuaSyncedRead.cpp#L4113-L4118](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L4113-L4118)
 function Spring.GetUnitTeam(unitID) end
 
 ---@param unitID UnitID
 ---@return AllyTeamID?
----@see [LuaSyncedRead.cpp#L4129-L4134](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L4129-L4134)
+---@see [LuaSyncedRead.cpp#L4130-L4135](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L4130-L4135)
 function Spring.GetUnitAllyTeam(unitID) end
 
 ---Checks if a unit is neutral (NOT Gaia!)
@@ -773,12 +773,12 @@ function Spring.GetUnitAllyTeam(unitID) end
 ---
 ---@param unitID UnitID
 ---@return boolean?
----@see [LuaSyncedRead.cpp#L4146-L4155](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L4146-L4155)
+---@see [LuaSyncedRead.cpp#L4147-L4156](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L4147-L4156)
 function Spring.GetUnitNeutral(unitID) end
 
 ---@param unitID UnitID
 ---@return boolean? isReclaimable
----@see [LuaSyncedRead.cpp#L4166-L4171](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L4166-L4171)
+---@see [LuaSyncedRead.cpp#L4167-L4172](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L4167-L4172)
 function Spring.GetUnitReclaimable(unitID) end
 
 ---@param unitID UnitID
@@ -787,12 +787,12 @@ function Spring.GetUnitReclaimable(unitID) end
 ---@return number paralyzeDamage
 ---@return number captureProgress
 ---@return number buildProgress between 0.0-1.0
----@see [LuaSyncedRead.cpp#L4183-L4192](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L4183-L4192)
+---@see [LuaSyncedRead.cpp#L4184-L4193](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L4184-L4193)
 function Spring.GetUnitHealth(unitID) end
 
 ---@param unitID UnitID
 ---@return boolean?
----@see [LuaSyncedRead.cpp#L4222-L4227](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L4222-L4227)
+---@see [LuaSyncedRead.cpp#L4223-L4228](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L4223-L4228)
 function Spring.GetUnitIsDead(unitID) end
 
 ---Checks whether a unit is disabled and can't act
@@ -807,13 +807,13 @@ function Spring.GetUnitIsDead(unitID) end
 ---@return boolean? stunnedOrBuilt unit is disabled
 ---@return boolean stunned unit is either stunned via EMP or being transported by a non-fireplatform
 ---@return boolean beingBuilt unit is under construction
----@see [LuaSyncedRead.cpp#L4239-L4252](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L4239-L4252)
+---@see [LuaSyncedRead.cpp#L4240-L4253](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L4240-L4253)
 function Spring.GetUnitIsStunned(unitID) end
 
 ---@param unitID UnitID
 ---@return boolean beingBuilt
 ---@return number buildProgress
----@see [LuaSyncedRead.cpp#L4266-L4272](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L4266-L4272)
+---@see [LuaSyncedRead.cpp#L4267-L4273](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L4267-L4273)
 function Spring.GetUnitIsBeingBuilt(unitID) end
 
 ---@param unitID UnitID
@@ -821,66 +821,66 @@ function Spring.GetUnitIsBeingBuilt(unitID) end
 ---@return number metalUse
 ---@return number energyMake
 ---@return number energyUse
----@see [LuaSyncedRead.cpp#L4284-L4292](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L4284-L4292)
+---@see [LuaSyncedRead.cpp#L4285-L4293](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L4285-L4293)
 function Spring.GetUnitResources(unitID) end
 
 ---@param unitID UnitID
 ---@return number metalStorage Unit's metal storage
 ---@return number energyStorage Unit's energy storage
----@see [LuaSyncedRead.cpp#L4306-L4311](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L4306-L4311)
+---@see [LuaSyncedRead.cpp#L4307-L4312](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L4307-L4312)
 function Spring.GetUnitStorage(unitID) end
 
 ---@param unitID UnitID
 ---@return number? buildTime
 ---@return number metalCost
 ---@return number energyCost
----@see [LuaSyncedRead.cpp#L4324-L4330](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L4324-L4330)
+---@see [LuaSyncedRead.cpp#L4325-L4331](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L4325-L4331)
 function Spring.GetUnitCosts(unitID) end
 
 ---@class ResourceCost
 ---@x_helper
 ---@field metal number
 ---@field energy number
----@see [LuaSyncedRead.cpp#L4343-L4348](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L4343-L4348)
+---@see [LuaSyncedRead.cpp#L4344-L4349](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L4344-L4349)
 local ResourceCost = {}
 
 ---@param unitID UnitID
 ---@return ResourceCost? cost The cost of the unit, or `nil` if invalid.
 ---@return number? buildTime The build time the unit, or `nil` if invalid.
----@see [LuaSyncedRead.cpp#L4350-L4355](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L4350-L4355)
+---@see [LuaSyncedRead.cpp#L4351-L4356](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L4351-L4356)
 function Spring.GetUnitCostTable(unitID) end
 
 ---@param unitID UnitID
 ---@return number? metalExtraction
----@see [LuaSyncedRead.cpp#L4373-L4378](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L4373-L4378)
+---@see [LuaSyncedRead.cpp#L4374-L4379](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L4374-L4379)
 function Spring.GetUnitMetalExtraction(unitID) end
 
 ---@param unitID UnitID
 ---@return number xp [0.0; +∞)
 ---@return number limXp [0.0; 1.0) as experience approaches infinity
----@see [LuaSyncedRead.cpp#L4393-L4399](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L4393-L4399)
+---@see [LuaSyncedRead.cpp#L4394-L4400](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L4394-L4400)
 function Spring.GetUnitExperience(unitID) end
 
 ---@param unitID UnitID
 ---@return number?
----@see [LuaSyncedRead.cpp#L4412-L4417](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L4412-L4417)
+---@see [LuaSyncedRead.cpp#L4413-L4418](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L4413-L4418)
 function Spring.GetUnitHeight(unitID) end
 
 ---@param unitID UnitID
 ---@return number?
----@see [LuaSyncedRead.cpp#L4429-L4434](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L4429-L4434)
+---@see [LuaSyncedRead.cpp#L4430-L4435](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L4430-L4435)
 function Spring.GetUnitRadius(unitID) end
 
 ---Gets the unit's radius for when targeted by build, repair, reclaim-type commands.
 ---
 ---@param unitID UnitID
 ---@return number?
----@see [LuaSyncedRead.cpp#L4445-L4451](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L4445-L4451)
+---@see [LuaSyncedRead.cpp#L4446-L4452](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L4446-L4452)
 function Spring.GetUnitBuildeeRadius(unitID) end
 
 ---@param unitID UnitID
 ---@return number?
----@see [LuaSyncedRead.cpp#L4462-L4467](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L4462-L4467)
+---@see [LuaSyncedRead.cpp#L4463-L4468](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L4463-L4468)
 function Spring.GetUnitMass(unitID) end
 
 ---@param unitID UnitID
@@ -895,7 +895,7 @@ function Spring.GetUnitMass(unitID) end
 ---@return number? aimPointX
 ---@return number aimPointY
 ---@return number aimPointZ
----@see [LuaSyncedRead.cpp#L4473-L4488](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L4473-L4488)
+---@see [LuaSyncedRead.cpp#L4474-L4489](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L4474-L4489)
 function Spring.GetUnitPosition(unitID, midPos, aimPos) end
 
 ---The same as `Spring.GetUnitPosition`, but without the optional midpoint calculations.
@@ -905,14 +905,14 @@ function Spring.GetUnitPosition(unitID, midPos, aimPos) end
 ---@return number? posX
 ---@return number? posY
 ---@return number? posZ
----@see [LuaSyncedRead.cpp#L4494-L4503](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L4494-L4503)
+---@see [LuaSyncedRead.cpp#L4495-L4504](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L4495-L4504)
 function Spring.GetUnitBasePosition(unitID) end
 
 ---@param unitID UnitID
 ---@return float3? front
 ---@return float3 up
 ---@return float3 right
----@see [LuaSyncedRead.cpp#L4510-L4517](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L4510-L4517)
+---@see [LuaSyncedRead.cpp#L4511-L4518](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L4511-L4518)
 function Spring.GetUnitVectors(unitID) end
 
 ---Note: PYR order
@@ -921,7 +921,7 @@ function Spring.GetUnitVectors(unitID) end
 ---@return number pitch Rotation in X axis
 ---@return number yaw Rotation in Y axis
 ---@return number roll Rotation in Z axis
----@see [LuaSyncedRead.cpp#L4538-L4546](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L4538-L4546)
+---@see [LuaSyncedRead.cpp#L4539-L4547](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L4539-L4547)
 function Spring.GetUnitRotation(unitID) end
 
 ---@param unitID UnitID
@@ -934,22 +934,22 @@ function Spring.GetUnitRotation(unitID) end
 ---@return number upDirX
 ---@return number upDirY
 ---@return number upDirZ
----@see [LuaSyncedRead.cpp#L4553-L4566](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L4553-L4566)
+---@see [LuaSyncedRead.cpp#L4554-L4567](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L4554-L4567)
 function Spring.GetUnitDirection(unitID) end
 
 ---@param unitID UnitID
 ---@param convertToRadians boolean? (Default: `false`)
 ---@return number heading
----@see [LuaSyncedRead.cpp#L4590-L4596](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L4590-L4596)
+---@see [LuaSyncedRead.cpp#L4591-L4597](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L4591-L4597)
 function Spring.GetUnitHeading(unitID, convertToRadians) end
 
 ---@param unitID UnitID
----@see [LuaSyncedRead.cpp#L4613-L4617](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L4613-L4617)
+---@see [LuaSyncedRead.cpp#L4614-L4618](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L4614-L4618)
 function Spring.GetUnitVelocity(unitID) end
 
 ---@param unitID UnitID
 ---@return FacingInteger? buildFacing facing of footprint, `0` - `3`
----@see [LuaSyncedRead.cpp#L4624-L4629](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L4624-L4629)
+---@see [LuaSyncedRead.cpp#L4625-L4630](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L4625-L4630)
 function Spring.GetUnitBuildFacing(unitID) end
 
 ---Checks whether a unit is currently building another (NOT for checking if it's a structure)
@@ -958,7 +958,7 @@ function Spring.GetUnitBuildFacing(unitID) end
 ---
 ---@param unitID UnitID
 ---@return UnitID? buildeeUnitID
----@see [LuaSyncedRead.cpp#L4641-L4649](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L4641-L4649)
+---@see [LuaSyncedRead.cpp#L4642-L4650](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L4642-L4650)
 function Spring.GetUnitIsBuilding(unitID) end
 
 ---Checks a builder's current task
@@ -977,7 +977,7 @@ function Spring.GetUnitIsBuilding(unitID) end
 ---@param unitID UnitID
 ---@return integer cmdID of the relevant command
 ---@return integer targetID if applicable (all except RESTORE)
----@see [LuaSyncedRead.cpp#L4729-L4747](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L4729-L4747)
+---@see [LuaSyncedRead.cpp#L4730-L4748](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L4730-L4748)
 function Spring.GetUnitWorkerTask(unitID) end
 
 ---@param unitID UnitID
@@ -987,7 +987,7 @@ function Spring.GetUnitWorkerTask(unitID) end
 ---@return boolean canResurrect
 ---@return boolean canCapture
 ---@return boolean canRestore
----@see [LuaSyncedRead.cpp#L4763-L4772](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L4763-L4772)
+---@see [LuaSyncedRead.cpp#L4764-L4773](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L4764-L4773)
 function Spring.GetUnitWorkerCapabilities(unitID) end
 
 ---Useful for setting move goals manually.
@@ -995,12 +995,12 @@ function Spring.GetUnitWorkerCapabilities(unitID) end
 ---@param unitID UnitID
 ---@param buildeeDefID UnitDefID?
 ---@return number effectiveBuildRange counted to the center of prospective buildee; buildRange if buildee nil
----@see [LuaSyncedRead.cpp#L4788-L4795](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L4788-L4795)
+---@see [LuaSyncedRead.cpp#L4789-L4796](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L4789-L4796)
 function Spring.GetUnitEffectiveBuildRange(unitID, buildeeDefID) end
 
 ---@param unitID UnitID
 ---@return number? buildPower `nil` if the unit is neither a builder nor a factory.
----@see [LuaSyncedRead.cpp#L4844-L4849](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L4844-L4849)
+---@see [LuaSyncedRead.cpp#L4845-L4850](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L4845-L4850)
 function Spring.GetUnitCurrentBuildPower(unitID) end
 
 ---Get a unit's carried resources
@@ -1012,7 +1012,7 @@ function Spring.GetUnitCurrentBuildPower(unitID) end
 ---@return number maxStoredMetal
 ---@return number storedEnergy
 ---@return number maxStoredEnergy
----@see [LuaSyncedRead.cpp#L4878-L4889](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L4878-L4889)
+---@see [LuaSyncedRead.cpp#L4879-L4890](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L4879-L4890)
 function Spring.GetUnitHarvestStorage(unitID) end
 
 ---Get the build range of an allied builder unit.
@@ -1020,7 +1020,7 @@ function Spring.GetUnitHarvestStorage(unitID) end
 ---@param unitID UnitID
 ---@param paramName "buildRange"|"buildDistance"
 ---@return number? buildDistance The builder's build range, or `nil` if `unitID` is not an allied builder unit.
----@see [LuaSyncedRead.cpp#L4903-L4910](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L4903-L4910)
+---@see [LuaSyncedRead.cpp#L4904-L4911](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L4904-L4911)
 function Spring.GetUnitBuildParams(unitID, paramName) end
 
 ---Get whether an allied builder unit's range tests are 3D.
@@ -1028,7 +1028,7 @@ function Spring.GetUnitBuildParams(unitID, paramName) end
 ---@param unitID UnitID
 ---@param paramName "buildRange3D"
 ---@return boolean? buildRange3D `true` if range tests use spheres, `false` if they use infinite cylinders, or `nil` if `unitID` is not an allied builder unit.
----@see [LuaSyncedRead.cpp#L4911-L4918](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L4911-L4918)
+---@see [LuaSyncedRead.cpp#L4912-L4919](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L4912-L4919)
 function Spring.GetUnitBuildParams(unitID, paramName) end
 
 ---Is builder in build stance
@@ -1038,7 +1038,7 @@ function Spring.GetUnitBuildParams(unitID, paramName) end
 ---
 ---@param unitID UnitID
 ---@return boolean inBuildStance
----@see [LuaSyncedRead.cpp#L4947-L4956](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L4947-L4956)
+---@see [LuaSyncedRead.cpp#L4948-L4957](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L4948-L4957)
 function Spring.GetUnitInBuildStance(unitID) end
 
 ---Get construction FX attachment points
@@ -1052,7 +1052,7 @@ function Spring.GetUnitInBuildStance(unitID) end
 ---
 ---@param unitID UnitID
 ---@return integer[] pieceArray
----@see [LuaSyncedRead.cpp#L4973-L4986](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L4973-L4986)
+---@see [LuaSyncedRead.cpp#L4974-L4987](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L4974-L4987)
 function Spring.GetUnitNanoPieces(unitID) end
 
 ---Get the transport carrying the unit
@@ -1062,21 +1062,21 @@ function Spring.GetUnitNanoPieces(unitID) end
 ---
 ---@param unitID UnitID
 ---@return UnitID? transportUnitID
----@see [LuaSyncedRead.cpp#L5028-L5037](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L5028-L5037)
+---@see [LuaSyncedRead.cpp#L5029-L5038](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L5029-L5038)
 function Spring.GetUnitTransporter(unitID) end
 
 ---Get units being transported
 ---
 ---@param unitID UnitID
 ---@return UnitID[]? transporteeArray An array of unitIDs being transported by this unit, or `nil` if not a transport.
----@see [LuaSyncedRead.cpp#L5052-L5058](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L5052-L5058)
+---@see [LuaSyncedRead.cpp#L5053-L5059](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L5053-L5059)
 function Spring.GetUnitIsTransporting(unitID) end
 
 ---@param unitID UnitID
 ---@param weaponNum integer? Optional if the unit has just one shield
 ---@return integer isEnabled Warning, number not boolean. 0 or 1
 ---@return number currentPower
----@see [LuaSyncedRead.cpp#L5080-L5087](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L5080-L5087)
+---@see [LuaSyncedRead.cpp#L5081-L5088](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L5081-L5088)
 function Spring.GetUnitShieldState(unitID, weaponNum) end
 
 ---When called without a key, returns every value. When called with one of
@@ -1094,7 +1094,7 @@ function Spring.GetUnitShieldState(unitID, weaponNum) end
 ---@return number mobility The amount of mobility the unit has collected up to now.
 ---@overload fun(unitID: integer, param: "mode"|"moveFactor"|"minDamage"|"maxDamage"): number
 ---@overload fun(unitID: integer, param: "dir"): number, number, number
----@see [LuaSyncedRead.cpp#L5112-L5131](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L5112-L5131)
+---@see [LuaSyncedRead.cpp#L5113-L5132](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L5113-L5132)
 function Spring.GetUnitFlanking(unitID) end
 
 ---Get a unit's engagement range
@@ -1105,7 +1105,7 @@ function Spring.GetUnitFlanking(unitID) end
 ---
 ---@param unitID UnitID
 ---@return number maxRange
----@see [LuaSyncedRead.cpp#L5186-L5196](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L5186-L5196)
+---@see [LuaSyncedRead.cpp#L5187-L5197](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L5187-L5197)
 function Spring.GetUnitMaxRange(unitID) end
 
 ---Check the state of a unit's weapon
@@ -1137,11 +1137,11 @@ function Spring.GetUnitMaxRange(unitID) end
 ---@param weaponNum integer
 ---@param stateName string?
 ---@return number stateValue
----@see [LuaSyncedRead.cpp#L5215-L5246](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L5215-L5246)
+---@see [LuaSyncedRead.cpp#L5216-L5247](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L5216-L5247)
 function Spring.GetUnitWeaponState(unitID, weaponNum, stateName) end
 
 ---@param unitID UnitID
----@see [LuaSyncedRead.cpp#L5425-L5429](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L5425-L5429)
+---@see [LuaSyncedRead.cpp#L5426-L5430](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L5426-L5430)
 function Spring.GetUnitWeaponDamages(unitID) end
 
 ---@param unitID UnitID
@@ -1152,14 +1152,14 @@ function Spring.GetUnitWeaponDamages(unitID) end
 ---@return number dirX
 ---@return number dirY
 ---@return number dirZ
----@see [LuaSyncedRead.cpp#L5464-L5475](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L5464-L5475)
+---@see [LuaSyncedRead.cpp#L5465-L5476](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L5465-L5476)
 function Spring.GetUnitWeaponVectors(unitID, weaponNum) end
 
 ---@param unitID UnitID
 ---@param weaponNum integer
 ---@param targetID UnitID
 ---@return boolean canTarget
----@see [LuaSyncedRead.cpp#L5511-L5518](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L5511-L5518)
+---@see [LuaSyncedRead.cpp#L5512-L5519](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L5512-L5519)
 function Spring.GetUnitWeaponTryTarget(unitID, weaponNum, targetID) end
 
 ---@param unitID UnitID
@@ -1168,14 +1168,14 @@ function Spring.GetUnitWeaponTryTarget(unitID, weaponNum, targetID) end
 ---@param posY number
 ---@param posZ number
 ---@return boolean canTarget
----@see [LuaSyncedRead.cpp#L5519-L5528](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L5519-L5528)
+---@see [LuaSyncedRead.cpp#L5520-L5529](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L5520-L5529)
 function Spring.GetUnitWeaponTryTarget(unitID, weaponNum, posX, posY, posZ) end
 
 ---@param unitID UnitID
 ---@param weaponID integer weapon number (1-based Lua index)
 ---@param targetUnitID UnitID enemy unit to test (when fewer than five arguments)
 ---@return boolean validTarget
----@see [LuaSyncedRead.cpp#L5569-L5576](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L5569-L5576)
+---@see [LuaSyncedRead.cpp#L5570-L5577](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L5570-L5577)
 function Spring.GetUnitWeaponTestTarget(unitID, weaponID, targetUnitID) end
 
 ---@param unitID UnitID
@@ -1184,14 +1184,14 @@ function Spring.GetUnitWeaponTestTarget(unitID, weaponID, targetUnitID) end
 ---@param targetY number
 ---@param targetZ number
 ---@return boolean validTarget
----@see [LuaSyncedRead.cpp#L5577-L5586](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L5577-L5586)
+---@see [LuaSyncedRead.cpp#L5578-L5587](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L5578-L5587)
 function Spring.GetUnitWeaponTestTarget(unitID, weaponID, targetX, targetY, targetZ) end
 
 ---@param unitID UnitID
 ---@param weaponNum integer
 ---@param targetID UnitID
 ---@return boolean inRange
----@see [LuaSyncedRead.cpp#L5620-L5627](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L5620-L5627)
+---@see [LuaSyncedRead.cpp#L5621-L5628](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L5621-L5628)
 function Spring.GetUnitWeaponTestRange(unitID, weaponNum, targetID) end
 
 ---@param unitID UnitID
@@ -1200,14 +1200,14 @@ function Spring.GetUnitWeaponTestRange(unitID, weaponNum, targetID) end
 ---@param posY number
 ---@param posZ number
 ---@return boolean inRange
----@see [LuaSyncedRead.cpp#L5628-L5637](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L5628-L5637)
+---@see [LuaSyncedRead.cpp#L5629-L5638](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L5629-L5638)
 function Spring.GetUnitWeaponTestRange(unitID, weaponNum, posX, posY, posZ) end
 
 ---@param unitID UnitID
 ---@param weaponNum integer
 ---@param targetID UnitID
 ---@return boolean haveFreeLineOfFire
----@see [LuaSyncedRead.cpp#L5671-L5678](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L5671-L5678)
+---@see [LuaSyncedRead.cpp#L5672-L5679](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L5672-L5679)
 function Spring.GetUnitWeaponHaveFreeLineOfFire(unitID, weaponNum, targetID) end
 
 ---@param unitID UnitID
@@ -1216,7 +1216,7 @@ function Spring.GetUnitWeaponHaveFreeLineOfFire(unitID, weaponNum, targetID) end
 ---@param srcPosY number
 ---@param srcPosZ number
 ---@return boolean haveFreeLineOfFire
----@see [LuaSyncedRead.cpp#L5679-L5688](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L5679-L5688)
+---@see [LuaSyncedRead.cpp#L5680-L5689](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L5680-L5689)
 function Spring.GetUnitWeaponHaveFreeLineOfFire(unitID, weaponNum, srcPosX, srcPosY, srcPosZ) end
 
 ---@param unitID UnitID
@@ -1226,7 +1226,7 @@ function Spring.GetUnitWeaponHaveFreeLineOfFire(unitID, weaponNum, srcPosX, srcP
 ---@param srcPosZ number
 ---@param targetID UnitID
 ---@return boolean haveFreeLineOfFire
----@see [LuaSyncedRead.cpp#L5689-L5699](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L5689-L5699)
+---@see [LuaSyncedRead.cpp#L5690-L5700](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L5690-L5700)
 function Spring.GetUnitWeaponHaveFreeLineOfFire(unitID, weaponNum, srcPosX, srcPosY, srcPosZ, targetID) end
 
 ---@param unitID UnitID
@@ -1238,7 +1238,7 @@ function Spring.GetUnitWeaponHaveFreeLineOfFire(unitID, weaponNum, srcPosX, srcP
 ---@param tgtPosY number
 ---@param tgtPosZ number
 ---@return boolean haveFreeLineOfFire
----@see [LuaSyncedRead.cpp#L5700-L5712](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L5700-L5712)
+---@see [LuaSyncedRead.cpp#L5701-L5713](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L5701-L5713)
 function Spring.GetUnitWeaponHaveFreeLineOfFire(unitID, weaponNum, srcPosX, srcPosY, srcPosZ, tgtPosX, tgtPosY, tgtPosZ) end
 
 ---@param unitID UnitID
@@ -1247,7 +1247,7 @@ function Spring.GetUnitWeaponHaveFreeLineOfFire(unitID, weaponNum, srcPosX, srcP
 ---@param ignoreTargetType boolean?
 ---@param ignoreRequestedDir boolean?
 ---@return boolean canFire
----@see [LuaSyncedRead.cpp#L5774-L5783](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L5774-L5783)
+---@see [LuaSyncedRead.cpp#L5775-L5784](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L5775-L5784)
 function Spring.GetUnitWeaponCanFire(unitID, weaponNum, ignoreAngleGood, ignoreTargetType, ignoreRequestedDir) end
 
 ---@alias TargetType
@@ -1255,7 +1255,7 @@ function Spring.GetUnitWeaponCanFire(unitID, weaponNum, ignoreAngleGood, ignoreT
 ---| 1 # unit
 ---| 2 # position
 ---| 3 # projectile
----@see [LuaSyncedRead.cpp#L5804-L5810](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L5804-L5810)
+---@see [LuaSyncedRead.cpp#L5805-L5811](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L5805-L5811)
 
 ---Checks a weapon's target
 ---
@@ -1266,7 +1266,7 @@ function Spring.GetUnitWeaponCanFire(unitID, weaponNum, ignoreAngleGood, ignoreT
 ---@param weaponNum integer
 ---@return 0 TargetType none
 ---@return boolean isUserTarget
----@see [LuaSyncedRead.cpp#L5812-L5823](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L5812-L5823)
+---@see [LuaSyncedRead.cpp#L5813-L5824](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L5813-L5824)
 function Spring.GetUnitWeaponTarget(unitID, weaponNum) end
 
 ---Checks a weapon's target
@@ -1279,7 +1279,7 @@ function Spring.GetUnitWeaponTarget(unitID, weaponNum) end
 ---@return 1 TargetType unit
 ---@return boolean isUserTarget
 ---@return UnitID targetUnitID
----@see [LuaSyncedRead.cpp#L5824-L5836](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L5824-L5836)
+---@see [LuaSyncedRead.cpp#L5825-L5837](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L5825-L5837)
 function Spring.GetUnitWeaponTarget(unitID, weaponNum) end
 
 ---Checks a weapon's target
@@ -1292,7 +1292,7 @@ function Spring.GetUnitWeaponTarget(unitID, weaponNum) end
 ---@return 2 TargetType position
 ---@return boolean isUserTarget
 ---@return float3 targetPosition
----@see [LuaSyncedRead.cpp#L5837-L5849](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L5837-L5849)
+---@see [LuaSyncedRead.cpp#L5838-L5850](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L5838-L5850)
 function Spring.GetUnitWeaponTarget(unitID, weaponNum) end
 
 ---Checks a weapon's target
@@ -1305,24 +1305,24 @@ function Spring.GetUnitWeaponTarget(unitID, weaponNum) end
 ---@return 3 TargetType projectileID
 ---@return boolean isUserTarget
 ---@return ProjectileID targetProjectileId
----@see [LuaSyncedRead.cpp#L5850-L5862](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L5850-L5862)
+---@see [LuaSyncedRead.cpp#L5851-L5863](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L5851-L5863)
 function Spring.GetUnitWeaponTarget(unitID, weaponNum) end
 
 ---@param unitID UnitID
----@see [LuaSyncedRead.cpp#L5919-L5923](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L5919-L5923)
+---@see [LuaSyncedRead.cpp#L5920-L5924](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L5920-L5924)
 function Spring.GetUnitEstimatedPath(unitID) end
 
 ---@param unitID UnitID
 ---@return UnitID? attackerUnitID `nil` if the unit has no last attacker or the attacker is not visible.
----@see [LuaSyncedRead.cpp#L5939-L5944](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L5939-L5944)
+---@see [LuaSyncedRead.cpp#L5940-L5945](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L5940-L5945)
 function Spring.GetUnitLastAttacker(unitID) end
 
 ---@param unitID UnitID
----@see [LuaSyncedRead.cpp#L5960-L5964](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L5960-L5964)
+---@see [LuaSyncedRead.cpp#L5961-L5965](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L5961-L5965)
 function Spring.GetUnitLastAttackedPiece(unitID) end
 
 ---@param unitID UnitID
----@see [LuaSyncedRead.cpp#L5970-L5974](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L5970-L5974)
+---@see [LuaSyncedRead.cpp#L5971-L5975](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L5971-L5975)
 function Spring.GetUnitCollisionVolumeData(unitID) end
 
 ---@param unitID UnitID
@@ -1337,7 +1337,7 @@ function Spring.GetUnitCollisionVolumeData(unitID) end
 ---@return integer? testType
 ---@return integer? primaryAxis
 ---@return boolean? disabled Returns no values when `unitID` is invalid or not in line of sight, or when `pieceIndex` is invalid.
----@see [LuaSyncedRead.cpp#L5985-L6000](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L5985-L6000)
+---@see [LuaSyncedRead.cpp#L5986-L6001](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L5986-L6001)
 function Spring.GetUnitPieceCollisionVolumeData(unitID, pieceIndex) end
 
 ---@param unitID1 UnitID
@@ -1345,14 +1345,14 @@ function Spring.GetUnitPieceCollisionVolumeData(unitID, pieceIndex) end
 ---@param direction boolean? (Default: `false`) to subtract from, default unitID1 - unitID2
 ---@param subtractRadii boolean? (Default: `false`) whether units radii should be subtracted from the total
 ---@return number?
----@see [LuaSyncedRead.cpp#L6007-L6015](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L6007-L6015)
+---@see [LuaSyncedRead.cpp#L6008-L6016](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L6008-L6016)
 function Spring.GetUnitSeparation(unitID1, unitID2, direction, subtractRadii) end
 
 ---@param unitID UnitID
 ---@param featureID FeatureID
 ---@param flat boolean? (Default: `false`) if true, XZ (2D) distance; otherwise 3D distance
 ---@return number distance
----@see [LuaSyncedRead.cpp#L6049-L6056](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L6049-L6056)
+---@see [LuaSyncedRead.cpp#L6050-L6057](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L6050-L6057)
 function Spring.GetUnitFeatureSeparation(unitID, featureID, flat) end
 
 ---@class UnitDefDimensions
@@ -1368,16 +1368,16 @@ function Spring.GetUnitFeatureSeparation(unitID, featureID, flat) end
 ---@field midz number
 ---@field minz number
 ---@field maxz number
----@see [LuaSyncedRead.cpp#L6086-L6100](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L6086-L6100)
+---@see [LuaSyncedRead.cpp#L6087-L6101](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L6087-L6101)
 local UnitDefDimensions = {}
 
 ---@param unitDefID UnitDefID
 ---@return UnitDefDimensions? dimensions
----@see [LuaSyncedRead.cpp#L6102-L6107](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L6102-L6107)
+---@see [LuaSyncedRead.cpp#L6103-L6108](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L6103-L6108)
 function Spring.GetUnitDefDimensions(unitDefID) end
 
 ---@return integer cegID
----@see [LuaSyncedRead.cpp#L6137-L6141](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L6137-L6141)
+---@see [LuaSyncedRead.cpp#L6138-L6142](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L6138-L6142)
 function Spring.GetCEGID() end
 
 ---@param unitID UnitID
@@ -1388,16 +1388,16 @@ function Spring.GetCEGID() end
 ---@return boolean crushable
 ---@return boolean blockEnemyPushing
 ---@return boolean blockHeightChanges
----@see [LuaSyncedRead.cpp#L6149-L6160](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L6149-L6160)
+---@see [LuaSyncedRead.cpp#L6150-L6161](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L6150-L6161)
 function Spring.GetUnitBlocking(unitID) end
 
 ---@param unitID UnitID
----@see [LuaSyncedRead.cpp#L6167-L6171](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L6167-L6171)
+---@see [LuaSyncedRead.cpp#L6168-L6172](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L6168-L6172)
 function Spring.GetUnitMoveTypeData(unitID) end
 
 ---@param unitID UnitID
 ---@return number? maxWantedSpeed Same as `maxWantedSpeed` in `Spring.GetUnitMoveTypeData`.
----@see [LuaSyncedRead.cpp#L6352-L6357](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L6352-L6357)
+---@see [LuaSyncedRead.cpp#L6353-L6358](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L6353-L6358)
 function Spring.GetUnitMaxWantedSpeed(unitID) end
 
 ---@class Command
@@ -1405,7 +1405,7 @@ function Spring.GetUnitMaxWantedSpeed(unitID) end
 ---@field id integer
 ---@field params number[]?
 ---@field options CommandOptions?
----@see [LuaSyncedRead.cpp#L6372-L6378](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L6372-L6378)
+---@see [LuaSyncedRead.cpp#L6373-L6379](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L6373-L6379)
 local Command = {}
 
 ---Get a command from a units command queue.
@@ -1419,7 +1419,7 @@ local Command = {}
 ---@return integer|CommandOptionBit|nil options
 ---@return integer|nil tag
 ---@return number? ... Command parameters.
----@see [LuaSyncedRead.cpp#L6416-L6431](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L6416-L6431)
+---@see [LuaSyncedRead.cpp#L6417-L6432](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L6417-L6432)
 function Spring.GetUnitCurrentCommand(unitID, cmdIndex) end
 
 ---Get the commands for a unit.
@@ -1429,7 +1429,7 @@ function Spring.GetUnitCurrentCommand(unitID, cmdIndex) end
 ---@param unitID UnitID
 ---@param count integer Maximum amount of commands to return, `-1` returns all commands.
 ---@return Command[] commands
----@see [LuaSyncedRead.cpp#L6470-L6480](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L6470-L6480)
+---@see [LuaSyncedRead.cpp#L6471-L6481](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L6471-L6481)
 function Spring.GetUnitCommands(unitID, count) end
 
 ---Get the count of commands for a unit.
@@ -1438,7 +1438,7 @@ function Spring.GetUnitCommands(unitID, count) end
 ---@param unitID UnitID
 ---@param count 0 Returns the number of commands in the units queue.
 ---@return integer cmdCount The number of commands in the unit queue.
----@see [LuaSyncedRead.cpp#L6481-L6490](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L6481-L6490)
+---@see [LuaSyncedRead.cpp#L6482-L6491](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L6482-L6491)
 function Spring.GetUnitCommands(unitID, count) end
 
 ---Get the number or list of commands for a factory
@@ -1448,7 +1448,7 @@ function Spring.GetUnitCommands(unitID, count) end
 ---@return Command[] commands
 ---@see Spring.GetFactoryCommandCount to get the count of commands.
 ---@see Spring.GetFactoryCounts to get command counts grouped by cmdID.
----@see [LuaSyncedRead.cpp#L6518-L6528](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L6518-L6528)
+---@see [LuaSyncedRead.cpp#L6519-L6529](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L6519-L6529)
 function Spring.GetFactoryCommands(unitID, count) end
 
 ---Get the count of commands for a factory.
@@ -1458,14 +1458,14 @@ function Spring.GetFactoryCommands(unitID, count) end
 ---@param count 0 Returns the number of commands in the factory queue.
 ---@return integer cmdCount The number of commands in the factory queue.
 ---@see Spring.GetFactoryCommandCount for replacement function.
----@see [LuaSyncedRead.cpp#L6529-L6540](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L6529-L6540)
+---@see [LuaSyncedRead.cpp#L6530-L6541](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L6530-L6541)
 function Spring.GetFactoryCommands(unitID, count) end
 
 ---Get the number of commands in a unit's queue.
 ---
 ---@param unitID UnitID
 ---@return integer cmdCount The number of commands in the unit's queue.
----@see [LuaSyncedRead.cpp#L6570-L6575](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L6570-L6575)
+---@see [LuaSyncedRead.cpp#L6571-L6576](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L6571-L6576)
 function Spring.GetUnitCommandCount(unitID) end
 
 ---Get the number of commands in a factory queue.
@@ -1474,7 +1474,7 @@ function Spring.GetUnitCommandCount(unitID) end
 ---@return integer cmdCount The number of commands in the factory queue.
 ---@see Spring.GetFactoryCommands to get the factory commands.
 ---@see Spring.GetFactoryCounts to get command counts grouped by cmdID.
----@see [LuaSyncedRead.cpp#L6593-L6601](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L6593-L6601)
+---@see [LuaSyncedRead.cpp#L6594-L6602](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L6594-L6602)
 function Spring.GetFactoryCommandCount(unitID) end
 
 ---@param unitID UnitID
@@ -1484,7 +1484,7 @@ function Spring.GetFactoryCommandCount(unitID) end
 ---@return number boRelHeading
 ---@return boolean boSherical
 ---@return boolean boForced
----@see [LuaSyncedRead.cpp#L6623-L6633](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L6623-L6633)
+---@see [LuaSyncedRead.cpp#L6624-L6634](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L6624-L6634)
 function Spring.GetFactoryBuggerOff(unitID) end
 
 ---Gets the build queue of a factory
@@ -1493,7 +1493,7 @@ function Spring.GetFactoryBuggerOff(unitID) end
 ---@param count integer? (Default: `-1`) Number of commands to retrieve, `-1` for all.
 ---@param addCmds boolean? (Default: `false`) Retrieve commands other than buildunit
 ---@return table<number,number>? counts Build queue count by `unitDefID` or `-cmdID`, or `nil` if unit is not found.
----@see [LuaSyncedRead.cpp#L6709-L6717](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L6709-L6717)
+---@see [LuaSyncedRead.cpp#L6710-L6718](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L6710-L6718)
 function Spring.GetFactoryCounts(unitID, count, addCmds) end
 
 ---Get the commands for a unit.
@@ -1504,7 +1504,7 @@ function Spring.GetFactoryCounts(unitID, count, addCmds) end
 ---@param unitID UnitID
 ---@param count integer Number of commands to return, `-1` returns all commands, `0` returns command count.
 ---@return Command[] commands
----@see [LuaSyncedRead.cpp#L6745-L6756](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L6745-L6756)
+---@see [LuaSyncedRead.cpp#L6746-L6757](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L6746-L6757)
 function Spring.GetCommandQueue(unitID, count) end
 
 ---Get the count of commands for a unit.
@@ -1515,96 +1515,96 @@ function Spring.GetCommandQueue(unitID, count) end
 ---@param unitID UnitID
 ---@param count 0 Returns the number of commands in the units queue.
 ---@return integer cmdCount The number of commands in the unit queue.
----@see [LuaSyncedRead.cpp#L6757-L6769](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L6757-L6769)
+---@see [LuaSyncedRead.cpp#L6758-L6770](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L6758-L6770)
 function Spring.GetCommandQueue(unitID, count) end
 
 ---Returns the build queue
 ---
 ---@param unitID UnitID
 ---@return table<UnitDefID,integer>? buildqueue indexed by unitDefID with count values
----@see [LuaSyncedRead.cpp#L6850-L6855](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L6850-L6855)
+---@see [LuaSyncedRead.cpp#L6851-L6856](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L6851-L6856)
 function Spring.GetFullBuildQueue(unitID) end
 
 ---Returns the build queue cleaned of things the unit can't build itself
 ---
 ---@param unitID UnitID
 ---@return table<UnitDefID,integer>? buildqueue indexed by unitDefID with count values
----@see [LuaSyncedRead.cpp#L6862-L6867](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L6862-L6867)
+---@see [LuaSyncedRead.cpp#L6863-L6868](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L6863-L6868)
 function Spring.GetRealBuildQueue(unitID) end
 
 ---@param unitID UnitID
----@see [LuaSyncedRead.cpp#L6877-L6881](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L6877-L6881)
+---@see [LuaSyncedRead.cpp#L6878-L6882](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L6878-L6882)
 function Spring.GetUnitCmdDescs(unitID) end
 
 ---@param unitID UnitID
 ---@param cmdID integer
 ---@return integer?
----@see [LuaSyncedRead.cpp#L6916-L6922](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L6916-L6922)
+---@see [LuaSyncedRead.cpp#L6917-L6923](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L6917-L6923)
 function Spring.FindUnitCmdDesc(unitID, cmdID) end
 
 ---@param featureID FeatureID
 ---@return boolean
----@see [LuaSyncedRead.cpp#L6945-L6950](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L6945-L6950)
+---@see [LuaSyncedRead.cpp#L6946-L6951](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L6946-L6951)
 function Spring.ValidFeatureID(featureID) end
 
 ---@return FeatureID[] featureIDs
----@see [LuaSyncedRead.cpp#L6958-L6961](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L6958-L6961)
+---@see [LuaSyncedRead.cpp#L6959-L6962](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L6959-L6962)
 function Spring.GetAllFeatures() end
 
 ---@param featureID FeatureID
 ---@return FeatureDefID?
----@see [LuaSyncedRead.cpp#L6986-L6991](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L6986-L6991)
+---@see [LuaSyncedRead.cpp#L6987-L6992](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L6987-L6992)
 function Spring.GetFeatureDefID(featureID) end
 
 ---@param featureID FeatureID
 ---@return TeamID?
----@see [LuaSyncedRead.cpp#L7003-L7008](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L7003-L7008)
+---@see [LuaSyncedRead.cpp#L7004-L7009](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L7004-L7009)
 function Spring.GetFeatureTeam(featureID) end
 
 ---@param featureID FeatureID
 ---@return AllyTeamID?
----@see [LuaSyncedRead.cpp#L7024-L7029](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L7024-L7029)
+---@see [LuaSyncedRead.cpp#L7025-L7030](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L7025-L7030)
 function Spring.GetFeatureAllyTeam(featureID) end
 
 ---@param featureID FeatureID
 ---@return number? health
 ---@return number defHealth
 ---@return number resurrectProgress
----@see [LuaSyncedRead.cpp#L7041-L7048](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L7041-L7048)
+---@see [LuaSyncedRead.cpp#L7042-L7049](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L7042-L7049)
 function Spring.GetFeatureHealth(featureID) end
 
 ---@param featureID FeatureID
 ---@return boolean? isReclaimable
----@see [LuaSyncedRead.cpp#L7061-L7066](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L7061-L7066)
+---@see [LuaSyncedRead.cpp#L7062-L7067](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L7062-L7067)
 function Spring.GetFeatureReclaimable(featureID) end
 
 ---@param featureID FeatureID
 ---@return number?
----@see [LuaSyncedRead.cpp#L7078-L7083](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L7078-L7083)
+---@see [LuaSyncedRead.cpp#L7079-L7084](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L7079-L7084)
 function Spring.GetFeatureHeight(featureID) end
 
 ---@param featureID FeatureID
 ---@return number?
----@see [LuaSyncedRead.cpp#L7095-L7100](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L7095-L7100)
+---@see [LuaSyncedRead.cpp#L7096-L7101](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L7096-L7101)
 function Spring.GetFeatureRadius(featureID) end
 
 ---@param featureID FeatureID
 ---@return number?
----@see [LuaSyncedRead.cpp#L7111-L7116](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L7111-L7116)
+---@see [LuaSyncedRead.cpp#L7112-L7117](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L7112-L7117)
 function Spring.GetFeatureMass(featureID) end
 
 ---@param featureID FeatureID
 ---@return number? x
 ---@return number? y
 ---@return number? z
----@see [LuaSyncedRead.cpp#L7122-L7129](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L7122-L7129)
+---@see [LuaSyncedRead.cpp#L7123-L7130](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L7123-L7130)
 function Spring.GetFeaturePosition(featureID) end
 
 ---@param featureID1 FeatureID
 ---@param featureID2 FeatureID
 ---@param direction boolean? (Default: `false`) to subtract from, default featureID1 - featureID2
 ---@return number?
----@see [LuaSyncedRead.cpp#L7136-L7143](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L7136-L7143)
+---@see [LuaSyncedRead.cpp#L7137-L7144](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L7137-L7144)
 function Spring.GetFeatureSeparation(featureID1, featureID2, direction) end
 
 ---Note: PYR order
@@ -1613,7 +1613,7 @@ function Spring.GetFeatureSeparation(featureID1, featureID2, direction) end
 ---@return number? pitch Rotation in X axis
 ---@return number? yaw Rotation in Y axis
 ---@return number? roll Rotation in Z axis
----@see [LuaSyncedRead.cpp#L7168-L7176](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L7168-L7176)
+---@see [LuaSyncedRead.cpp#L7169-L7177](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L7169-L7177)
 function Spring.GetFeatureRotation(featureID) end
 
 ---@param featureID FeatureID
@@ -1626,7 +1626,7 @@ function Spring.GetFeatureRotation(featureID) end
 ---@return number? upDirX
 ---@return number? upDirY
 ---@return number? upDirZ
----@see [LuaSyncedRead.cpp#L7186-L7199](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L7186-L7199)
+---@see [LuaSyncedRead.cpp#L7187-L7200](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L7187-L7200)
 function Spring.GetFeatureDirection(featureID) end
 
 ---Returns nil if no feature found with ID.
@@ -1636,12 +1636,12 @@ function Spring.GetFeatureDirection(featureID) end
 ---@return number? y
 ---@return number? z
 ---@return number? w
----@see [LuaSyncedRead.cpp#L7227-L7236](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L7227-L7236)
+---@see [LuaSyncedRead.cpp#L7228-L7237](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L7228-L7237)
 function Spring.GetFeatureVelocity(featureID) end
 
 ---@param featureID FeatureID
 ---@return number? heading
----@see [LuaSyncedRead.cpp#L7243-L7248](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L7243-L7248)
+---@see [LuaSyncedRead.cpp#L7244-L7249](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L7244-L7249)
 function Spring.GetFeatureHeading(featureID) end
 
 ---@param featureID FeatureID
@@ -1651,7 +1651,7 @@ function Spring.GetFeatureHeading(featureID) end
 ---@return number defEnergy
 ---@return number reclaimLeft
 ---@return number reclaimTime
----@see [LuaSyncedRead.cpp#L7260-L7270](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L7260-L7270)
+---@see [LuaSyncedRead.cpp#L7261-L7271](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L7261-L7271)
 function Spring.GetFeatureResources(featureID) end
 
 ---@param featureID FeatureID
@@ -1662,12 +1662,12 @@ function Spring.GetFeatureResources(featureID) end
 ---@return boolean? crushable
 ---@return boolean? blockEnemyPushing
 ---@return boolean? blockHeightChanges
----@see [LuaSyncedRead.cpp#L7287-L7298](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L7287-L7298)
+---@see [LuaSyncedRead.cpp#L7288-L7299](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L7288-L7299)
 function Spring.GetFeatureBlocking(featureID) end
 
 ---@param featureID FeatureID
 ---@return boolean?
----@see [LuaSyncedRead.cpp#L7305-L7310](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L7305-L7310)
+---@see [LuaSyncedRead.cpp#L7306-L7311](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L7306-L7311)
 function Spring.GetFeatureNoSelect(featureID) end
 
 ---Returns nil if no feature found with ID.
@@ -1675,13 +1675,13 @@ function Spring.GetFeatureNoSelect(featureID) end
 ---@param featureID FeatureID
 ---@return string|""|nil featureDefName
 ---@return FacingInteger buildFacing facing of footprint, 0 - 3
----@see [LuaSyncedRead.cpp#L7323-L7330](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L7323-L7330)
+---@see [LuaSyncedRead.cpp#L7324-L7331](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L7324-L7331)
 function Spring.GetFeatureResurrect(featureID) end
 
 ---@param featureID FeatureID
 ---@return string|""|nil pieceName Last hit piece name
 ---@return integer? frame frame it was last hit on, `nil` when featureID is not valid
----@see [LuaSyncedRead.cpp#L7349-L7355](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L7349-L7355)
+---@see [LuaSyncedRead.cpp#L7350-L7356](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L7350-L7356)
 function Spring.GetFeatureLastAttackedPiece(featureID) end
 
 ---Parameters related to a collision volume.
@@ -1699,45 +1699,45 @@ function Spring.GetFeatureLastAttackedPiece(featureID) end
 ---@field defaultToSphere boolean
 ---@field defaultToFootPrint boolean
 ---@field defaultToPieceTree boolean
----@see [LuaSyncedRead.cpp#L7361-L7377](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L7361-L7377)
+---@see [LuaSyncedRead.cpp#L7362-L7378](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L7362-L7378)
 local CollisionVolumeData = {}
 
 ---@param featureID FeatureID
 ---@return CollisionVolumeData?
----@see [LuaSyncedRead.cpp#L7379-L7384](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L7379-L7384)
+---@see [LuaSyncedRead.cpp#L7380-L7385](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L7380-L7385)
 function Spring.GetFeatureCollisionVolumeData(featureID) end
 
 ---@param featureID FeatureID
 ---@return CollisionVolumeData?
----@see [LuaSyncedRead.cpp#L7395-L7400](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L7395-L7400)
+---@see [LuaSyncedRead.cpp#L7396-L7401](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L7396-L7401)
 function Spring.GetFeaturePieceCollisionVolumeData(featureID) end
 
 ---Get the feature current fire timer.
 ---
 ---@param featureID FeatureID
 ---@return number? fireTime in seconds, nil when featureID is invalid.
----@see [LuaSyncedRead.cpp#L7407-L7413](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L7407-L7413)
+---@see [LuaSyncedRead.cpp#L7408-L7414](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L7408-L7414)
 function Spring.GetFeatureFireTime(featureID) end
 
 ---Get the feature current smoke timer.
 ---
 ---@param featureID FeatureID
 ---@return number? smokeTime in seconds, nil when featureID is invalid.
----@see [LuaSyncedRead.cpp#L7426-L7432](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L7426-L7432)
+---@see [LuaSyncedRead.cpp#L7427-L7433](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L7427-L7433)
 function Spring.GetFeatureSmokeTime(featureID) end
 
 ---@param projectileID ProjectileID
 ---@return number? posX
 ---@return number? posY
 ---@return number? posZ
----@see [LuaSyncedRead.cpp#L7452-L7459](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L7452-L7459)
+---@see [LuaSyncedRead.cpp#L7453-L7460](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L7453-L7460)
 function Spring.GetProjectilePosition(projectileID) end
 
 ---@param projectileID ProjectileID
 ---@return number? dirX
 ---@return number? dirY
 ---@return number? dirZ
----@see [LuaSyncedRead.cpp#L7473-L7480](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L7473-L7480)
+---@see [LuaSyncedRead.cpp#L7474-L7481](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L7474-L7481)
 function Spring.GetProjectileDirection(projectileID) end
 
 ---@param projectileID ProjectileID
@@ -1745,12 +1745,12 @@ function Spring.GetProjectileDirection(projectileID) end
 ---@return number? velY
 ---@return number? velZ
 ---@return number? velW
----@see [LuaSyncedRead.cpp#L7494-L7502](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L7494-L7502)
+---@see [LuaSyncedRead.cpp#L7495-L7503](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L7495-L7503)
 function Spring.GetProjectileVelocity(projectileID) end
 
 ---@param projectileID ProjectileID
 ---@return number?
----@see [LuaSyncedRead.cpp#L7509-L7514](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L7509-L7514)
+---@see [LuaSyncedRead.cpp#L7510-L7515](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L7510-L7515)
 function Spring.GetProjectileGravity(projectileID) end
 
 ---@param projectileID ProjectileID
@@ -1760,7 +1760,7 @@ function Spring.GetProjectileGravity(projectileID) end
 ---@return number spinVectorX
 ---@return number spinVectorY
 ---@return number spinVectorZ
----@see [LuaSyncedRead.cpp#L7528-L7538](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L7528-L7538)
+---@see [LuaSyncedRead.cpp#L7529-L7539](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L7529-L7539)
 function Spring.GetPieceProjectileParams(projectileID) end
 
 ---`targetTypeInt` is one of:
@@ -1772,50 +1772,50 @@ function Spring.GetPieceProjectileParams(projectileID) end
 ---@param projectileID ProjectileID
 ---@return integer? targetTypeInt The type of target.
 ---@return UnitID|FeatureID|ProjectileID|float3 target targetID or targetPos when targetTypeInt == string.byte('g')
----@see [LuaSyncedRead.cpp#L7558-L7569](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L7558-L7569)
+---@see [LuaSyncedRead.cpp#L7559-L7570](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L7559-L7570)
 function Spring.GetProjectileTarget(projectileID) end
 
 ---@param projectileID ProjectileID
 ---@return boolean?
----@see [LuaSyncedRead.cpp#L7611-L7616](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L7611-L7616)
+---@see [LuaSyncedRead.cpp#L7612-L7617](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L7612-L7617)
 function Spring.GetProjectileIsIntercepted(projectileID) end
 
 ---@param projectileID ProjectileID
 ---@return integer?
----@see [LuaSyncedRead.cpp#L7631-L7636](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L7631-L7636)
+---@see [LuaSyncedRead.cpp#L7632-L7637](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L7632-L7637)
 function Spring.GetProjectileTimeToLive(projectileID) end
 
 ---@param projectileID ProjectileID
 ---@return UnitID?
----@see [LuaSyncedRead.cpp#L7651-L7656](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L7651-L7656)
+---@see [LuaSyncedRead.cpp#L7652-L7657](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L7652-L7657)
 function Spring.GetProjectileOwnerID(projectileID) end
 
 ---@param projectileID ProjectileID
 ---@return TeamID?
----@see [LuaSyncedRead.cpp#L7673-L7678](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L7673-L7678)
+---@see [LuaSyncedRead.cpp#L7674-L7679](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L7674-L7679)
 function Spring.GetProjectileTeamID(projectileID) end
 
 ---@param projectileID ProjectileID
 ---@return AllyTeamID?
----@see [LuaSyncedRead.cpp#L7694-L7699](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L7694-L7699)
+---@see [LuaSyncedRead.cpp#L7695-L7700](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L7695-L7700)
 function Spring.GetProjectileAllyTeamID(projectileID) end
 
 ---@param projectileID ProjectileID
 ---@return boolean? weapon
 ---@return boolean piece
----@see [LuaSyncedRead.cpp#L7715-L7721](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L7715-L7721)
+---@see [LuaSyncedRead.cpp#L7716-L7722](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L7716-L7722)
 function Spring.GetProjectileType(projectileID) end
 
 ---@param projectileID ProjectileID
 ---@return WeaponDefID?
----@see [LuaSyncedRead.cpp#L7735-L7741](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L7735-L7741)
+---@see [LuaSyncedRead.cpp#L7736-L7742](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L7736-L7742)
 function Spring.GetProjectileDefID(projectileID) end
 
 ---Returns the name of the model piece from which a piece projectile was spawned. Returns nil for other projectiles including weapons
 ---
 ---@param projectileID ProjectileID
 ---@return string? pieceName
----@see [LuaSyncedRead.cpp#L7761-L7766](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L7761-L7766)
+---@see [LuaSyncedRead.cpp#L7762-L7767](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L7762-L7767)
 function Spring.GetPieceProjectileName(projectileID) end
 
 ---`tag` is one of:
@@ -1838,14 +1838,14 @@ function Spring.GetPieceProjectileName(projectileID) end
 ---@param projectileID ProjectileID
 ---@param tag string The damage property, or an armor type index.
 ---@return number?
----@see [LuaSyncedRead.cpp#L7786-L7808](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L7786-L7808)
+---@see [LuaSyncedRead.cpp#L7787-L7809](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L7787-L7809)
 function Spring.GetProjectileDamages(projectileID, tag) end
 
 ---@param x number
 ---@param z number
 ---@return boolean inPlayArea whether the position is in the active play area
 ---@return boolean inMap whether the position is in the full map area (currently this is the same as above)
----@see [LuaSyncedRead.cpp#L7835-L7842](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L7835-L7842)
+---@see [LuaSyncedRead.cpp#L7836-L7843](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L7836-L7843)
 function Spring.IsPosInMap(x, z) end
 
 ---Get ground height
@@ -1855,7 +1855,7 @@ function Spring.IsPosInMap(x, z) end
 ---@param x number
 ---@param z number
 ---@return number
----@see [LuaSyncedRead.cpp#L7876-L7884](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L7876-L7884)
+---@see [LuaSyncedRead.cpp#L7877-L7885](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L7877-L7885)
 function Spring.GetGroundHeight(x, z) end
 
 ---Get water plane height
@@ -1865,7 +1865,7 @@ function Spring.GetGroundHeight(x, z) end
 ---
 ---@see Spring.GetWaterLevel
 ---@return number waterPlaneLevel
----@see [LuaSyncedRead.cpp#L7893-L7901](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L7893-L7901)
+---@see [LuaSyncedRead.cpp#L7894-L7902](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L7894-L7902)
 function Spring.GetWaterPlaneLevel() end
 
 ---Get water level in a specific position
@@ -1876,7 +1876,7 @@ function Spring.GetWaterPlaneLevel() end
 ---@param x number
 ---@param z number
 ---@return number waterLevel
----@see [LuaSyncedRead.cpp#L7908-L7917](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L7908-L7917)
+---@see [LuaSyncedRead.cpp#L7909-L7918](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L7909-L7918)
 function Spring.GetWaterLevel(x, z) end
 
 ---Get ground height as it was at game start
@@ -1886,7 +1886,7 @@ function Spring.GetWaterLevel(x, z) end
 ---@param x number
 ---@param z number
 ---@return number
----@see [LuaSyncedRead.cpp#L7927-L7935](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L7927-L7935)
+---@see [LuaSyncedRead.cpp#L7928-L7936](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L7928-L7936)
 function Spring.GetGroundOrigHeight(x, z) end
 
 ---@param x number
@@ -1896,7 +1896,7 @@ function Spring.GetGroundOrigHeight(x, z) end
 ---@return number normalY
 ---@return number normalZ
 ---@return number slope
----@see [LuaSyncedRead.cpp#L7945-L7955](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L7945-L7955)
+---@see [LuaSyncedRead.cpp#L7946-L7956](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L7946-L7956)
 function Spring.GetGroundNormal(x, z, smoothed) end
 
 ---@param x number
@@ -1912,7 +1912,7 @@ function Spring.GetGroundNormal(x, z, smoothed) end
 ---@return number hoverSpeed
 ---@return number shipSpeed
 ---@return boolean receiveTracks
----@see [LuaSyncedRead.cpp#L7975-L7991](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L7975-L7991)
+---@see [LuaSyncedRead.cpp#L7976-L7992](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L7976-L7992)
 function Spring.GetGroundInfo(x, z) end
 
 ---@param x number world x coordinate (or xMin when using 4-arg form)
@@ -1921,14 +1921,14 @@ function Spring.GetGroundInfo(x, z) end
 ---@param z2 number? world zMax (4-arg rectangle form)
 ---@return string? objectType `"feature"` or `"unit"`
 ---@return ObjectID? objectID the feature or unit ID
----@see [LuaSyncedRead.cpp#L8046-L8055](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L8046-L8055)
+---@see [LuaSyncedRead.cpp#L8047-L8056](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L8047-L8056)
 function Spring.GetGroundBlocked(x, z, x2, z2) end
 
 ---@return number initMinHeight
 ---@return number initMaxHeight
 ---@return number currMinHeight
 ---@return number currMaxHeight
----@see [LuaSyncedRead.cpp#L8097-L8104](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L8097-L8104)
+---@see [LuaSyncedRead.cpp#L8098-L8105](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L8098-L8105)
 function Spring.GetGroundExtremes() end
 
 ---@param terrainTypeInfo integer
@@ -1940,19 +1940,19 @@ function Spring.GetGroundExtremes() end
 ---@return number hoverSpeed
 ---@return number shipSpeed
 ---@return boolean receiveTracks
----@see [LuaSyncedRead.cpp#L8115-L8127](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L8115-L8127)
+---@see [LuaSyncedRead.cpp#L8116-L8128](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L8116-L8128)
 function Spring.GetTerrainTypeData(terrainTypeInfo) end
 
 ---@param x number
 ---@param z number
 ---@return number
----@see [LuaSyncedRead.cpp#L8139-L8145](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L8139-L8145)
+---@see [LuaSyncedRead.cpp#L8140-L8146](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L8140-L8146)
 function Spring.GetGrass(x, z) end
 
 ---@param x number
 ---@param z number
 ---@return number height
----@see [LuaSyncedRead.cpp#L8155-L8161](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L8155-L8161)
+---@see [LuaSyncedRead.cpp#L8156-L8162](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L8156-L8162)
 function Spring.GetSmoothMeshHeight(x, z) end
 
 ---@param unitDefID UnitDefID
@@ -1966,7 +1966,7 @@ function Spring.GetSmoothMeshHeight(x, z) end
 ---@param testObjects boolean? (Default: `true`)
 ---@param centerOnly boolean? (Default: `false`)
 ---@return boolean
----@see [LuaSyncedRead.cpp#L8179-L8193](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L8179-L8193)
+---@see [LuaSyncedRead.cpp#L8180-L8194](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L8180-L8194)
 function Spring.TestMoveOrder(unitDefID, posX, posY, posZ, dirX, dirY, dirZ, testTerrain, testObjects, centerOnly) end
 
 ---@alias BuildOrderBlockedStatus
@@ -1974,7 +1974,7 @@ function Spring.TestMoveOrder(unitDefID, posX, posY, posZ, dirX, dirY, dirZ, tes
 ---| 1 # mobile unit on the way
 ---| 2 # reclaimable
 ---| 3 # open
----@see [LuaSyncedRead.cpp#L8236-L8242](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L8236-L8242)
+---@see [LuaSyncedRead.cpp#L8241-L8247](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L8241-L8247)
 
 ---@param unitDefID UnitDefID
 ---@param x number
@@ -1983,7 +1983,7 @@ function Spring.TestMoveOrder(unitDefID, posX, posY, posZ, dirX, dirY, dirZ, tes
 ---@param facing Facing
 ---@return BuildOrderBlockedStatus blocking
 ---@return FeatureID? featureID A reclaimable feature in the way.
----@see [LuaSyncedRead.cpp#L8244-L8253](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L8244-L8253)
+---@see [LuaSyncedRead.cpp#L8249-L8258](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L8249-L8258)
 function Spring.TestBuildOrder(unitDefID, x, y, z, facing) end
 
 ---@class BuildOrderSpec
@@ -1993,14 +1993,14 @@ function Spring.TestBuildOrder(unitDefID, x, y, z, facing) end
 ---@field [3] number y
 ---@field [4] number z
 ---@field [5] Facing facing
----@see [LuaSyncedRead.cpp#L8294-L8302](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L8294-L8302)
+---@see [LuaSyncedRead.cpp#L8303-L8311](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L8303-L8311)
 local BuildOrderSpec = {}
 
 ---@param queuedBuild BuildOrderSpec
 ---@param proposedBuild BuildOrderSpec
 ---@return boolean overlaps Whether the builds conflict under the queued-build overlap rules.
 ---@return boolean cancels Whether the proposed build would cancel the earlier queued build.
----@see [LuaSyncedRead.cpp#L8329-L8335](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L8329-L8335)
+---@see [LuaSyncedRead.cpp#L8338-L8344](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L8338-L8344)
 function Spring.TestBuildOrderOverlap(queuedBuild, proposedBuild) end
 
 ---Snaps a position to the building grid
@@ -2013,7 +2013,7 @@ function Spring.TestBuildOrderOverlap(queuedBuild, proposedBuild) end
 ---@return number buildPosX
 ---@return number buildPosY
 ---@return number buildPosZ
----@see [LuaSyncedRead.cpp#L8356-L8367](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L8356-L8367)
+---@see [LuaSyncedRead.cpp#L8365-L8376](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L8365-L8376)
 function Spring.Pos2BuildPos(unitDefID, posX, posY, posZ, buildFacing) end
 
 ---@param teamID TeamID
@@ -2027,7 +2027,7 @@ function Spring.Pos2BuildPos(unitDefID, posX, posY, posZ, buildFacing) end
 ---@return number buildPosX
 ---@return number buildPosY
 ---@return number buildPosZ
----@see [LuaSyncedRead.cpp#L8385-L8399](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L8385-L8399)
+---@see [LuaSyncedRead.cpp#L8394-L8408](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L8394-L8408)
 function Spring.ClosestBuildPos(teamID, unitDefID, posX, posY, posZ, searchRadius, minDistance, buildFacing) end
 
 ---@param posX number
@@ -2038,7 +2038,7 @@ function Spring.ClosestBuildPos(teamID, unitDefID, posX, posY, posZ, searchRadiu
 ---@return boolean inLos
 ---@return boolean inRadar
 ---@return boolean inJammer
----@see [LuaSyncedRead.cpp#L8453-L8464](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L8453-L8464)
+---@see [LuaSyncedRead.cpp#L8462-L8473](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L8462-L8473)
 function Spring.GetPositionLosState(posX, posY, posZ, allyTeamID) end
 
 ---@param posX number
@@ -2046,7 +2046,7 @@ function Spring.GetPositionLosState(posX, posY, posZ, allyTeamID) end
 ---@param posZ number
 ---@param allyTeamID AllyTeamID?
 ---@return boolean
----@see [LuaSyncedRead.cpp#L8493-L8501](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L8493-L8501)
+---@see [LuaSyncedRead.cpp#L8502-L8510](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L8502-L8510)
 function Spring.IsPosInLos(posX, posY, posZ, allyTeamID) end
 
 ---@param posX number
@@ -2054,7 +2054,7 @@ function Spring.IsPosInLos(posX, posY, posZ, allyTeamID) end
 ---@param posZ number
 ---@param allyTeamID AllyTeamID?
 ---@return boolean
----@see [LuaSyncedRead.cpp#L8519-L8527](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L8519-L8527)
+---@see [LuaSyncedRead.cpp#L8528-L8536](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L8528-L8536)
 function Spring.IsPosInRadar(posX, posY, posZ, allyTeamID) end
 
 ---@param posX number
@@ -2062,7 +2062,7 @@ function Spring.IsPosInRadar(posX, posY, posZ, allyTeamID) end
 ---@param posZ number
 ---@param allyTeamID AllyTeamID?
 ---@return boolean
----@see [LuaSyncedRead.cpp#L8545-L8553](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L8545-L8553)
+---@see [LuaSyncedRead.cpp#L8554-L8562](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L8554-L8562)
 function Spring.IsPosInAirLos(posX, posY, posZ, allyTeamID) end
 
 ---Get unit los state (bitmask)
@@ -2071,7 +2071,7 @@ function Spring.IsPosInAirLos(posX, posY, posZ, allyTeamID) end
 ---@param allyTeamID AllyTeamID?
 ---@param raw true Return a bitmask.
 ---@return LosMask|integer? bitmask A bitmask of `LosMask` bits
----@see [LuaSyncedRead.cpp#L8570-L8577](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L8570-L8577)
+---@see [LuaSyncedRead.cpp#L8579-L8586](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L8579-L8586)
 function Spring.GetUnitLosState(unitID, allyTeamID, raw) end
 
 ---Get unit los state (table)
@@ -2080,31 +2080,31 @@ function Spring.GetUnitLosState(unitID, allyTeamID, raw) end
 ---@param allyTeamID AllyTeamID?
 ---@param raw false? (Default: `false`) Return a table.
 ---@return table<"los"|"radar"|"typed",boolean>? los A table of LOS state names as keys and booleans as values, or `nil` if `unitID` is invalid.
----@see [LuaSyncedRead.cpp#L8579-L8586](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L8579-L8586)
+---@see [LuaSyncedRead.cpp#L8588-L8595](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L8588-L8595)
 function Spring.GetUnitLosState(unitID, allyTeamID, raw) end
 
 ---@param unitID UnitID
 ---@param allyTeamID AllyTeamID? defaults to the calling widget/gadget's ally team
 ---@return boolean inLos
----@see [LuaSyncedRead.cpp#L8629-L8635](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L8629-L8635)
+---@see [LuaSyncedRead.cpp#L8638-L8644](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L8638-L8644)
 function Spring.IsUnitInLos(unitID, allyTeamID) end
 
 ---@param unitID UnitID
 ---@param allyTeamID AllyTeamID? defaults to the calling widget/gadget's ally team
 ---@return boolean inAirLos
----@see [LuaSyncedRead.cpp#L8653-L8659](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L8653-L8659)
+---@see [LuaSyncedRead.cpp#L8662-L8668](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L8662-L8668)
 function Spring.IsUnitInAirLos(unitID, allyTeamID) end
 
 ---@param unitID UnitID
 ---@param allyTeamID AllyTeamID? defaults to the calling widget/gadget's ally team
 ---@return boolean inRadar
----@see [LuaSyncedRead.cpp#L8677-L8683](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L8677-L8683)
+---@see [LuaSyncedRead.cpp#L8686-L8692](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L8686-L8692)
 function Spring.IsUnitInRadar(unitID, allyTeamID) end
 
 ---@param unitID UnitID
 ---@param allyTeamID AllyTeamID
 ---@return boolean inJammer
----@see [LuaSyncedRead.cpp#L8701-L8707](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L8701-L8707)
+---@see [LuaSyncedRead.cpp#L8710-L8716](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L8710-L8716)
 function Spring.IsUnitInJammer(unitID, allyTeamID) end
 
 ---@class PieceInfo
@@ -2116,43 +2116,43 @@ function Spring.IsUnitInJammer(unitID, allyTeamID) end
 ---@field min [number,number,number] (x,y,z)
 ---@field max [number,number,number] (x,y,z)
 ---@field offset [number,number,number] (x,y,z)
----@see [LuaSyncedRead.cpp#L8849-L8859](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L8849-L8859)
+---@see [LuaSyncedRead.cpp#L8858-L8868](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L8858-L8868)
 local PieceInfo = {}
 
 ---@param modelName string
 ---@return integer index of the root piece
----@see [LuaSyncedRead.cpp#L8999-L9004](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L8999-L9004)
+---@see [LuaSyncedRead.cpp#L9008-L9013](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L9008-L9013)
 function Spring.GetModelRootPiece(modelName) end
 
 ---@param modelName string
 ---@return table<string,integer>? pieceInfos where keys are piece names and values are indices
----@see [LuaSyncedRead.cpp#L9009-L9014](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L9009-L9014)
+---@see [LuaSyncedRead.cpp#L9018-L9023](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L9018-L9023)
 function Spring.GetModelPieceMap(modelName) end
 
 ---@param modelName string
 ---@return string[]? pieceNames
----@see [LuaSyncedRead.cpp#L9020-L9025](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L9020-L9025)
+---@see [LuaSyncedRead.cpp#L9029-L9034](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L9029-L9034)
 function Spring.GetModelPieceList(modelName) end
 
 ---@param unitID UnitID
 ---@return integer index of the root piece
----@see [LuaSyncedRead.cpp#L9031-L9036](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L9031-L9036)
+---@see [LuaSyncedRead.cpp#L9040-L9045](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L9040-L9045)
 function Spring.GetUnitRootPiece(unitID) end
 
 ---@param unitID UnitID
 ---@return table<string,integer>? pieceInfos where keys are piece names and values are indices
----@see [LuaSyncedRead.cpp#L9041-L9046](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L9041-L9046)
+---@see [LuaSyncedRead.cpp#L9050-L9055](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L9050-L9055)
 function Spring.GetUnitPieceMap(unitID) end
 
 ---@param unitID UnitID
 ---@return string[] pieceNames
----@see [LuaSyncedRead.cpp#L9052-L9057](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L9052-L9057)
+---@see [LuaSyncedRead.cpp#L9061-L9066](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L9061-L9066)
 function Spring.GetUnitPieceList(unitID) end
 
 ---@param unitID UnitID
 ---@param pieceIndex integer
 ---@return PieceInfo? pieceInfo
----@see [LuaSyncedRead.cpp#L9063-L9069](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L9063-L9069)
+---@see [LuaSyncedRead.cpp#L9072-L9078](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L9072-L9078)
 function Spring.GetUnitPieceInfo(unitID, pieceIndex) end
 
 ---@param unitID UnitID
@@ -2163,7 +2163,7 @@ function Spring.GetUnitPieceInfo(unitID, pieceIndex) end
 ---@return number     dirX
 ---@return number     dirY
 ---@return number     dirZ
----@see [LuaSyncedRead.cpp#L9075-L9086](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L9075-L9086)
+---@see [LuaSyncedRead.cpp#L9084-L9095](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L9084-L9095)
 function Spring.GetUnitPiecePosDir(unitID, pieceIndex) end
 
 ---@param unitID UnitID
@@ -2171,7 +2171,7 @@ function Spring.GetUnitPiecePosDir(unitID, pieceIndex) end
 ---@return number? posX
 ---@return number     posY
 ---@return number     posZ
----@see [LuaSyncedRead.cpp#L9092-L9100](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L9092-L9100)
+---@see [LuaSyncedRead.cpp#L9101-L9109](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L9101-L9109)
 function Spring.GetUnitPiecePosition(unitID, pieceIndex) end
 
 ---@param unitID UnitID
@@ -2179,7 +2179,7 @@ function Spring.GetUnitPiecePosition(unitID, pieceIndex) end
 ---@return number? dirX
 ---@return number     dirY
 ---@return number     dirZ
----@see [LuaSyncedRead.cpp#L9106-L9114](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L9106-L9114)
+---@see [LuaSyncedRead.cpp#L9115-L9123](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L9115-L9123)
 function Spring.GetUnitPieceDirection(unitID, pieceIndex) end
 
 ---@param unitID UnitID
@@ -2200,28 +2200,28 @@ function Spring.GetUnitPieceDirection(unitID, pieceIndex) end
 ---@return number m42
 ---@return number m43
 ---@return number m44
----@see [LuaSyncedRead.cpp#L9120-L9141](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L9120-L9141)
+---@see [LuaSyncedRead.cpp#L9129-L9150](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L9129-L9150)
 function Spring.GetUnitPieceMatrix(unitID, pieceIndex) end
 
 ---@param featureID FeatureID
 ---@return integer index of the root piece
----@see [LuaSyncedRead.cpp#L9146-L9151](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L9146-L9151)
+---@see [LuaSyncedRead.cpp#L9155-L9160](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L9155-L9160)
 function Spring.GetFeatureRootPiece(featureID) end
 
 ---@param featureID FeatureID
 ---@return table<string,integer> pieceInfos where keys are piece names and values are indices
----@see [LuaSyncedRead.cpp#L9156-L9161](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L9156-L9161)
+---@see [LuaSyncedRead.cpp#L9165-L9170](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L9165-L9170)
 function Spring.GetFeaturePieceMap(featureID) end
 
 ---@param featureID FeatureID
 ---@return string[] pieceNames
----@see [LuaSyncedRead.cpp#L9167-L9172](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L9167-L9172)
+---@see [LuaSyncedRead.cpp#L9176-L9181](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L9176-L9181)
 function Spring.GetFeaturePieceList(featureID) end
 
 ---@param featureID FeatureID
 ---@param pieceIndex integer
 ---@return PieceInfo? pieceInfo
----@see [LuaSyncedRead.cpp#L9178-L9184](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L9178-L9184)
+---@see [LuaSyncedRead.cpp#L9187-L9193](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L9187-L9193)
 function Spring.GetFeaturePieceInfo(featureID, pieceIndex) end
 
 ---@param featureID FeatureID
@@ -2232,7 +2232,7 @@ function Spring.GetFeaturePieceInfo(featureID, pieceIndex) end
 ---@return number     dirX
 ---@return number     dirY
 ---@return number     dirZ
----@see [LuaSyncedRead.cpp#L9190-L9201](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L9190-L9201)
+---@see [LuaSyncedRead.cpp#L9199-L9210](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L9199-L9210)
 function Spring.GetFeaturePiecePosDir(featureID, pieceIndex) end
 
 ---@param featureID FeatureID
@@ -2240,7 +2240,7 @@ function Spring.GetFeaturePiecePosDir(featureID, pieceIndex) end
 ---@return number? posX
 ---@return number     posY
 ---@return number     posZ
----@see [LuaSyncedRead.cpp#L9207-L9215](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L9207-L9215)
+---@see [LuaSyncedRead.cpp#L9216-L9224](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L9216-L9224)
 function Spring.GetFeaturePiecePosition(featureID, pieceIndex) end
 
 ---@param featureID FeatureID
@@ -2248,7 +2248,7 @@ function Spring.GetFeaturePiecePosition(featureID, pieceIndex) end
 ---@return number? dirX
 ---@return number     dirY
 ---@return number     dirZ
----@see [LuaSyncedRead.cpp#L9221-L9229](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L9221-L9229)
+---@see [LuaSyncedRead.cpp#L9230-L9238](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L9230-L9238)
 function Spring.GetFeaturePieceDirection(featureID, pieceIndex) end
 
 ---@param featureID FeatureID
@@ -2269,23 +2269,23 @@ function Spring.GetFeaturePieceDirection(featureID, pieceIndex) end
 ---@return number m42
 ---@return number m43
 ---@return number m44
----@see [LuaSyncedRead.cpp#L9235-L9256](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L9235-L9256)
+---@see [LuaSyncedRead.cpp#L9244-L9265](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L9244-L9265)
 function Spring.GetFeaturePieceMatrix(featureID, pieceIndex) end
 
 ---@param unitID UnitID
 ---@return integer[] pieceIndices
----@see [LuaSyncedRead.cpp#L9261-L9267](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L9261-L9267)
+---@see [LuaSyncedRead.cpp#L9270-L9276](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L9270-L9276)
 function Spring.GetUnitScriptPiece(unitID) end
 
 ---@param unitID UnitID
 ---@param scriptPiece integer
 ---@return integer pieceIndex
----@see [LuaSyncedRead.cpp#L9268-L9275](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L9268-L9275)
+---@see [LuaSyncedRead.cpp#L9277-L9284](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L9277-L9284)
 function Spring.GetUnitScriptPiece(unitID, scriptPiece) end
 
 ---@param unitID UnitID
 ---@return table<string,integer> pieceInfos where keys are piece names and values are piece indices
----@see [LuaSyncedRead.cpp#L9307-L9314](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L9307-L9314)
+---@see [LuaSyncedRead.cpp#L9316-L9323](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L9316-L9323)
 function Spring.GetUnitScriptNames(unitID) end
 
 ---Traces a ray from a position in a direction
@@ -2302,7 +2302,7 @@ function Spring.GetUnitScriptNames(unitID) end
 ---@param maxLength number
 ---@param type string Object type to test: `"unit"`, `"feature"`, or `"both"`
 ---@return table[] hits Array of `{hitLength, objectID, objectType}` entries
----@see [LuaSyncedRead.cpp#L9420-L9436](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L9420-L9436)
+---@see [LuaSyncedRead.cpp#L9429-L9445](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L9429-L9445)
 function Spring.TraceRayInDirection(posX, posY, posZ, dirX, dirY, dirZ, maxLength, type) end
 
 ---Traces a ray between two positions
@@ -2318,7 +2318,7 @@ function Spring.TraceRayInDirection(posX, posY, posZ, dirX, dirY, dirZ, maxLengt
 ---@param endZ number
 ---@param type string Object type to test: `"unit"`, `"feature"`, or `"both"`
 ---@return table[] hits Array of `{hitLength, objectID, objectType}` entries
----@see [LuaSyncedRead.cpp#L9446-L9461](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L9446-L9461)
+---@see [LuaSyncedRead.cpp#L9455-L9470](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L9455-L9470)
 function Spring.TraceRayBetweenPositions(startX, startY, startZ, endX, endY, endZ, type) end
 
 ---Checks for a ground collision in given direction
@@ -2338,7 +2338,7 @@ function Spring.TraceRayBetweenPositions(startX, startY, startZ, endX, endY, end
 ---@return number? posX
 ---@return number? posY
 ---@return number? posZ
----@see [LuaSyncedRead.cpp#L9486-L9505](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L9486-L9505)
+---@see [LuaSyncedRead.cpp#L9495-L9514](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L9495-L9514)
 function Spring.TraceRayGroundInDirection(posX, posY, posZ, dirX, dirY, dirZ, maxLength, testWater) end
 
 ---Checks for a ground collision between two positions
@@ -2357,12 +2357,12 @@ function Spring.TraceRayGroundInDirection(posX, posY, posZ, dirX, dirY, dirZ, ma
 ---@return number posX
 ---@return number posY
 ---@return number posZ
----@see [LuaSyncedRead.cpp#L9516-L9534](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L9516-L9534)
+---@see [LuaSyncedRead.cpp#L9525-L9543](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L9525-L9543)
 function Spring.TraceRayGroundBetweenPositions(startX, startY, startZ, endX, endY, endZ, testWater) end
 
 ---@param allyTeamID AllyTeamID
 ---@return number? radarErrorSize actual radar error size (when allyTeamID is allied to current team) or base radar error size
 ---@return number baseRadarErrorSize
 ---@return number baseRadarErrorMult
----@see [LuaSyncedRead.cpp#L9554-L9563](https://github.com/beyond-all-reason/RecoilEngine/blob/8c106df71b/rts/Lua/LuaSyncedRead.cpp#L9554-L9563)
+---@see [LuaSyncedRead.cpp#L9563-L9572](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaSyncedRead.cpp#L9563-L9572)
 function Spring.GetRadarErrorParams(allyTeamID) end
