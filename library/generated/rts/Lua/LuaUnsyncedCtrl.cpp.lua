@@ -9,38 +9,38 @@
 ---
 ---@param pingTag integer?
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L477-L484](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L477-L484)
+---@see [LuaUnsyncedCtrl.cpp#L477-L484](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L477-L484)
 function Spring.Ping(pingTag) end
 
 ---@param commands string[]
----@see [LuaUnsyncedCtrl.cpp#L509-L512](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L509-L512)
+---@see [LuaUnsyncedCtrl.cpp#L509-L512](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L509-L512)
 function Spring.SendCommands(commands) end
 
 ---@param command string
 ---@param ... string additional commands
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L514-L519](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L514-L519)
+---@see [LuaUnsyncedCtrl.cpp#L514-L519](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L514-L519)
 function Spring.SendCommands(command, ...) end
 
 ---Sends a chat message to everyone (players and spectators).
 ---
 ---@param message string
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L593-L598](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L593-L598)
+---@see [LuaUnsyncedCtrl.cpp#L593-L598](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L593-L598)
 function Spring.SendPublicChat(message) end
 
 ---Sends a chat message to the sender's ally team (if a spectator, to other spectators).
 ---
 ---@param message string
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L609-L614](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L609-L614)
+---@see [LuaUnsyncedCtrl.cpp#L609-L614](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L609-L614)
 function Spring.SendAllyChat(message) end
 
 ---Sends a chat message to spectators. Works even if you're a player.
 ---
 ---@param message string
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L624-L629](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L624-L629)
+---@see [LuaUnsyncedCtrl.cpp#L624-L629](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L624-L629)
 function Spring.SendSpectatorChat(message) end
 
 ---Sends a private chat message to a specific player ID.
@@ -48,12 +48,12 @@ function Spring.SendSpectatorChat(message) end
 ---@param message string
 ---@param playerID PlayerID
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L639-L645](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L639-L645)
+---@see [LuaUnsyncedCtrl.cpp#L639-L645](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L639-L645)
 function Spring.SendPrivateChat(message, playerID) end
 
 ---@param message string
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L669-L672](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L669-L672)
+---@see [LuaUnsyncedCtrl.cpp#L669-L672](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L669-L672)
 function Spring.SendMessage(message) end
 
 ---Send a message to spectators.
@@ -67,25 +67,25 @@ function Spring.SendMessage(message) end
 ---
 ---@param message string Message to send.
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L680-L694](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L680-L694)
+---@see [LuaUnsyncedCtrl.cpp#L680-L694](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L680-L694)
 function Spring.SendMessageToSpectators(message) end
 
 ---@param playerID PlayerID
 ---@param message string
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L704-L708](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L704-L708)
+---@see [LuaUnsyncedCtrl.cpp#L704-L708](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L704-L708)
 function Spring.SendMessageToPlayer(playerID, message) end
 
 ---@param teamID TeamID
 ---@param message string
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L718-L722](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L718-L722)
+---@see [LuaUnsyncedCtrl.cpp#L718-L722](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L718-L722)
 function Spring.SendMessageToTeam(teamID, message) end
 
 ---@param allyID AllyTeamID
 ---@param message string
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L732-L736](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L732-L736)
+---@see [LuaUnsyncedCtrl.cpp#L732-L736](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L732-L736)
 function Spring.SendMessageToAllyTeam(allyID, message) end
 
 ---Requests a startpoint, as if clicking the spot with the native GUI.
@@ -94,14 +94,14 @@ function Spring.SendMessageToAllyTeam(allyID, message) end
 ---@param y number
 ---@param z number
 ---@param ready? boolean
----@see [LuaUnsyncedCtrl.cpp#L745-L753](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L745-L753)
+---@see [LuaUnsyncedCtrl.cpp#L745-L753](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L745-L753)
 function Spring.RequestStartPosition(x, y, z, ready) end
 
 ---Loads a SoundDefs file, the format is the same as in `gamedata/sounds.lua`.
 ---
 ---@param soundfile string
 ---@return boolean success
----@see [LuaUnsyncedCtrl.cpp#L778-L783](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L778-L783)
+---@see [LuaUnsyncedCtrl.cpp#L778-L783](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L778-L783)
 function Spring.LoadSoundDef(soundfile) end
 
 ---@alias SoundChannel
@@ -112,7 +112,7 @@ function Spring.LoadSoundDef(soundfile) end
 ---| "voice" # Same as `"unitreply"`
 ---| "userinterface" # Same as `"ui"`
 ---| "ui" # Same as `"userinterface"`
----@see [LuaUnsyncedCtrl.cpp#L795-L804](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L795-L804)
+---@see [LuaUnsyncedCtrl.cpp#L795-L804](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L795-L804)
 
 ---@param soundfile string
 ---@param volume number? (Default: 1.0) optional; all following arguments are optional
@@ -124,7 +124,7 @@ function Spring.LoadSoundDef(soundfile) end
 ---@param speedz number?
 ---@param channel SoundChannel? (Default: `0|"general"`) optional; parsed from the last argument index after position and speed triples
 ---@return boolean playSound
----@see [LuaUnsyncedCtrl.cpp#L825-L836](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L825-L836)
+---@see [LuaUnsyncedCtrl.cpp#L825-L836](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L825-L836)
 function Spring.PlaySoundFile(soundfile, volume, posx, posy, posz, speedx, speedy, speedz, channel) end
 
 ---Stops every playing instance of a sound started with `Spring.PlaySoundFile`.
@@ -132,7 +132,7 @@ function Spring.PlaySoundFile(soundfile, volume, posx, posy, posz, speedx, speed
 ---@param soundfile string the name passed to `Spring.PlaySoundFile`
 ---@param channel SoundChannel? (Default: all channels)
 ---@return boolean stopped (always false in synced)
----@see [LuaUnsyncedCtrl.cpp#L888-L894](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L888-L894)
+---@see [LuaUnsyncedCtrl.cpp#L888-L894](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L888-L894)
 function Spring.StopSoundByFilename(soundfile, channel) end
 
 ---Allows to play an Ogg Vorbis (.OGG) and mp3 compressed sound file.
@@ -143,29 +143,29 @@ function Spring.StopSoundByFilename(soundfile, channel) end
 ---@param volume number? (Default: 1.0)
 ---@param enqueue boolean?
 ---@return boolean success
----@see [LuaUnsyncedCtrl.cpp#L909-L920](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L909-L920)
+---@see [LuaUnsyncedCtrl.cpp#L909-L920](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L909-L920)
 function Spring.PlaySoundStream(oggfile, volume, enqueue) end
 
 ---Terminates any SoundStream currently running.
 ---
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L933-L937](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L933-L937)
+---@see [LuaUnsyncedCtrl.cpp#L933-L937](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L933-L937)
 function Spring.StopSoundStream() end
 
 ---Pause any SoundStream currently running.
 ---
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L945-L949](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L945-L949)
+---@see [LuaUnsyncedCtrl.cpp#L945-L949](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L945-L949)
 function Spring.PauseSoundStream() end
 
 ---Set volume for SoundStream
 ---
 ---@param volume number
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L957-L962](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L957-L962)
+---@see [LuaUnsyncedCtrl.cpp#L957-L962](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L957-L962)
 function Spring.SetSoundStreamVolume(volume) end
 
----@see [LuaUnsyncedCtrl.cpp#L970-L971](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L970-L971)
+---@see [LuaUnsyncedCtrl.cpp#L970-L971](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L970-L971)
 function Spring.SetSoundEffectParams() end
 
 ---@param cmdID integer
@@ -173,7 +173,7 @@ function Spring.SetSoundEffectParams() end
 ---@param posY number
 ---@param posZ number
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L1080-L1088](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L1080-L1088)
+---@see [LuaUnsyncedCtrl.cpp#L1080-L1088](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L1080-L1088)
 function Spring.AddWorldIcon(cmdID, posX, posY, posZ) end
 
 ---@param text string
@@ -181,7 +181,7 @@ function Spring.AddWorldIcon(cmdID, posX, posY, posZ) end
 ---@param posY number
 ---@param posZ number
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L1100-L1108](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L1100-L1108)
+---@see [LuaUnsyncedCtrl.cpp#L1100-L1108](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L1100-L1108)
 function Spring.AddWorldText(text, posX, posY, posZ) end
 
 ---@param unitDefID UnitDefID
@@ -191,22 +191,22 @@ function Spring.AddWorldText(text, posX, posY, posZ) end
 ---@param teamID TeamID
 ---@param facing FacingInteger
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L1120-L1130](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L1120-L1130)
+---@see [LuaUnsyncedCtrl.cpp#L1120-L1130](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L1120-L1130)
 function Spring.AddWorldUnit(unitDefID, posX, posY, posZ, teamID, facing) end
 
 ---@param unitID UnitID
----@see [LuaUnsyncedCtrl.cpp#L1153-L1156](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L1153-L1156)
+---@see [LuaUnsyncedCtrl.cpp#L1153-L1156](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L1153-L1156)
 function Spring.DrawUnitCommands(unitID) end
 
 ---@param unitIDs UnitID[] Unit ids.
 ---@param tableOrArray false|nil Set to `true` if the unit IDs should be read from the keys of `unitIDs`.
----@see [LuaUnsyncedCtrl.cpp#L1157-L1161](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L1157-L1161)
+---@see [LuaUnsyncedCtrl.cpp#L1157-L1161](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L1157-L1161)
 function Spring.DrawUnitCommands(unitIDs, tableOrArray) end
 
 ---@param unitIDs table<UnitID, any> Table with unit IDs as keys.
 ---@param tableOrArray true Set to `false` if the unit IDs should be read from the values of `unitIDs`.
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L1162-L1167](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L1162-L1167)
+---@see [LuaUnsyncedCtrl.cpp#L1162-L1167](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L1162-L1167)
 function Spring.DrawUnitCommands(unitIDs, tableOrArray) end
 
 ---For Spring Engine XZ represents horizontal, from north west corner of map and Y vertical, from water level and rising.
@@ -219,7 +219,7 @@ function Spring.DrawUnitCommands(unitIDs, tableOrArray) end
 ---@param dirY number? (Default: current camera direction Y)
 ---@param dirZ number? (Default: current camera direction Z)
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L1227-L1239](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L1227-L1239)
+---@see [LuaUnsyncedCtrl.cpp#L1227-L1239](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L1227-L1239)
 function Spring.SetCameraTarget(x, y, z, transTime, dirX, dirY, dirZ) end
 
 ---@param posX number? (Default: `0`)
@@ -229,7 +229,7 @@ function Spring.SetCameraTarget(x, y, z, transTime, dirX, dirY, dirZ) end
 ---@param tiltY number? (Default: `0`)
 ---@param tiltZ number? (Default: `0`)
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L1268-L1279](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L1268-L1279)
+---@see [LuaUnsyncedCtrl.cpp#L1268-L1279](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L1268-L1279)
 function Spring.SetCameraOffset(posX, posY, posZ, tiltX, tiltY, tiltZ) end
 
 ---Set camera state.
@@ -245,27 +245,27 @@ function Spring.SetCameraOffset(posX, posY, posZ, tiltX, tiltY, tiltZ) end
 ---@param transitionTimeFactor number? Multiplicative factor applied to this and all subsequent transition times for this camera mode.
 ---@param transitionTimeExponent number? Tween factor applied to this and all subsequent transitions for this camera mode.
 ---@return boolean set `true` when applied without errors, otherwise `false`.
----@see [LuaUnsyncedCtrl.cpp#L1293-L1312](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L1293-L1312)
+---@see [LuaUnsyncedCtrl.cpp#L1293-L1312](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L1293-L1312)
 function Spring.SetCameraState(cameraState, transitionTime, transitionTimeFactor, transitionTimeExponent) end
 
 ---Runs Dolly Camera
 ---
 ---@param runtime number Runtime in milliseconds.
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L1335-L1340](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L1335-L1340)
+---@see [LuaUnsyncedCtrl.cpp#L1335-L1340](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L1335-L1340)
 function Spring.RunDollyCamera(runtime) end
 
 ---Pause Dolly Camera
 ---
 ---@param fraction number? Fraction of the total runtime to pause at, 0 to 1 inclusive. A null value pauses at current percent
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L1350-L1355](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L1350-L1355)
+---@see [LuaUnsyncedCtrl.cpp#L1350-L1355](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L1350-L1355)
 function Spring.PauseDollyCamera(fraction) end
 
 ---Resume Dolly Camera
 ---
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L1365-L1369](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L1365-L1369)
+---@see [LuaUnsyncedCtrl.cpp#L1365-L1369](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L1365-L1369)
 function Spring.ResumeDollyCamera() end
 
 ---Sets Dolly Camera Position
@@ -274,7 +274,7 @@ function Spring.ResumeDollyCamera() end
 ---@param y number
 ---@param z number
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L1377-L1384](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L1377-L1384)
+---@see [LuaUnsyncedCtrl.cpp#L1377-L1384](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L1377-L1384)
 function Spring.SetDollyCameraPosition(x, y, z) end
 
 ---NURBS control point.
@@ -285,7 +285,7 @@ function Spring.SetDollyCameraPosition(x, y, z) end
 ---@field [2] number y
 ---@field [3] number z
 ---@field [4] number weight
----@see [LuaUnsyncedCtrl.cpp#L1396-L1405](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L1396-L1405)
+---@see [LuaUnsyncedCtrl.cpp#L1396-L1405](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L1396-L1405)
 local ControlPoint = {}
 
 ---Sets Dolly Camera movement Curve
@@ -294,21 +294,21 @@ local ControlPoint = {}
 ---@param cpoints ControlPoint[] NURBS control point positions.
 ---@param knots table
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L1407-L1414](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L1407-L1414)
+---@see [LuaUnsyncedCtrl.cpp#L1407-L1414](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L1407-L1414)
 function Spring.SetDollyCameraCurve(degree, cpoints, knots) end
 
 ---Sets Dolly Camera movement mode
 ---
 ---@param mode 1|2 `1` static position, `2` nurbs curve
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L1430-L1435](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L1430-L1435)
+---@see [LuaUnsyncedCtrl.cpp#L1430-L1435](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L1430-L1435)
 function Spring.SetDollyCameraMode(mode) end
 
 ---Sets Dolly Camera movement curve to world relative or look target relative
 ---
 ---@param relativeMode integer `1` world, `2` look target
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L1445-L1450](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L1445-L1450)
+---@see [LuaUnsyncedCtrl.cpp#L1445-L1450](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L1445-L1450)
 function Spring.SetDollyCameraRelativeMode(relativeMode) end
 
 ---Sets Dolly Camera Look Curve
@@ -317,7 +317,7 @@ function Spring.SetDollyCameraRelativeMode(relativeMode) end
 ---@param cpoints ControlPoint[] NURBS control point positions.
 ---@param knots table
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L1461-L1468](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L1461-L1468)
+---@see [LuaUnsyncedCtrl.cpp#L1461-L1468](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L1461-L1468)
 function Spring.SetDollyCameraLookCurve(degree, cpoints, knots) end
 
 ---Sets Dolly Camera Look Position
@@ -326,14 +326,14 @@ function Spring.SetDollyCameraLookCurve(degree, cpoints, knots) end
 ---@param y number
 ---@param z number
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L1485-L1492](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L1485-L1492)
+---@see [LuaUnsyncedCtrl.cpp#L1485-L1492](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L1485-L1492)
 function Spring.SetDollyCameraLookPosition(x, y, z) end
 
 ---Sets target unit for Dolly Camera to look towards
 ---
 ---@param unitID UnitID The unit to look at.
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L1505-L1510](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L1505-L1510)
+---@see [LuaUnsyncedCtrl.cpp#L1505-L1510](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L1505-L1510)
 function Spring.SetDollyCameraLookUnit(unitID) end
 
 ---Selects a single unit
@@ -341,26 +341,26 @@ function Spring.SetDollyCameraLookUnit(unitID) end
 ---@param unitID UnitID?
 ---@param append boolean? (Default: `false`) Append to current selection.
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L1528-L1534](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L1528-L1534)
+---@see [LuaUnsyncedCtrl.cpp#L1528-L1534](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L1528-L1534)
 function Spring.SelectUnit(unitID, append) end
 
 ---@param unitID UnitID
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L1552-L1557](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L1552-L1557)
+---@see [LuaUnsyncedCtrl.cpp#L1552-L1557](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L1552-L1557)
 function Spring.DeselectUnit(unitID) end
 
 ---Deselects multiple units.
 ---
 ---@param unitIDs UnitID[] Table with unit IDs as values.
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L1594-L1599](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L1594-L1599)
+---@see [LuaUnsyncedCtrl.cpp#L1594-L1599](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L1594-L1599)
 function Spring.DeselectUnitArray(unitIDs) end
 
 ---Deselects multiple units.
 ---
 ---@param unitMap table<UnitID, any> Table with unit IDs as keys.
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L1605-L1610](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L1605-L1610)
+---@see [LuaUnsyncedCtrl.cpp#L1605-L1610](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L1605-L1610)
 function Spring.DeselectUnitMap(unitMap) end
 
 ---Selects multiple units, or appends to selection. Accepts a table with unitIDs as values
@@ -368,7 +368,7 @@ function Spring.DeselectUnitMap(unitMap) end
 ---@param unitIDs UnitID[] Table with unit IDs as values.
 ---@param append boolean? (Default: `false`) append to current selection
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L1616-L1622](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L1616-L1622)
+---@see [LuaUnsyncedCtrl.cpp#L1616-L1622](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L1616-L1622)
 function Spring.SelectUnitArray(unitIDs, append) end
 
 ---Selects multiple units, or appends to selection. Accepts a table with unitIDs as keys
@@ -376,7 +376,7 @@ function Spring.SelectUnitArray(unitIDs, append) end
 ---@param unitMap table<UnitID, any> Table with unit IDs as keys.
 ---@param append boolean? (Default: `false`) append to current selection
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L1628-L1634](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L1628-L1634)
+---@see [LuaUnsyncedCtrl.cpp#L1628-L1634](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L1628-L1634)
 function Spring.SelectUnitMap(unitMap, append) end
 
 ---Parameters for lighting
@@ -398,36 +398,36 @@ function Spring.SelectUnitMap(unitMap, append) end
 ---@field ttl number
 ---@field priority number
 ---@field ignoreLOS boolean
----@see [LuaUnsyncedCtrl.cpp#L1647-L1670](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L1647-L1670)
+---@see [LuaUnsyncedCtrl.cpp#L1647-L1670](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L1647-L1670)
 local LightParams = {}
 
 ---requires MaxDynamicMapLights > 0
 ---
 ---@param lightParams LightParams
 ---@return integer lightHandle
----@see [LuaUnsyncedCtrl.cpp#L1782-L1789](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L1782-L1789)
+---@see [LuaUnsyncedCtrl.cpp#L1782-L1789](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L1782-L1789)
 function Spring.AddMapLight(lightParams) end
 
 ---requires MaxDynamicMapLights > 0
 ---
 ---@param lightParams LightParams
 ---@return integer lightHandle
----@see [LuaUnsyncedCtrl.cpp#L1808-L1815](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L1808-L1815)
+---@see [LuaUnsyncedCtrl.cpp#L1808-L1815](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L1808-L1815)
 function Spring.AddModelLight(lightParams) end
 
 ---@param lightHandle integer
 ---@param lightParams LightParams
 ---@return boolean success
----@see [LuaUnsyncedCtrl.cpp#L1834-L1840](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L1834-L1840)
+---@see [LuaUnsyncedCtrl.cpp#L1834-L1840](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L1834-L1840)
 function Spring.UpdateMapLight(lightHandle, lightParams) end
 
 ---@param lightHandle integer
 ---@param lightParams LightParams
 ---@return boolean success
----@see [LuaUnsyncedCtrl.cpp#L1856-L1862](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L1856-L1862)
+---@see [LuaUnsyncedCtrl.cpp#L1856-L1862](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L1856-L1862)
 function Spring.UpdateModelLight(lightHandle, lightParams) end
 
----@see [LuaUnsyncedCtrl.cpp#L1878-L1880](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L1878-L1880)
+---@see [LuaUnsyncedCtrl.cpp#L1878-L1880](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L1878-L1880)
 function Spring.AddLightTrackingTarget() end
 
 ---Set a map-illuminating light to start/stop tracking the position of a moving object (unit or projectile)
@@ -437,7 +437,7 @@ function Spring.AddLightTrackingTarget() end
 ---@param enableTracking boolean?
 ---@param unitOrProjectile boolean?
 ---@return boolean success
----@see [LuaUnsyncedCtrl.cpp#L1935-L1944](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L1935-L1944)
+---@see [LuaUnsyncedCtrl.cpp#L1935-L1944](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L1935-L1944)
 function Spring.SetMapLightTrackingState(lightHandle, unitOrProjectileID, enableTracking, unitOrProjectile) end
 
 ---Set a model-illuminating light to start/stop tracking the position of a moving object (unit or projectile)
@@ -447,7 +447,7 @@ function Spring.SetMapLightTrackingState(lightHandle, unitOrProjectileID, enable
 ---@param enableTracking boolean?
 ---@param unitOrProjectile boolean?
 ---@return boolean success
----@see [LuaUnsyncedCtrl.cpp#L1971-L1980](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L1971-L1980)
+---@see [LuaUnsyncedCtrl.cpp#L1971-L1980](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L1971-L1980)
 function Spring.SetModelLightTrackingState(lightHandle, unitOrProjectileID, enableTracking, unitOrProjectile) end
 
 ---The ID's must refer to valid programs returned by `gl.CreateShader`.
@@ -458,32 +458,32 @@ function Spring.SetModelLightTrackingState(lightHandle, unitOrProjectileID, enab
 ---@param deferredShaderID integer
 ---@param combinedShader boolean? (Default: `false`) Declares that the deferred program also writes the lit forward color to fragment output 5, with non-zero alpha where ground is opaque (the composite skips zero-alpha pixels). With `AllowCombinedMapRendering` the ground is then rasterized only once (no forward pass, `DrawGroundPreForward` is not called, and on void maps the alpha test reads output 0's alpha); otherwise the flag is ignored and both programs run as before.
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L2013-L2023](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L2013-L2023)
+---@see [LuaUnsyncedCtrl.cpp#L2013-L2023](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L2013-L2023)
 function Spring.SetMapShader(standardShaderID, deferredShaderID, combinedShader) end
 
 ---@param texSqrX integer
 ---@param texSqrY integer
 ---@param luaTexName string
 ---@return boolean success
----@see [LuaUnsyncedCtrl.cpp#L2045-L2050](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L2045-L2050)
+---@see [LuaUnsyncedCtrl.cpp#L2045-L2050](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L2045-L2050)
 function Spring.SetMapSquareTexture(texSqrX, texSqrY, luaTexName) end
 
 ---@param texType string
 ---@param texName string
 ---@return boolean success
 ---@usage Spring.SetMapShadingTexture("$ssmf_specular", "name_of_my_shiny_texture")
----@see [LuaUnsyncedCtrl.cpp#L2142-L2147](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L2142-L2147)
+---@see [LuaUnsyncedCtrl.cpp#L2142-L2147](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L2142-L2147)
 function Spring.SetMapShadingTexture(texType, texName) end
 
 ---@param texName string
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L2163-L2166](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L2163-L2166)
+---@see [LuaUnsyncedCtrl.cpp#L2163-L2166](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L2163-L2166)
 function Spring.SetSkyBoxTexture(texName) end
 
 ---@param unitID UnitID
 ---@param noDraw boolean
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L2184-L2190](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L2184-L2190)
+---@see [LuaUnsyncedCtrl.cpp#L2184-L2190](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L2184-L2190)
 function Spring.SetUnitNoDraw(unitID, noDraw) end
 
 ---Controls whether the command queue connects the unit to its first waypoint.
@@ -492,47 +492,47 @@ function Spring.SetUnitNoDraw(unitID, noDraw) end
 ---@param unitID UnitID
 ---@param draw boolean Defaults to true for newly created units.
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L2203-L2211](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L2203-L2211)
+---@see [LuaUnsyncedCtrl.cpp#L2203-L2211](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L2203-L2211)
 function Spring.SetUnitDrawCommandQueueOrigin(unitID, draw) end
 
 ---@param unitID UnitID
 ---@param drawMask number
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L2224-L2230](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L2224-L2230)
+---@see [LuaUnsyncedCtrl.cpp#L2224-L2230](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L2224-L2230)
 function Spring.SetUnitEngineDrawMask(unitID, drawMask) end
 
 ---@param unitID UnitID
 ---@param alwaysUpdateMatrix boolean
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L2243-L2249](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L2243-L2249)
+---@see [LuaUnsyncedCtrl.cpp#L2243-L2249](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L2243-L2249)
 function Spring.SetUnitAlwaysUpdateMatrix(unitID, alwaysUpdateMatrix) end
 
 ---@param unitID UnitID
 ---@param unitNoMinimap boolean
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L2262-L2268](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L2262-L2268)
+---@see [LuaUnsyncedCtrl.cpp#L2262-L2268](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L2262-L2268)
 function Spring.SetUnitNoMinimap(unitID, unitNoMinimap) end
 
 ---@param rotation number amount in radians
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L2280-L2284](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L2280-L2284)
+---@see [LuaUnsyncedCtrl.cpp#L2280-L2284](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L2280-L2284)
 function Spring.SetMiniMapRotation(rotation) end
 
 ---@param unitID UnitID
 ---@param unitNoGroup boolean Whether unit can be added to selection groups
----@see [LuaUnsyncedCtrl.cpp#L2310-L2315](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L2310-L2315)
+---@see [LuaUnsyncedCtrl.cpp#L2310-L2315](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L2310-L2315)
 function Spring.SetUnitNoGroup(unitID, unitNoGroup) end
 
 ---@param unitID UnitID
 ---@param unitNoSelect boolean whether unit can be selected or not
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L2332-L2338](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L2332-L2338)
+---@see [LuaUnsyncedCtrl.cpp#L2332-L2338](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L2332-L2338)
 function Spring.SetUnitNoSelect(unitID, unitNoSelect) end
 
 ---@param unitID UnitID
 ---@param unitLeaveTracks boolean whether unit leaves tracks on movement
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L2360-L2366](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L2360-L2366)
+---@see [LuaUnsyncedCtrl.cpp#L2360-L2366](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L2360-L2366)
 function Spring.SetUnitLeaveTracks(unitID, unitLeaveTracks) end
 
 ---@param unitID UnitID
@@ -546,25 +546,25 @@ function Spring.SetUnitLeaveTracks(unitID, unitLeaveTracks) end
 ---@param tType integer
 ---@param Axis integer
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L2379-L2393](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L2379-L2393)
+---@see [LuaUnsyncedCtrl.cpp#L2379-L2393](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L2379-L2393)
 function Spring.SetUnitSelectionVolumeData(unitID, scaleX, scaleY, scaleZ, offsetX, offsetY, offsetZ, vType, tType, Axis) end
 
 ---@param featureID FeatureID
 ---@param noDraw boolean
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L2411-L2419](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L2411-L2419)
+---@see [LuaUnsyncedCtrl.cpp#L2411-L2419](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L2411-L2419)
 function Spring.SetFeatureNoDraw(featureID, noDraw) end
 
 ---@param featureID FeatureID
 ---@param engineDrawMask number
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L2432-L2438](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L2432-L2438)
+---@see [LuaUnsyncedCtrl.cpp#L2432-L2438](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L2432-L2438)
 function Spring.SetFeatureEngineDrawMask(featureID, engineDrawMask) end
 
 ---@param featureID FeatureID
 ---@param alwaysUpdateMat number
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L2451-L2457](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L2451-L2457)
+---@see [LuaUnsyncedCtrl.cpp#L2451-L2457](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L2451-L2457)
 function Spring.SetFeatureAlwaysUpdateMatrix(featureID, alwaysUpdateMat) end
 
 ---Control whether a feature will fade or not when zoomed out.
@@ -572,7 +572,7 @@ function Spring.SetFeatureAlwaysUpdateMatrix(featureID, alwaysUpdateMat) end
 ---@param featureID FeatureID
 ---@param allow boolean
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L2470-L2478](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L2470-L2478)
+---@see [LuaUnsyncedCtrl.cpp#L2470-L2478](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L2470-L2478)
 function Spring.SetFeatureFade(featureID, allow) end
 
 ---@param featureID FeatureID
@@ -586,7 +586,7 @@ function Spring.SetFeatureFade(featureID, allow) end
 ---@param tType integer
 ---@param Axis integer
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L2491-L2506](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L2491-L2506)
+---@see [LuaUnsyncedCtrl.cpp#L2491-L2506](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L2491-L2506)
 function Spring.SetFeatureSelectionVolumeData(featureID, scaleX, scaleY, scaleZ, offsetX, offsetY, offsetZ, vType, tType, Axis) end
 
 ---@param iconName string
@@ -600,12 +600,12 @@ function Spring.SetFeatureSelectionVolumeData(featureID, scaleX, scaleY, scaleZ,
 ---@param v1 number?
 ---@param drawOrder number? (Default: 0) Sort priority for icon drawing; icons with higher values are drawn on top of lower ones.
 ---@return boolean added
----@see [LuaUnsyncedCtrl.cpp#L2525-L2541](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L2525-L2541)
+---@see [LuaUnsyncedCtrl.cpp#L2525-L2541](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L2525-L2541)
 function Spring.AddUnitIcon(iconName, texFile, size, dist, radAdjust, u0, v0, u1, v1, drawOrder) end
 
 ---@param iconName string
 ---@return boolean? freed
----@see [LuaUnsyncedCtrl.cpp#L2568-L2575](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L2568-L2575)
+---@see [LuaUnsyncedCtrl.cpp#L2568-L2575](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L2568-L2575)
 function Spring.FreeUnitIcon(iconName) end
 
 ---Use Spring.SetUnitIconDraw instead.
@@ -614,47 +614,47 @@ function Spring.FreeUnitIcon(iconName) end
 ---@param unitID UnitID
 ---@param drawIcon boolean
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L2586-L2594](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L2586-L2594)
+---@see [LuaUnsyncedCtrl.cpp#L2586-L2594](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L2586-L2594)
 function Spring.UnitIconSetDraw(unitID, drawIcon) end
 
 ---@param unitID UnitID
 ---@param drawIcon boolean
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L2602-L2608](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L2602-L2608)
+---@see [LuaUnsyncedCtrl.cpp#L2602-L2608](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L2602-L2608)
 function Spring.SetUnitIconDraw(unitID, drawIcon) end
 
 ---@param unitID UnitID
 ---@param iconName string? supply nil to reset to the default
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L2620-L2626](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L2620-L2626)
+---@see [LuaUnsyncedCtrl.cpp#L2620-L2626](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L2620-L2626)
 function Spring.SetUnitIcon(unitID, iconName) end
 
 ---@param unitDefID UnitDefID
 ---@param iconName string
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L2655-L2663](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L2655-L2663)
+---@see [LuaUnsyncedCtrl.cpp#L2655-L2663](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L2655-L2663)
 function Spring.SetUnitDefIcon(unitDefID, iconName) end
 
 ---@param unitDefID UnitDefID
 ---@param image string? luaTexture|texFile
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L2703-L2711](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L2703-L2711)
+---@see [LuaUnsyncedCtrl.cpp#L2703-L2711](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L2703-L2711)
 function Spring.SetUnitDefImage(unitDefID, image) end
 
 ---@param modfile string
 ---@return boolean extracted
----@see [LuaUnsyncedCtrl.cpp#L2755-L2760](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L2755-L2760)
+---@see [LuaUnsyncedCtrl.cpp#L2755-L2760](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L2755-L2760)
 function Spring.ExtractModArchiveFile(modfile) end
 
 ---@param path string
 ---@return boolean? dirCreated
----@see [LuaUnsyncedCtrl.cpp#L2819-L2824](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L2819-L2824)
+---@see [LuaUnsyncedCtrl.cpp#L2819-L2824](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L2819-L2824)
 function Spring.CreateDir(path) end
 
 ---@param action string
 ---@param actionExtra string?
 ---@return boolean? commandSet
----@see [LuaUnsyncedCtrl.cpp#L2897-L2902](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L2897-L2902)
+---@see [LuaUnsyncedCtrl.cpp#L2897-L2902](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L2897-L2902)
 function Spring.SetActiveCommand(action, actionExtra) end
 
 ---@param cmdIndex integer
@@ -666,33 +666,33 @@ function Spring.SetActiveCommand(action, actionExtra) end
 ---@param meta boolean?
 ---@param shift boolean?
 ---@return boolean? commandSet
----@see [LuaUnsyncedCtrl.cpp#L2904-L2914](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L2904-L2914)
+---@see [LuaUnsyncedCtrl.cpp#L2904-L2914](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L2904-L2914)
 function Spring.SetActiveCommand(cmdIndex, button, leftClick, rightClick, alt, ctrl, meta, shift) end
 
 ---@param config string
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L2936-L2939](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L2936-L2939)
+---@see [LuaUnsyncedCtrl.cpp#L2936-L2939](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L2936-L2939)
 function Spring.LoadCmdColorsConfig(config) end
 
 ---@param config string
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L2947-L2950](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L2947-L2950)
+---@see [LuaUnsyncedCtrl.cpp#L2947-L2950](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L2947-L2950)
 function Spring.LoadCtrlPanelConfig(config) end
 
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L2961-L2963](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L2961-L2963)
+---@see [LuaUnsyncedCtrl.cpp#L2961-L2963](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L2961-L2963)
 function Spring.ForceLayoutUpdate() end
 
 ---Disables the "Selected Units x" box in the GUI.
 ---
 ---@param enable boolean
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L2974-L2979](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L2974-L2979)
+---@see [LuaUnsyncedCtrl.cpp#L2974-L2979](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L2974-L2979)
 function Spring.SetDrawSelectionInfo(enable) end
 
 ---@param state boolean
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L2989-L2994](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L2989-L2994)
+---@see [LuaUnsyncedCtrl.cpp#L2989-L2994](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L2989-L2994)
 function Spring.SetBoxSelectionByEngine(state) end
 
 ---@param teamID TeamID
@@ -701,7 +701,7 @@ function Spring.SetBoxSelectionByEngine(state) end
 ---@param b number
 ---@param alpha number?
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L3003-L3012](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L3003-L3012)
+---@see [LuaUnsyncedCtrl.cpp#L3003-L3012](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L3003-L3012)
 function Spring.SetTeamColor(teamID, r, g, b, alpha) end
 
 ---@param index integer 0-based index into custom palette (0..1791, maps to palette slots 256..2047)
@@ -709,7 +709,7 @@ function Spring.SetTeamColor(teamID, r, g, b, alpha) end
 ---@param g number
 ---@param b number
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L3031-L3039](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L3031-L3039)
+---@see [LuaUnsyncedCtrl.cpp#L3031-L3039](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L3031-L3039)
 function Spring.SetCustomPaletteColor(index, r, g, b) end
 
 ---Sets a custom color for a unit from the palette. Custom assignments are permanent
@@ -718,7 +718,7 @@ function Spring.SetCustomPaletteColor(index, r, g, b) end
 ---@param unitID UnitID
 ---@param customIndex integer? [0..MAX_CUSTOM_COLORS) index into custom palette, or nil to reset to team color
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L3053-L3060](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L3053-L3060)
+---@see [LuaUnsyncedCtrl.cpp#L3053-L3060](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L3053-L3060)
 function Spring.SetUnitPaletteIndex(unitID, customIndex) end
 
 ---Sets a custom color for a feature from the palette. Custom assignments are permanent
@@ -727,7 +727,7 @@ function Spring.SetUnitPaletteIndex(unitID, customIndex) end
 ---@param featureID FeatureID
 ---@param customIndex integer? [0..MAX_CUSTOM_COLORS) index into custom palette, or nil to reset to team color
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L3079-L3086](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L3079-L3086)
+---@see [LuaUnsyncedCtrl.cpp#L3079-L3086](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L3079-L3086)
 function Spring.SetFeaturePaletteIndex(featureID, customIndex) end
 
 ---Changes/creates the cursor of a single CursorCmd.
@@ -742,7 +742,7 @@ function Spring.SetFeaturePaletteIndex(featureID, customIndex) end
 ---@param overwrite boolean? (Default: `true`)
 ---@param hotSpotTopLeft boolean? (Default: `false`)
 ---@return boolean? assigned
----@see [LuaUnsyncedCtrl.cpp#L3108-L3122](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L3108-L3122)
+---@see [LuaUnsyncedCtrl.cpp#L3108-L3122](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L3108-L3122)
 function Spring.AssignMouseCursor(cmdName, iconFileName, overwrite, hotSpotTopLeft) end
 
 ---Mass replace all occurrences of the cursor in all CursorCmds.
@@ -751,7 +751,7 @@ function Spring.AssignMouseCursor(cmdName, iconFileName, overwrite, hotSpotTopLe
 ---@param newFileName string
 ---@param hotSpotTopLeft boolean? (Default: `false`)
 ---@return boolean? assigned
----@see [LuaUnsyncedCtrl.cpp#L3138-L3145](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L3138-L3145)
+---@see [LuaUnsyncedCtrl.cpp#L3138-L3145](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L3138-L3145)
 function Spring.ReplaceMouseCursor(oldFileName, newFileName, hotSpotTopLeft) end
 
 ---Register your custom cmd so it gets visible in the unit's cmd queue
@@ -761,7 +761,7 @@ function Spring.ReplaceMouseCursor(oldFileName, newFileName, hotSpotTopLeft) end
 ---@param color rgba? (Default: white)
 ---@param showArea boolean? (Default: `false`)
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L3163-L3171](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L3163-L3171)
+---@see [LuaUnsyncedCtrl.cpp#L3163-L3171](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L3163-L3171)
 function Spring.SetCustomCommandDrawData(cmdID, cmdReference, color, showArea) end
 
 ---Does not move the system pointer while the window has no focus and the pointer is
@@ -770,13 +770,13 @@ function Spring.SetCustomCommandDrawData(cmdID, cmdReference, color, showArea) e
 ---@param x integer
 ---@param y integer
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L3210-L3219](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L3210-L3219)
+---@see [LuaUnsyncedCtrl.cpp#L3210-L3219](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L3210-L3219)
 function Spring.WarpMouse(x, y) end
 
 ---@param cursorName string
 ---@param cursorScale number? (Default: `1.0`)
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L3232-L3236](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L3232-L3236)
+---@see [LuaUnsyncedCtrl.cpp#L3232-L3236](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L3232-L3236)
 function Spring.SetMouseCursor(cursorName, cursorScale) end
 
 ---@param always rgb
@@ -785,7 +785,7 @@ function Spring.SetMouseCursor(cursorName, cursorScale) end
 ---@param jam rgb
 ---@param radar2 rgb
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L3253-L3260](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L3253-L3260)
+---@see [LuaUnsyncedCtrl.cpp#L3253-L3260](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L3253-L3260)
 function Spring.SetLosViewColors(always, LOS, radar, jam, radar2) end
 
 ---@param rotVal number? (Default: `0`) in degrees
@@ -795,46 +795,46 @@ function Spring.SetLosViewColors(always, LOS, radar, jam, radar2) end
 ---@param rotVelRng number? (Default: `0`) in degrees
 ---@param rotAccRng number? (Default: `0`) in degrees
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L3301-L3311](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L3301-L3311)
+---@see [LuaUnsyncedCtrl.cpp#L3301-L3311](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L3301-L3311)
 function Spring.SetNanoProjectileParams(rotVal, rotVel, rotAcc, rotValRng, rotVelRng, rotAccRng) end
 
 ---Completely unbinds all key bindings without setting fallback bootstrap keys.
 ---
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L3338-L3343](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L3338-L3343)
+---@see [LuaUnsyncedCtrl.cpp#L3338-L3343](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L3338-L3343)
 function Spring.UnbindAll() end
 
 ---@param name string
 ---@param value integer
 ---@param useOverlay boolean? (Default: `false`) If `true`, the value will only be set in memory, and not be restored for the next game.
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L3350-L3357](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L3350-L3357)
+---@see [LuaUnsyncedCtrl.cpp#L3350-L3357](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L3350-L3357)
 function Spring.SetConfigInt(name, value, useOverlay) end
 
 ---@param name string
 ---@param value number
 ---@param useOverlay boolean? (Default: `false`) If `true`, the value will only be set in memory, and not be restored for the next game.
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L3379-L3386](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L3379-L3386)
+---@see [LuaUnsyncedCtrl.cpp#L3379-L3386](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L3379-L3386)
 function Spring.SetConfigFloat(name, value, useOverlay) end
 
 ---@param name string
 ---@param value string
 ---@param useOverlay boolean? (Default: `false`) If `true`, the value will only be set in memory, and not be restored for the next game.
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L3403-L3410](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L3403-L3410)
+---@see [LuaUnsyncedCtrl.cpp#L3403-L3410](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L3403-L3410)
 function Spring.SetConfigString(name, value, useOverlay) end
 
 ---Closes the application
 ---
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L3482-L3486](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L3482-L3486)
+---@see [LuaUnsyncedCtrl.cpp#L3482-L3486](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L3482-L3486)
 function Spring.Quit() end
 
 ---@param unitID UnitID
 ---@param groupID GroupID the group number to be assigned, or -1 for deassignment
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L3498-L3504](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L3498-L3504)
+---@see [LuaUnsyncedCtrl.cpp#L3498-L3504](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L3498-L3504)
 function Spring.SetUnitGroup(unitID, groupID) end
 
 ---Give order to selected units.
@@ -844,7 +844,7 @@ function Spring.SetUnitGroup(unitID, groupID) end
 ---@param options CreateCommandOptions?
 ---@param timeout integer? Absolute frame number. The command will be discarded after this frame. Only respected by mobile units.
 ---@return boolean
----@see [LuaUnsyncedCtrl.cpp#L3590-L3599](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L3590-L3599)
+---@see [LuaUnsyncedCtrl.cpp#L3590-L3599](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L3590-L3599)
 function Spring.GiveOrder(cmdID, params, options, timeout) end
 
 ---Give order to specific unit.
@@ -855,7 +855,7 @@ function Spring.GiveOrder(cmdID, params, options, timeout) end
 ---@param options CreateCommandOptions?
 ---@param timeout integer? Absolute frame number. The command will be discarded after this frame. Only respected by mobile units.
 ---@return boolean
----@see [LuaUnsyncedCtrl.cpp#L3614-L3624](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L3614-L3624)
+---@see [LuaUnsyncedCtrl.cpp#L3614-L3624](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L3614-L3624)
 function Spring.GiveOrderToUnit(unitID, cmdID, params, options, timeout) end
 
 ---Give order to multiple units, specified by table keys.
@@ -866,7 +866,7 @@ function Spring.GiveOrderToUnit(unitID, cmdID, params, options, timeout) end
 ---@param options CreateCommandOptions?
 ---@param timeout integer? Absolute frame number. The command will be discarded after this frame. Only respected by mobile units.
 ---@return boolean orderGiven
----@see [LuaUnsyncedCtrl.cpp#L3648-L3658](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L3648-L3658)
+---@see [LuaUnsyncedCtrl.cpp#L3648-L3658](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L3648-L3658)
 function Spring.GiveOrderToUnitMap(unitMap, cmdID, params, options, timeout) end
 
 ---Give order to an array of units.
@@ -877,19 +877,19 @@ function Spring.GiveOrderToUnitMap(unitMap, cmdID, params, options, timeout) end
 ---@param options CreateCommandOptions?
 ---@param timeout integer? Absolute frame number. The command will be discarded after this frame. Only respected by mobile units.
 ---@return boolean ordersGiven `true` if any orders were sent, otherwise `false`.
----@see [LuaUnsyncedCtrl.cpp#L3680-L3690](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L3680-L3690)
+---@see [LuaUnsyncedCtrl.cpp#L3680-L3690](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L3680-L3690)
 function Spring.GiveOrderToUnitArray(unitIDs, cmdID, params, options, timeout) end
 
 ---@param unitID UnitID Unit ID.
 ---@param commands CreateCommand[]
 ---@return boolean ordersGiven `true` if any orders were sent, otherwise `false`.
----@see [LuaUnsyncedCtrl.cpp#L3711-L3717](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L3711-L3717)
+---@see [LuaUnsyncedCtrl.cpp#L3711-L3717](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L3711-L3717)
 function Spring.GiveOrderArrayToUnit(unitID, commands) end
 
 ---@param unitMap table<UnitID, any> A table with unit IDs as keys.
 ---@param commands CreateCommand[]
 ---@return boolean ordersGiven `true` if any orders were sent, otherwise `false`.
----@see [LuaUnsyncedCtrl.cpp#L3744-L3750](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L3744-L3750)
+---@see [LuaUnsyncedCtrl.cpp#L3744-L3750](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L3744-L3750)
 function Spring.GiveOrderArrayToUnitMap(unitMap, commands) end
 
 ---When `pairwise` is `false`, assign all commands to each unit.
@@ -903,63 +903,63 @@ function Spring.GiveOrderArrayToUnitMap(unitMap, commands) end
 ---@param commands CreateCommand[]
 ---@param pairwise boolean? (Default: `false`) When `true`, assign commands to units by index.
 ---@return boolean ordersGiven `true` if any orders were sent, otherwise `false`.
----@see [LuaUnsyncedCtrl.cpp#L3776-L3790](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L3776-L3790)
+---@see [LuaUnsyncedCtrl.cpp#L3776-L3790](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L3776-L3790)
 function Spring.GiveOrderArrayToUnitArray(unitIDs, commands, pairwise) end
 
 ---@param spacing integer
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L3818-L3823](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L3818-L3823)
+---@see [LuaUnsyncedCtrl.cpp#L3818-L3823](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L3818-L3823)
 function Spring.SetBuildSpacing(spacing) end
 
 ---@param facing FacingInteger
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L3833-L3838](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L3833-L3838)
+---@see [LuaUnsyncedCtrl.cpp#L3833-L3838](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L3833-L3838)
 function Spring.SetBuildFacing(facing) end
 
 ---@param message string
 ---@param mode string? "s"/"specs" | "a"/"allies"
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L3855-L3859](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L3855-L3859)
+---@see [LuaUnsyncedCtrl.cpp#L3855-L3859](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L3855-L3859)
 function Spring.SendLuaUIMsg(message, mode) end
 
 ---@param message string
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L3880-L3883](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L3880-L3883)
+---@see [LuaUnsyncedCtrl.cpp#L3880-L3883](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L3880-L3883)
 function Spring.SendLuaGaiaMsg(message) end
 
 ---@param message string
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L3899-L3902](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L3899-L3902)
+---@see [LuaUnsyncedCtrl.cpp#L3899-L3902](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L3899-L3902)
 function Spring.SendLuaRulesMsg(message) end
 
 ---@param msg string
----@see [LuaUnsyncedCtrl.cpp#L3917-L3922](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L3917-L3922)
+---@see [LuaUnsyncedCtrl.cpp#L3917-L3922](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L3917-L3922)
 function Spring.SendLuaMenuMsg(msg) end
 
 ---@param resource string metal | energy
 ---@param shareLevel number
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L3938-L3945](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L3938-L3945)
+---@see [LuaUnsyncedCtrl.cpp#L3938-L3945](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L3938-L3945)
 function Spring.SetShareLevel(resource, shareLevel) end
 
 ---@param teamID TeamID
 ---@param units string
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L3969-L3976](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L3969-L3976)
+---@see [LuaUnsyncedCtrl.cpp#L3969-L3976](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L3969-L3976)
 function Spring.ShareResources(teamID, units) end
 
 ---@param teamID TeamID
 ---@param resource string metal | energy
 ---@param amount number
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L3978-L3986](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L3978-L3986)
+---@see [LuaUnsyncedCtrl.cpp#L3978-L3986](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L3978-L3986)
 function Spring.ShareResources(teamID, resource, amount) end
 
 ---@param x number
 ---@param y number
 ---@param z number
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L4034-L4039](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L4034-L4039)
+---@see [LuaUnsyncedCtrl.cpp#L4034-L4039](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L4034-L4039)
 function Spring.SetLastMessagePosition(x, y, z) end
 
 ---@param x number
@@ -969,7 +969,7 @@ function Spring.SetLastMessagePosition(x, y, z) end
 ---@param localOnly boolean?
 ---@param playerID PlayerID? Local labels pretend they are from this player
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L4057-L4065](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L4057-L4065)
+---@see [LuaUnsyncedCtrl.cpp#L4057-L4065](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L4057-L4065)
 function Spring.MarkerAddPoint(x, y, z, text, localOnly, playerID) end
 
 ---@param x1 number
@@ -981,7 +981,7 @@ function Spring.MarkerAddPoint(x, y, z, text, localOnly, playerID) end
 ---@param localOnly boolean? (Default: `false`)
 ---@param playerId PlayerID?
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L4087-L4097](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L4087-L4097)
+---@see [LuaUnsyncedCtrl.cpp#L4087-L4097](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L4087-L4097)
 function Spring.MarkerAddLine(x1, y1, z1, x2, y2, z2, localOnly, playerId) end
 
 ---Issue an erase command for markers on the map.
@@ -994,7 +994,7 @@ function Spring.MarkerAddLine(x1, y1, z1, x2, y2, z2, localOnly, playerId) end
 ---@param playerId PlayerID? when not specified it uses the issuer playerId
 ---@param alwaysErase boolean? (Default: `false`) erase any marker when `localOnly` and current player is spectating. Allows spectators to erase players markers locally
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L4121-L4133](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L4121-L4133)
+---@see [LuaUnsyncedCtrl.cpp#L4121-L4133](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L4121-L4133)
 function Spring.MarkerErasePosition(x, y, z, unused, localOnly, playerId, alwaysErase) end
 
 ---@class AtmosphereParams
@@ -1005,13 +1005,13 @@ function Spring.MarkerErasePosition(x, y, z, unused, localOnly, playerId, always
 ---@field skyColor rgba?
 ---@field cloudColor rgba?
 ---@field skyAxisAngle xyzw? rotation axis and angle in radians of skybox orientation
----@see [LuaUnsyncedCtrl.cpp#L4164-L4173](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L4164-L4173)
+---@see [LuaUnsyncedCtrl.cpp#L4164-L4173](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L4164-L4173)
 local AtmosphereParams = {}
 
 ---Set atmosphere parameters
 ---
 ---@param params AtmosphereParams
----@see [LuaUnsyncedCtrl.cpp#L4175-L4179](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L4175-L4179)
+---@see [LuaUnsyncedCtrl.cpp#L4175-L4179](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L4175-L4179)
 function Spring.SetAtmosphere(params) end
 
 ---@param dirX number
@@ -1019,7 +1019,7 @@ function Spring.SetAtmosphere(params) end
 ---@param dirZ number
 ---@param intensity number? (Default: `1.0`)
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L4243-L4251](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L4243-L4251)
+---@see [LuaUnsyncedCtrl.cpp#L4243-L4251](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L4243-L4251)
 function Spring.SetSunDirection(dirX, dirY, dirZ, intensity) end
 
 ---The parameter table for sun lighting.
@@ -1038,7 +1038,7 @@ function Spring.SetSunDirection(dirX, dirY, dirZ, intensity) end
 ---@field unitSpecularColor rgba?
 ---@field modelSpecularColor rgba?
 ---@see Spring.SetSunLighting
----@see [LuaUnsyncedCtrl.cpp#L4262-L4280](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L4262-L4280)
+---@see [LuaUnsyncedCtrl.cpp#L4262-L4280](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L4262-L4280)
 local SunLightingParams = {}
 
 ---Modify sun lighting parameters.
@@ -1048,7 +1048,7 @@ local SunLightingParams = {}
 ---```
 ---
 ---@param params SunLightingParams
----@see [LuaUnsyncedCtrl.cpp#L4282-L4291](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L4282-L4291)
+---@see [LuaUnsyncedCtrl.cpp#L4282-L4291](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L4282-L4291)
 function Spring.SetSunLighting(params) end
 
 ---Map rendering params
@@ -1060,32 +1060,32 @@ function Spring.SetSunLighting(params) end
 ---@field voidWater boolean?
 ---@field voidGround boolean?
 ---@field splatDetailNormalDiffuseAlpha boolean?
----@see [LuaUnsyncedCtrl.cpp#L4329-L4338](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L4329-L4338)
+---@see [LuaUnsyncedCtrl.cpp#L4329-L4338](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L4329-L4338)
 local MapRenderingParams = {}
 
 ---Allows to change map rendering params at runtime.
 ---
 ---@param params MapRenderingParams
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L4341-L4346](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L4341-L4346)
+---@see [LuaUnsyncedCtrl.cpp#L4341-L4346](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L4341-L4346)
 function Spring.SetMapRenderingParams(params) end
 
 ---@param normal boolean? (Default: `true`)
 ---@param shadow boolean? (Default: `false`)
 ---@return boolean updated
----@see [LuaUnsyncedCtrl.cpp#L4407-L4413](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L4407-L4413)
+---@see [LuaUnsyncedCtrl.cpp#L4407-L4413](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L4407-L4413)
 function Spring.ForceTesselationUpdate(normal, shadow) end
 
 ---@param aiTeam TeamID
 ---@param message string
 ---@return boolean? ai_processed
----@see [LuaUnsyncedCtrl.cpp#L4445-L4449](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L4445-L4449)
+---@see [LuaUnsyncedCtrl.cpp#L4445-L4449](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L4445-L4449)
 function Spring.SendSkirmishAIMessage(aiTeam, message) end
 
 ---@param sectionName string
 ---@param logLevel ?string|number
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L4479-L4483](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L4479-L4483)
+---@see [LuaUnsyncedCtrl.cpp#L4479-L4483](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L4479-L4483)
 function Spring.SetLogSectionFilterLevel(sectionName, logLevel) end
 
 ---@param itersPerBatch integer?
@@ -1097,33 +1097,33 @@ function Spring.SetLogSectionFilterLevel(sectionName, logLevel) end
 ---@param baseRunTimeMult number?
 ---@param baseMemLoadMult number?
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L4494-L4505](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L4494-L4505)
+---@see [LuaUnsyncedCtrl.cpp#L4494-L4505](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L4494-L4505)
 function Spring.GarbageCollectCtrl(itersPerBatch, numStepsPerIter, minStepsPerIter, maxStepsPerIter, minLoopRunTime, maxLoopRunTime, baseRunTimeMult, baseMemLoadMult) end
 
 ---@param autoShow boolean
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L4526-L4529](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L4526-L4529)
+---@see [LuaUnsyncedCtrl.cpp#L4526-L4529](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L4526-L4529)
 function Spring.SetAutoShowMetal(autoShow) end
 
 ---@param drawSky boolean
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L4537-L4540](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L4537-L4540)
+---@see [LuaUnsyncedCtrl.cpp#L4537-L4540](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L4537-L4540)
 function Spring.SetDrawSky(drawSky) end
 
 ---@param drawWater boolean
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L4548-L4551](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L4548-L4551)
+---@see [LuaUnsyncedCtrl.cpp#L4548-L4551](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L4548-L4551)
 function Spring.SetDrawWater(drawWater) end
 
 ---@param drawGround boolean
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L4559-L4562](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L4559-L4562)
+---@see [LuaUnsyncedCtrl.cpp#L4559-L4562](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L4559-L4562)
 function Spring.SetDrawGround(drawGround) end
 
 ---@param drawGroundDeferred boolean
 ---@param drawGroundForward boolean? allows disabling of the forward pass
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L4570-L4574](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L4570-L4574)
+---@see [LuaUnsyncedCtrl.cpp#L4570-L4574](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L4570-L4574)
 function Spring.SetDrawGroundDeferred(drawGroundDeferred, drawGroundForward) end
 
 ---@param drawUnitsDeferred boolean
@@ -1131,24 +1131,24 @@ function Spring.SetDrawGroundDeferred(drawGroundDeferred, drawGroundForward) end
 ---@param drawUnitsForward boolean? allows disabling of the respective forward passes
 ---@param drawFeaturesForward boolean? allows disabling of the respective forward passes
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L4587-L4593](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L4587-L4593)
+---@see [LuaUnsyncedCtrl.cpp#L4587-L4593](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L4587-L4593)
 function Spring.SetDrawModelsDeferred(drawUnitsDeferred, drawFeaturesDeferred, drawUnitsForward, drawFeaturesForward) end
 
 ---@param enabled boolean
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L4611-L4614](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L4611-L4614)
+---@see [LuaUnsyncedCtrl.cpp#L4611-L4614](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L4611-L4614)
 function Spring.SetEngineBuildSquareRendering(enabled) end
 
 ---This doesn't actually record the game in any way, it just regulates the framerate and interpolations.
 ---
 ---@param allowCaptureMode boolean
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L4622-L4627](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L4622-L4627)
+---@see [LuaUnsyncedCtrl.cpp#L4622-L4627](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L4622-L4627)
 function Spring.SetVideoCapturingMode(allowCaptureMode) end
 
 ---@param timeOffset boolean
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L4635-L4638](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L4635-L4638)
+---@see [LuaUnsyncedCtrl.cpp#L4635-L4638](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L4635-L4638)
 function Spring.SetVideoCapturingTimeOffset(timeOffset) end
 
 ---Water params
@@ -1193,7 +1193,7 @@ function Spring.SetVideoCapturingTimeOffset(timeOffset) end
 ---@field shoreWaves boolean?
 ---@field forceRendering boolean?
 ---@field hasWaterPlane boolean?
----@see [LuaUnsyncedCtrl.cpp#L4646-L4689](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L4646-L4689)
+---@see [LuaUnsyncedCtrl.cpp#L4646-L4689](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L4646-L4689)
 local WaterParams = {}
 
 ---Does not need cheating enabled.
@@ -1204,7 +1204,7 @@ local WaterParams = {}
 ---
 ---@param waterParams WaterParams
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L4691-L4701](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L4691-L4701)
+---@see [LuaUnsyncedCtrl.cpp#L4691-L4701](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L4691-L4701)
 function Spring.SetWaterParams(waterParams) end
 
 ---Allow the engine to load the unit's model (and texture) in a background thread.
@@ -1212,31 +1212,31 @@ function Spring.SetWaterParams(waterParams) end
 ---
 ---@param unitDefID UnitDefID
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L4912-L4919](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L4912-L4919)
+---@see [LuaUnsyncedCtrl.cpp#L4912-L4919](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L4912-L4919)
 function Spring.PreloadUnitDefModel(unitDefID) end
 
 ---@param featureDefID FeatureDefID
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L4931-L4935](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L4931-L4935)
+---@see [LuaUnsyncedCtrl.cpp#L4931-L4935](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L4931-L4935)
 function Spring.PreloadFeatureDefModel(featureDefID) end
 
 ---@param name string
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L4947-L4951](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L4947-L4951)
+---@see [LuaUnsyncedCtrl.cpp#L4947-L4951](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L4947-L4951)
 function Spring.PreloadSoundItem(name) end
 
 ---@param modelName string?
 ---@return boolean? success
----@see [LuaUnsyncedCtrl.cpp#L4963-L4967](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L4963-L4967)
+---@see [LuaUnsyncedCtrl.cpp#L4963-L4967](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L4963-L4967)
 function Spring.LoadModelTextures(modelName) end
 
 ---@return DecalID? decalID
----@see [LuaUnsyncedCtrl.cpp#L4999-L5003](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L4999-L5003)
+---@see [LuaUnsyncedCtrl.cpp#L4999-L5003](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L4999-L5003)
 function Spring.CreateGroundDecal() end
 
 ---@param decalID DecalID
 ---@return boolean delSuccess
----@see [LuaUnsyncedCtrl.cpp#L5015-L5020](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L5015-L5020)
+---@see [LuaUnsyncedCtrl.cpp#L5015-L5020](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L5015-L5020)
 function Spring.DestroyGroundDecal(decalID) end
 
 ---@param decalID DecalID
@@ -1246,14 +1246,14 @@ function Spring.DestroyGroundDecal(decalID) end
 ---@param sizeZ number? (Default: currSizeZ)
 ---@param projCubeHeight number? (Default: calculateProjCubeHeight)
 ---@return boolean decalSet
----@see [LuaUnsyncedCtrl.cpp#L5028-L5038](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L5028-L5038)
+---@see [LuaUnsyncedCtrl.cpp#L5028-L5038](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L5028-L5038)
 function Spring.SetGroundDecalPosAndDims(decalID, midPosX, midPosZ, sizeX, sizeZ, projCubeHeight) end
 
 ---@class xz
 ---@x_helper
 ---@field x number
 ---@field y number
----@see [LuaUnsyncedCtrl.cpp#L5072-L5077](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L5072-L5077)
+---@see [LuaUnsyncedCtrl.cpp#L5072-L5077](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L5072-L5077)
 local xz = {}
 
 ---Use for non-rectangular decals
@@ -1265,34 +1265,34 @@ local xz = {}
 ---@param posBL xz? (Default: currPosBL)
 ---@param projCubeHeight number? (Default: calculateProjCubeHeight)
 ---@return boolean decalSet
----@see [LuaUnsyncedCtrl.cpp#L5078-L5091](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L5078-L5091)
+---@see [LuaUnsyncedCtrl.cpp#L5078-L5091](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L5078-L5091)
 function Spring.SetGroundDecalQuadPosAndHeight(decalID, posTL, posTR, posBR, posBL, projCubeHeight) end
 
 ---@param decalID DecalID
 ---@param rot number? (Default: random) in radians
 ---@return boolean decalSet
----@see [LuaUnsyncedCtrl.cpp#L5114-L5120](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L5114-L5120)
+---@see [LuaUnsyncedCtrl.cpp#L5114-L5120](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L5114-L5120)
 function Spring.SetGroundDecalRotation(decalID, rot) end
 
 ---@param decalID DecalID
 ---@param textureName string The texture has to be on the atlas which seems to mean it's defined as an explosion, unit tracks, or building plate decal on some unit already (no arbitrary textures)
 ---@param isMainTex boolean? (Default: `true`) If false, it sets the normals/glow map
 ---@return nil|boolean decalSet
----@see [LuaUnsyncedCtrl.cpp#L5136-L5143](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L5136-L5143)
+---@see [LuaUnsyncedCtrl.cpp#L5136-L5143](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L5136-L5143)
 function Spring.SetGroundDecalTexture(decalID, textureName, isMainTex) end
 
 ---@param decalID DecalID
 ---@param texWrapDistance number? (Default: currTexWrapDistance) if non-zero sets the mode to repeat the texture along the left-right direction of the decal every texWrapFactor elmos
 ---@param texTraveledDistance number? (Default: currTexTraveledDistance) shifts the texture repetition defined by texWrapFactor so the texture of a next line in the continuous multiline can start where the previous finished. For that it should collect all elmo lengths of the previously set multiline segments.
 ---@return nil|boolean decalSet
----@see [LuaUnsyncedCtrl.cpp#L5152-L5159](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L5152-L5159)
+---@see [LuaUnsyncedCtrl.cpp#L5152-L5159](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L5152-L5159)
 function Spring.SetGroundDecalTextureParams(decalID, texWrapDistance, texTraveledDistance) end
 
 ---@param decalID DecalID
 ---@param alpha number? (Default: currAlpha) Between 0 and 1
 ---@param alphaFalloff number? (Default: currAlphaFalloff) Between 0 and 1, per second
 ---@return boolean decalSet
----@see [LuaUnsyncedCtrl.cpp#L5176-L5183](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L5176-L5183)
+---@see [LuaUnsyncedCtrl.cpp#L5176-L5183](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L5176-L5183)
 function Spring.SetGroundDecalAlpha(decalID, alpha, alphaFalloff) end
 
 ---Sets projection cube normal to orient in 3D space.
@@ -1303,7 +1303,7 @@ function Spring.SetGroundDecalAlpha(decalID, alpha, alphaFalloff) end
 ---@param normalY number? (Default: `0`)
 ---@param normalZ number? (Default: `0`)
 ---@return boolean decalSet
----@see [LuaUnsyncedCtrl.cpp#L5199-L5209](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L5199-L5209)
+---@see [LuaUnsyncedCtrl.cpp#L5199-L5209](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L5199-L5209)
 function Spring.SetGroundDecalNormal(decalID, normalX, normalY, normalZ) end
 
 ---Sets the tint of the ground decal. Color = 2 * textureColor * tintColor
@@ -1315,7 +1315,7 @@ function Spring.SetGroundDecalNormal(decalID, normalX, normalY, normalZ) end
 ---@param tintColB number? (Default: curTintColB)
 ---@param tintColA number? (Default: curTintColA)
 ---@return boolean decalSet
----@see [LuaUnsyncedCtrl.cpp#L5231-L5242](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L5231-L5242)
+---@see [LuaUnsyncedCtrl.cpp#L5231-L5242](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L5231-L5242)
 function Spring.SetGroundDecalTint(decalID, tintColR, tintColG, tintColB, tintColA) end
 
 ---Sets varios secondary parameters of a decal
@@ -1327,7 +1327,7 @@ function Spring.SetGroundDecalTint(decalID, tintColR, tintColG, tintColB, tintCo
 ---@param maxHeight number? (Default: curValue)
 ---@param forceHeightMode number? (Default: curValue) in case forceHeightMode==1.0 ==> force relative height: midPoint.y = refHeight + clamp(midPoint.y - refHeight, minHeight); forceHeightMode==2.0 ==> force absolute height: midPoint.y = midPoint.y, clamp(midPoint.y, minHeight, maxHeight); other forceHeightMode values do not enforce the height of the center position
 ---@return boolean decalSet
----@see [LuaUnsyncedCtrl.cpp#L5263-L5274](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L5263-L5274)
+---@see [LuaUnsyncedCtrl.cpp#L5263-L5274](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L5263-L5274)
 function Spring.SetGroundDecalMisc(decalID, dotElimExp, refHeight, minHeight, maxHeight, forceHeightMode) end
 
 ---Use separate min and max for "gradient" style decals such as tank tracks
@@ -1336,7 +1336,7 @@ function Spring.SetGroundDecalMisc(decalID, dotElimExp, refHeight, minHeight, ma
 ---@param creationFrameMin number? (Default: currCreationFrameMin)
 ---@param creationFrameMax number? (Default: currCreationFrameMax)
 ---@return boolean decalSet
----@see [LuaUnsyncedCtrl.cpp#L5293-L5303](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L5293-L5303)
+---@see [LuaUnsyncedCtrl.cpp#L5293-L5303](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L5293-L5303)
 function Spring.SetGroundDecalCreationFrame(decalID, creationFrameMin, creationFrameMax) end
 
 ---Set decal glow parameters
@@ -1345,7 +1345,7 @@ function Spring.SetGroundDecalCreationFrame(decalID, creationFrameMin, creationF
 ---@param glow number? Between 0 and 1 (Default: currGlow)
 ---@param glowFalloff number? Between 0 and 1, per second (Default: currGlowFallOff)
 ---@return boolean decalSet
----@see [LuaUnsyncedCtrl.cpp#L5319-L5329](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L5319-L5329)
+---@see [LuaUnsyncedCtrl.cpp#L5319-L5329](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L5319-L5329)
 function Spring.SetGroundDecalGlowParams(decalID, glow, glowFalloff) end
 
 ---Set decal user data. Useful in conjunction with custom decal shaders
@@ -1357,7 +1357,7 @@ function Spring.SetGroundDecalGlowParams(decalID, glow, glowFalloff) end
 ---@param z number? Any valid Lua float number (Default: current data)
 ---@param w number? Any valid Lua float number (Default: current data)
 ---@return boolean decalSet
----@see [LuaUnsyncedCtrl.cpp#L5345-L5358](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L5345-L5358)
+---@see [LuaUnsyncedCtrl.cpp#L5345-L5358](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L5345-L5358)
 function Spring.SetGroundDecalUserData(decalID, udQuad, x, y, z, w) end
 
 ---@param x integer
@@ -1365,15 +1365,15 @@ function Spring.SetGroundDecalUserData(decalID, udQuad, x, y, z, w) end
 ---@param width integer
 ---@param height integer
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L5387-L5395](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L5387-L5395)
+---@see [LuaUnsyncedCtrl.cpp#L5387-L5395](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L5387-L5395)
 function Spring.SDLSetTextInputRect(x, y, width, height) end
 
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L5407-L5411](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L5407-L5411)
+---@see [LuaUnsyncedCtrl.cpp#L5407-L5411](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L5407-L5411)
 function Spring.SDLStartTextInput() end
 
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L5418-L5422](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L5418-L5422)
+---@see [LuaUnsyncedCtrl.cpp#L5418-L5422](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L5418-L5422)
 function Spring.SDLStopTextInput() end
 
 ---@param displayIndex integer
@@ -1384,24 +1384,24 @@ function Spring.SDLStopTextInput() end
 ---@param fullScreen boolean
 ---@param borderless boolean
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L5435-L5446](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L5435-L5446)
+---@see [LuaUnsyncedCtrl.cpp#L5435-L5446](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L5435-L5446)
 function Spring.SetWindowGeometry(displayIndex, winRelPosX, winRelPosY, winSizeX, winSizeY, fullScreen, borderless) end
 
 ---Does nothing and returns false when the engine was started with `--background-window`.
 ---
 ---@return boolean minimized
----@see [LuaUnsyncedCtrl.cpp#L5465-L5471](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L5465-L5471)
+---@see [LuaUnsyncedCtrl.cpp#L5465-L5471](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L5465-L5471)
 function Spring.SetWindowMinimized() end
 
 ---Does nothing and returns false when the engine was started with `--background-window`.
 ---
 ---@return boolean maximized
----@see [LuaUnsyncedCtrl.cpp#L5478-L5484](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L5478-L5484)
+---@see [LuaUnsyncedCtrl.cpp#L5478-L5484](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L5478-L5484)
 function Spring.SetWindowMaximized() end
 
 ---@param startScript string the CONTENT of the script.txt spring should use to start.
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L5498-L5501](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L5498-L5501)
+---@see [LuaUnsyncedCtrl.cpp#L5498-L5501](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L5498-L5501)
 function Spring.Reload(startScript) end
 
 ---If this call returns, something went wrong
@@ -1409,7 +1409,7 @@ function Spring.Reload(startScript) end
 ---@param commandline_args string commandline arguments passed to spring executable.
 ---@param startScript string
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L5508-L5515](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L5508-L5515)
+---@see [LuaUnsyncedCtrl.cpp#L5508-L5515](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L5508-L5515)
 function Spring.Restart(commandline_args, startScript) end
 
 ---Launches a new Spring instance without terminating the existing one.
@@ -1419,7 +1419,7 @@ function Spring.Restart(commandline_args, startScript) end
 ---@param commandline_args string commandline arguments passed to spring executable.
 ---@param startScript string the CONTENT of the script.txt spring should use to start (if empty, no start-script is added, you can still point spring to your custom script.txt when you add the file-path to commandline_args.
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L5523-L5532](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L5523-L5532)
+---@see [LuaUnsyncedCtrl.cpp#L5523-L5532](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L5523-L5532)
 function Spring.Start(commandline_args, startScript) end
 
 ---Sets the icon for the process which is seen in the OS task-bar and other places (default: spring-logo).
@@ -1432,7 +1432,7 @@ function Spring.Start(commandline_args, startScript) end
 ---@param iconFileName string
 ---@param autoFree boolean?
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L5544-L5556](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L5544-L5556)
+---@see [LuaUnsyncedCtrl.cpp#L5544-L5556](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L5544-L5556)
 function Spring.SetWMIcon(iconFileName, autoFree) end
 
 ---Set the window title for the process
@@ -1444,17 +1444,17 @@ function Spring.SetWMIcon(iconFileName, autoFree) end
 ---@param title string (Default: `"Spring <version>"`)
 ---@param titleShort string? (Default: `"Spring <version>"`) Displayed in the OS task-bar.
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L5574-L5586](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L5574-L5586)
+---@see [LuaUnsyncedCtrl.cpp#L5574-L5586](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L5574-L5586)
 function Spring.SetWMCaption(title, titleShort) end
 
 ---@param threadName string? (Default: main)
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L5594-L5597](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L5594-L5597)
+---@see [LuaUnsyncedCtrl.cpp#L5594-L5597](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L5594-L5597)
 function Spring.ClearWatchDogTimer(threadName) end
 
 ---@param text string
 ---@return nil
----@see [LuaUnsyncedCtrl.cpp#L5615-L5618](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L5615-L5618)
+---@see [LuaUnsyncedCtrl.cpp#L5615-L5618](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L5615-L5618)
 function Spring.SetClipboard(text) end
 
 ---Relinquish control of the game loading thread and OpenGL context back to the UI (LuaIntro).
@@ -1468,5 +1468,5 @@ function Spring.SetClipboard(text) end
 ---  wantYield = wantYield and Spring.Yield()
 ---end
 ---@return boolean continueYielding when true caller should continue calling `Spring.Yield` during the widgets/gadgets load, when false it shouldn't call it any longer.
----@see [LuaUnsyncedCtrl.cpp#L5626-L5640](https://github.com/beyond-all-reason/RecoilEngine/blob/88f9424623/rts/Lua/LuaUnsyncedCtrl.cpp#L5626-L5640)
+---@see [LuaUnsyncedCtrl.cpp#L5626-L5640](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUnsyncedCtrl.cpp#L5626-L5640)
 function Spring.Yield() end
