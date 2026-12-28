@@ -7,14 +7,14 @@
 
 ---@class UI : Callins
 ---@see Callins
----@see [LuaUI.cpp#L68-L71](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUI.cpp#L68-L71)
+---@see [LuaUI.cpp#L68-L71](https://github.com/beyond-all-reason/RecoilEngine/blob/89141d5922/rts/Lua/LuaUI.cpp#L68-L71)
 local UI = {}
 
----@see [LuaUI.cpp#L281-L283](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUI.cpp#L281-L283)
+---@see [LuaUI.cpp#L282-L284](https://github.com/beyond-all-reason/RecoilEngine/blob/89141d5922/rts/Lua/LuaUI.cpp#L282-L284)
 function UI:ConfigureLayout() end
 
 ---@param minArea number?
 ---@param minPower number?
 ---@param distAdj number?
----@see [LuaUI.cpp#L677-L682](https://github.com/beyond-all-reason/RecoilEngine/blob/7a09e5b585/rts/Lua/LuaUI.cpp#L677-L682)
+---@see [LuaUI.cpp#L678-L683](https://github.com/beyond-all-reason/RecoilEngine/blob/89141d5922/rts/Lua/LuaUI.cpp#L678-L683)
 function Spring.SetShockFrontFactors(minArea, minPower, distAdj) end
