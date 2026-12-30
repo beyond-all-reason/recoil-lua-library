@@ -21,5 +21,5 @@
 ---reflect changes. Cache it, but remember to refresh.
 ---
 ---@type table<string, any>
----@see [LuaSyncedTable.cpp#L73-L91](https://github.com/beyond-all-reason/RecoilEngine/blob/2a737b4998/rts/Lua/LuaSyncedTable.cpp#L73-L91)
+---@see [LuaSyncedTable.cpp#L73-L91](https://github.com/beyond-all-reason/RecoilEngine/blob/f92a9f03ec/rts/Lua/LuaSyncedTable.cpp#L73-L91)
 SYNCED = nil
