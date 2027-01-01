@@ -13,27 +13,27 @@
 ---@operator mul:RmlUi.Vector2i
 ---@operator sub:RmlUi.Vector2i
 ---@operator unm:RmlUi.Vector2i
----@see [Vector.cpp#L40-L48](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Rml/SolLua/bind/Vector.cpp#L40-L48)
+---@see [Vector.cpp#L40-L48](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Rml/SolLua/bind/Vector.cpp#L40-L48)
 RmlUi.Vector2i = {}
 
 ---@param x integer
 ---@param y integer
 ---@return RmlUi.Vector2i
----@see [Vector.cpp#L52-L57](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Rml/SolLua/bind/Vector.cpp#L52-L57)
+---@see [Vector.cpp#L52-L57](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Rml/SolLua/bind/Vector.cpp#L52-L57)
 function RmlUi.Vector2i.new(x, y) end
 
 ---@type integer
----@see [Vector.cpp#L73-L73](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Rml/SolLua/bind/Vector.cpp#L73-L73)
+---@see [Vector.cpp#L73-L73](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Rml/SolLua/bind/Vector.cpp#L73-L73)
 ---@diagnostic disable-next-line: assign-type-mismatch
 RmlUi.Vector2i.x = nil
 
 ---@type integer
----@see [Vector.cpp#L75-L75](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Rml/SolLua/bind/Vector.cpp#L75-L75)
+---@see [Vector.cpp#L75-L75](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Rml/SolLua/bind/Vector.cpp#L75-L75)
 ---@diagnostic disable-next-line: assign-type-mismatch
 RmlUi.Vector2i.y = nil
 
 ---@type number
----@see [Vector.cpp#L79-L79](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Rml/SolLua/bind/Vector.cpp#L79-L79)
+---@see [Vector.cpp#L79-L79](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Rml/SolLua/bind/Vector.cpp#L79-L79)
 ---@diagnostic disable-next-line: assign-type-mismatch
 RmlUi.Vector2i.magnitude = nil
 
@@ -46,26 +46,26 @@ RmlUi.Vector2i.magnitude = nil
 ---@operator mul:RmlUi.Vector2f
 ---@operator sub:RmlUi.Vector2f
 ---@operator unm:RmlUi.Vector2i
----@see [Vector.cpp#L83-L92](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Rml/SolLua/bind/Vector.cpp#L83-L92)
+---@see [Vector.cpp#L83-L92](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Rml/SolLua/bind/Vector.cpp#L83-L92)
 RmlUi.Vector2f = {}
 
 ---@param x number
 ---@param y number
 ---@return RmlUi.Vector2f
----@see [Vector.cpp#L95-L100](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Rml/SolLua/bind/Vector.cpp#L95-L100)
+---@see [Vector.cpp#L95-L100](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Rml/SolLua/bind/Vector.cpp#L95-L100)
 function RmlUi.Vector2f.new(x, y) end
 
 ---@type number
----@see [Vector.cpp#L116-L116](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Rml/SolLua/bind/Vector.cpp#L116-L116)
+---@see [Vector.cpp#L116-L116](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Rml/SolLua/bind/Vector.cpp#L116-L116)
 ---@diagnostic disable-next-line: assign-type-mismatch
 RmlUi.Vector2f.x = nil
 
 ---@type number
----@see [Vector.cpp#L118-L118](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Rml/SolLua/bind/Vector.cpp#L118-L118)
+---@see [Vector.cpp#L118-L118](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Rml/SolLua/bind/Vector.cpp#L118-L118)
 ---@diagnostic disable-next-line: assign-type-mismatch
 RmlUi.Vector2f.y = nil
 
 ---@type number
----@see [Vector.cpp#L122-L122](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Rml/SolLua/bind/Vector.cpp#L122-L122)
+---@see [Vector.cpp#L122-L122](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Rml/SolLua/bind/Vector.cpp#L122-L122)
 ---@diagnostic disable-next-line: assign-type-mismatch
 RmlUi.Vector2f.magnitude = nil

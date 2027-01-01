@@ -34,137 +34,137 @@
 ---@see Intro
 ---@see SyncedCallins
 ---@see UnsyncedCallins
----@see [LuaHandle.cpp#L87-L118](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L87-L118)
+---@see [LuaHandle.cpp#L87-L118](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L87-L118)
 local Callins = {}
 
 ---@param killMessage string? Kill message.
----@see [LuaHandle.cpp#L232-L235](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L232-L235)
+---@see [LuaHandle.cpp#L232-L235](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L232-L235)
 function Script.Kill(killMessage) end
 
 ---Called when the addon is (re)loaded.
 ---
----@see [LuaHandle.cpp#L526-L529](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L526-L529)
+---@see [LuaHandle.cpp#L526-L529](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L526-L529)
 function Callins:Initialize() end
 
 ---Called when the game is (re)loaded.
 ---
----@see [LuaHandle.cpp#L531-L534](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L531-L534)
+---@see [LuaHandle.cpp#L531-L534](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L531-L534)
 function Callins:LoadCode() end
 
 ---Called when the addon or the game is shutdown.
 ---
 ---@return nil
----@see [LuaHandle.cpp#L608-L612](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L608-L612)
+---@see [LuaHandle.cpp#L608-L612](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L608-L612)
 function Callins:Shutdown() end
 
 ---Called when a player issues a UI command e.g. types /foo or /luarules foo.
 ---
 ---@param msg string
 ---@param playerID PlayerID
----@see [LuaHandle.cpp#L630-L635](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L630-L635)
+---@see [LuaHandle.cpp#L630-L635](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L630-L635)
 function Callins:GotChatMsg(msg, playerID) end
 
 ---Called after `GamePreload` and before `GameStart`. See Lua_SaveLoad.
 ---
 ---@param zipReader table
----@see [LuaHandle.cpp#L662-L666](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L662-L666)
+---@see [LuaHandle.cpp#L662-L666](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L662-L666)
 function Callins:Load(zipReader) end
 
 ---Game
 ---
 ---@section game
----@see [LuaHandle.cpp#L720-L722](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L720-L722)
+---@see [LuaHandle.cpp#L720-L722](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L720-L722)
 
 ---Called before the 0 gameframe.
 ---
 ---Is not called when a saved game is loaded.
 ---
----@see [LuaHandle.cpp#L724-L729](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L724-L729)
+---@see [LuaHandle.cpp#L724-L729](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L724-L729)
 function Callins:GamePreload() end
 
 ---Called upon the start of the game.
 ---
 ---Is not called when a saved game is loaded.
 ---
----@see [LuaHandle.cpp#L747-L752](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L747-L752)
+---@see [LuaHandle.cpp#L747-L752](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L747-L752)
 function Callins:GameStart() end
 
 ---Called once when a game finishes loading from a native save (`.ssf`), paused at the saved frame.
 ---
 ---Takes the place of `GameStart`. Not called for old style Lua saves, which use `GameStart` plus `Load`.
 ---
----@see [LuaHandle.cpp#L770-L775](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L770-L775)
+---@see [LuaHandle.cpp#L770-L775](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L770-L775)
 function Callins:GameLoaded() end
 
 ---Called when the game ends
 ---
 ---@param winningAllyTeams AllyTeamID[] list of winning allyTeams, if empty the game result was undecided (like when dropping from an host).
----@see [LuaHandle.cpp#L792-L796](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L792-L796)
+---@see [LuaHandle.cpp#L792-L796](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L792-L796)
 function Callins:GameOver(winningAllyTeams) end
 
 ---Called when the game is paused.
 ---
 ---@param playerID PlayerID
 ---@param paused boolean
----@see [LuaHandle.cpp#L819-L824](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L819-L824)
+---@see [LuaHandle.cpp#L819-L824](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L819-L824)
 function Callins:GamePaused(playerID, paused) end
 
 ---Called for every game simulation frame (30 per second).
 ---
 ---@param frame integer Starts at frame 1
----@see [LuaHandle.cpp#L869-L873](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L869-L873)
+---@see [LuaHandle.cpp#L869-L873](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L869-L873)
 function Callins:GameFrame(frame) end
 
 ---Called at the end of every game simulation frame
 ---
 ---@param frame integer Starts at frame 1
----@see [LuaHandle.cpp#L903-L907](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L903-L907)
+---@see [LuaHandle.cpp#L903-L907](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L903-L907)
 function Callins:GameFramePost(frame) end
 
 ---Called once to deliver the gameID
 ---
 ---@param gameID string encoded in hex.
----@see [LuaHandle.cpp#L927-L931](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L927-L931)
+---@see [LuaHandle.cpp#L927-L931](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L927-L931)
 function Callins:GameID(gameID) end
 
 ---Teams
 ---
 ---@section teams
----@see [LuaHandle.cpp#L954-L956](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L954-L956)
+---@see [LuaHandle.cpp#L954-L956](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L954-L956)
 
 ---Called when a team dies (see `Spring.KillTeam`).
 ---
 ---@param teamID TeamID
----@see [LuaHandle.cpp#L958-L962](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L958-L962)
+---@see [LuaHandle.cpp#L958-L962](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L958-L962)
 function Callins:TeamDied(teamID) end
 
 ---@param teamID TeamID
----@see [LuaHandle.cpp#L982-L985](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L982-L985)
+---@see [LuaHandle.cpp#L982-L985](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L982-L985)
 function Callins:TeamChanged(teamID) end
 
 ---Called whenever a player's status changes e.g. becoming a spectator.
 ---
 ---@param playerID PlayerID
----@see [LuaHandle.cpp#L1005-L1009](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L1005-L1009)
+---@see [LuaHandle.cpp#L1005-L1009](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L1005-L1009)
 function Callins:PlayerChanged(playerID) end
 
 ---Called whenever a new player joins the game.
 ---
 ---@param playerID PlayerID
----@see [LuaHandle.cpp#L1029-L1033](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L1029-L1033)
+---@see [LuaHandle.cpp#L1029-L1033](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L1029-L1033)
 function Callins:PlayerAdded(playerID) end
 
 ---Called whenever a player is removed from the game.
 ---
 ---@param playerID PlayerID
 ---@param reason integer
----@see [LuaHandle.cpp#L1053-L1058](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L1053-L1058)
+---@see [LuaHandle.cpp#L1053-L1058](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L1053-L1058)
 function Callins:PlayerRemoved(playerID, reason) end
 
 ---Units
 ---
 ---@section units
----@see [LuaHandle.cpp#L1079-L1082](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L1079-L1082)
+---@see [LuaHandle.cpp#L1079-L1082](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L1079-L1082)
 
 ---Called at the moment the unit is created.
 ---
@@ -172,7 +172,7 @@ function Callins:PlayerRemoved(playerID, reason) end
 ---@param unitDefID UnitDefID
 ---@param unitTeam TeamID
 ---@param builderID UnitID?
----@see [LuaHandle.cpp#L1121-L1128](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L1121-L1128)
+---@see [LuaHandle.cpp#L1121-L1128](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L1121-L1128)
 function Callins:UnitCreated(unitID, unitDefID, unitTeam, builderID) end
 
 ---Called at the moment the unit is completed.
@@ -180,7 +180,7 @@ function Callins:UnitCreated(unitID, unitDefID, unitTeam, builderID) end
 ---@param unitID UnitID
 ---@param unitDefID UnitDefID
 ---@param unitTeam TeamID
----@see [LuaHandle.cpp#L1152-L1158](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L1152-L1158)
+---@see [LuaHandle.cpp#L1152-L1158](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L1152-L1158)
 function Callins:UnitFinished(unitID, unitDefID, unitTeam) end
 
 ---Called when a factory finishes construction of a unit.
@@ -191,7 +191,7 @@ function Callins:UnitFinished(unitID, unitDefID, unitTeam) end
 ---@param factID UnitID
 ---@param factDefID UnitDefID
 ---@param userOrders boolean
----@see [LuaHandle.cpp#L1171-L1180](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L1171-L1180)
+---@see [LuaHandle.cpp#L1171-L1180](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L1171-L1180)
 function Callins:UnitFromFactory(unitID, unitDefID, unitTeam, factID, factDefID, userOrders) end
 
 ---Called when a living unit becomes a nanoframe again.
@@ -199,7 +199,7 @@ function Callins:UnitFromFactory(unitID, unitDefID, unitTeam, factID, factDefID,
 ---@param unitID UnitID
 ---@param unitDefID UnitDefID
 ---@param unitTeam TeamID
----@see [LuaHandle.cpp#L1205-L1211](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L1205-L1211)
+---@see [LuaHandle.cpp#L1205-L1211](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L1205-L1211)
 function Callins:UnitReverseBuilt(unitID, unitDefID, unitTeam) end
 
 ---Called when a unit being built starts decaying.
@@ -210,7 +210,7 @@ function Callins:UnitReverseBuilt(unitID, unitDefID, unitTeam) end
 ---@param timeSinceLastBuild number
 ---@param iterationPeriod number
 ---@param part number
----@see [LuaHandle.cpp#L1220-L1229](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L1220-L1229)
+---@see [LuaHandle.cpp#L1220-L1229](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L1220-L1229)
 function Callins:UnitConstructionDecayed(unitID, unitDefID, unitTeam, timeSinceLastBuild, iterationPeriod, part) end
 
 ---Called when a unit is destroyed.
@@ -222,7 +222,7 @@ function Callins:UnitConstructionDecayed(unitID, unitDefID, unitTeam, timeSinceL
 ---@param attackerDefID UnitDefID? Subject to visibility rules
 ---@param attackerTeam TeamID? Subject to visibility rules
 ---@param weaponDefID WeaponDefID
----@see [LuaHandle.cpp#L1253-L1263](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L1253-L1263)
+---@see [LuaHandle.cpp#L1253-L1263](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L1253-L1263)
 function Callins:UnitDestroyed(unitID, unitDefID, unitTeam, attackerID, attackerDefID, attackerTeam, weaponDefID) end
 
 ---Called when a unit is transferred between teams. This is called before `UnitGiven` and in that moment unit is still assigned to the oldTeam.
@@ -231,7 +231,7 @@ function Callins:UnitDestroyed(unitID, unitDefID, unitTeam, attackerID, attacker
 ---@param unitDefID UnitDefID
 ---@param oldTeam TeamID
 ---@param newTeam TeamID
----@see [LuaHandle.cpp#L1291-L1298](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L1291-L1298)
+---@see [LuaHandle.cpp#L1291-L1298](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L1291-L1298)
 function Callins:UnitTaken(unitID, unitDefID, oldTeam, newTeam) end
 
 ---Called when a unit is transferred between teams. This is called after `UnitTaken` and in that moment unit is assigned to the newTeam.
@@ -240,7 +240,7 @@ function Callins:UnitTaken(unitID, unitDefID, oldTeam, newTeam) end
 ---@param unitDefID UnitDefID
 ---@param newTeam TeamID
 ---@param oldTeam TeamID
----@see [LuaHandle.cpp#L1320-L1327](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L1320-L1327)
+---@see [LuaHandle.cpp#L1320-L1327](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L1320-L1327)
 function Callins:UnitGiven(unitID, unitDefID, newTeam, oldTeam) end
 
 ---Called when a unit is idle (empty command queue).
@@ -248,7 +248,7 @@ function Callins:UnitGiven(unitID, unitDefID, newTeam, oldTeam) end
 ---@param unitID UnitID
 ---@param unitDefID UnitDefID
 ---@param unitTeam TeamID
----@see [LuaHandle.cpp#L1349-L1355](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L1349-L1355)
+---@see [LuaHandle.cpp#L1349-L1355](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L1349-L1355)
 function Callins:UnitIdle(unitID, unitDefID, unitTeam) end
 
 ---Called after when a unit accepts a command, after `AllowCommand` returns true.
@@ -260,7 +260,7 @@ function Callins:UnitIdle(unitID, unitDefID, unitTeam) end
 ---@param cmdParams table
 ---@param options CommandOptions
 ---@param cmdTag integer
----@see [LuaHandle.cpp#L1363-L1373](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L1363-L1373)
+---@see [LuaHandle.cpp#L1363-L1373](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L1363-L1373)
 function Callins:UnitCommand(unitID, unitDefID, unitTeam, cmdID, cmdParams, options, cmdTag) end
 
 ---Called when a unit completes a command.
@@ -272,7 +272,7 @@ function Callins:UnitCommand(unitID, unitDefID, unitTeam, cmdID, cmdParams, opti
 ---@param cmdParams table
 ---@param options CommandOptions
 ---@param cmdTag integer
----@see [LuaHandle.cpp#L1397-L1407](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L1397-L1407)
+---@see [LuaHandle.cpp#L1397-L1407](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L1397-L1407)
 function Callins:UnitCmdDone(unitID, unitDefID, unitTeam, cmdID, cmdParams, options, cmdTag) end
 
 ---Called when a unit is damaged (after UnitPreDamaged).
@@ -287,7 +287,7 @@ function Callins:UnitCmdDone(unitID, unitDefID, unitTeam, cmdID, cmdParams, opti
 ---@param attackerID UnitID
 ---@param attackerDefID UnitDefID
 ---@param attackerTeam TeamID
----@see [LuaHandle.cpp#L1427-L1440](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L1427-L1440)
+---@see [LuaHandle.cpp#L1427-L1440](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L1427-L1440)
 function Callins:UnitDamaged(unitID, unitDefID, unitTeam, damage, paralyzer, weaponDefID, projectileID, attackerID, attackerDefID, attackerTeam) end
 
 ---Called when a unit changes its stun status.
@@ -296,7 +296,7 @@ function Callins:UnitDamaged(unitID, unitDefID, unitTeam, damage, paralyzer, wea
 ---@param unitDefID UnitDefID
 ---@param unitTeam TeamID
 ---@param stunned boolean
----@see [LuaHandle.cpp#L1475-L1482](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L1475-L1482)
+---@see [LuaHandle.cpp#L1475-L1482](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L1475-L1482)
 function Callins:UnitStunned(unitID, unitDefID, unitTeam, stunned) end
 
 ---Called when a unit gains experience greater or equal to the minimum limit set by calling `Spring.SetExperienceGrade`.
@@ -308,7 +308,7 @@ function Callins:UnitStunned(unitID, unitDefID, unitTeam, stunned) end
 ---@param unitTeam TeamID
 ---@param experience number
 ---@param oldExperience number
----@see [LuaHandle.cpp#L1506-L1518](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L1506-L1518)
+---@see [LuaHandle.cpp#L1506-L1518](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L1506-L1518)
 function Callins:UnitExperience(unitID, unitDefID, unitTeam, experience, oldExperience) end
 
 ---Called when a unit's harvestStorage is full (according to its unitDef's entry).
@@ -316,7 +316,7 @@ function Callins:UnitExperience(unitID, unitDefID, unitTeam, experience, oldExpe
 ---@param unitID UnitID
 ---@param unitDefID UnitDefID
 ---@param unitTeam TeamID
----@see [LuaHandle.cpp#L1542-L1548](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L1542-L1548)
+---@see [LuaHandle.cpp#L1542-L1548](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L1542-L1548)
 function Callins:UnitHarvestStorageFull(unitID, unitDefID, unitTeam) end
 
 ---Called when a unit's self-destruct countdown starts.
@@ -325,7 +325,7 @@ function Callins:UnitHarvestStorageFull(unitID, unitDefID, unitTeam) end
 ---@param unitDefID integer
 ---@param unitTeam integer
 ---@param remainingSeconds number
----@see [LuaHandle.cpp#L1555-L1562](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L1555-L1562)
+---@see [LuaHandle.cpp#L1555-L1562](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L1555-L1562)
 function Callins:UnitSelfDestructStarted(unitID, unitDefID, unitTeam, remainingSeconds) end
 
 ---Called when a unit's self-destruct countdown is cancelled.
@@ -334,7 +334,7 @@ function Callins:UnitSelfDestructStarted(unitID, unitDefID, unitTeam, remainingS
 ---@param unitDefID integer
 ---@param unitTeam integer
 ---@param remainingSeconds number
----@see [LuaHandle.cpp#L1569-L1576](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L1569-L1576)
+---@see [LuaHandle.cpp#L1569-L1576](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L1569-L1576)
 function Callins:UnitSelfDestructCancelled(unitID, unitDefID, unitTeam, remainingSeconds) end
 
 ---Called when a unit emits a seismic ping.
@@ -348,7 +348,7 @@ function Callins:UnitSelfDestructCancelled(unitID, unitDefID, unitTeam, remainin
 ---@param allyTeam AllyTeamID
 ---@param unitID UnitID
 ---@param unitDefID UnitDefID
----@see [LuaHandle.cpp#L1586-L1599](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L1586-L1599)
+---@see [LuaHandle.cpp#L1586-L1599](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L1586-L1599)
 function Callins:UnitSeismicPing(x, y, z, strength, allyTeam, unitID, unitDefID) end
 
 ---Called when a unit enters radar of an allyteam.
@@ -359,7 +359,7 @@ function Callins:UnitSeismicPing(x, y, z, strength, allyTeam, unitID, unitDefID)
 ---@param unitTeam TeamID
 ---@param allyTeam AllyTeamID
 ---@param unitDefID UnitDefID
----@see [LuaHandle.cpp#L1653-L1663](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L1653-L1663)
+---@see [LuaHandle.cpp#L1653-L1663](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L1653-L1663)
 function Callins:UnitEnteredRadar(unitID, unitTeam, allyTeam, unitDefID) end
 
 ---Called when a unit enters LOS of an allyteam.
@@ -370,7 +370,7 @@ function Callins:UnitEnteredRadar(unitID, unitTeam, allyTeam, unitDefID) end
 ---@param unitTeam TeamID
 ---@param allyTeam AllyTeamID who's LOS the unit entered.
 ---@param unitDefID UnitDefID
----@see [LuaHandle.cpp#L1672-L1682](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L1672-L1682)
+---@see [LuaHandle.cpp#L1672-L1682](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L1672-L1682)
 function Callins:UnitEnteredLos(unitID, unitTeam, allyTeam, unitDefID) end
 
 ---Called when a unit leaves radar of an allyteam.
@@ -383,7 +383,7 @@ function Callins:UnitEnteredLos(unitID, unitTeam, allyTeam, unitDefID) end
 ---@param unitTeam TeamID
 ---@param allyTeam AllyTeamID
 ---@param unitDefID UnitDefID
----@see [LuaHandle.cpp#L1690-L1702](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L1690-L1702)
+---@see [LuaHandle.cpp#L1690-L1702](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L1690-L1702)
 function Callins:UnitLeftRadar(unitID, unitTeam, allyTeam, unitDefID) end
 
 ---Called when a unit leaves LOS of an allyteam.
@@ -394,7 +394,7 @@ function Callins:UnitLeftRadar(unitID, unitTeam, allyTeam, unitDefID) end
 ---@param unitTeam TeamID
 ---@param allyTeam AllyTeamID
 ---@param unitDefID UnitDefID
----@see [LuaHandle.cpp#L1711-L1721](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L1711-L1721)
+---@see [LuaHandle.cpp#L1711-L1721](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L1711-L1721)
 function Callins:UnitLeftLos(unitID, unitTeam, allyTeam, unitDefID) end
 
 ---Called when a unit is loaded by a transport.
@@ -404,7 +404,7 @@ function Callins:UnitLeftLos(unitID, unitTeam, allyTeam, unitDefID) end
 ---@param unitTeam TeamID
 ---@param transportID UnitID
 ---@param transportTeam TeamID
----@see [LuaHandle.cpp#L1735-L1743](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L1735-L1743)
+---@see [LuaHandle.cpp#L1735-L1743](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L1735-L1743)
 function Callins:UnitLoaded(unitID, unitDefID, unitTeam, transportID, transportTeam) end
 
 ---Called when a unit is unloaded by a transport.
@@ -414,43 +414,43 @@ function Callins:UnitLoaded(unitID, unitDefID, unitTeam, transportID, transportT
 ---@param unitTeam TeamID
 ---@param transportID UnitID
 ---@param transportTeam TeamID
----@see [LuaHandle.cpp#L1767-L1775](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L1767-L1775)
+---@see [LuaHandle.cpp#L1767-L1775](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L1767-L1775)
 function Callins:UnitUnloaded(unitID, unitDefID, unitTeam, transportID, transportTeam) end
 
 ---@param unitID UnitID
 ---@param unitDefID UnitDefID
 ---@param unitTeam TeamID
----@see [LuaHandle.cpp#L1805-L1811](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L1805-L1811)
+---@see [LuaHandle.cpp#L1805-L1811](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L1805-L1811)
 function Callins:UnitEnteredUnderwater(unitID, unitDefID, unitTeam) end
 
 ---@param unitID UnitID
 ---@param unitDefID UnitDefID
 ---@param unitTeam TeamID
----@see [LuaHandle.cpp#L1819-L1825](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L1819-L1825)
+---@see [LuaHandle.cpp#L1819-L1825](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L1819-L1825)
 function Callins:UnitEnteredWater(unitID, unitDefID, unitTeam) end
 
 ---@param unitID UnitID
 ---@param unitDefID UnitDefID
 ---@param unitTeam TeamID
----@see [LuaHandle.cpp#L1833-L1840](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L1833-L1840)
+---@see [LuaHandle.cpp#L1833-L1840](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L1833-L1840)
 function Callins:UnitLeftAir(unitID, unitDefID, unitTeam) end
 
 ---@param unitID UnitID
 ---@param unitDefID UnitDefID
 ---@param unitTeam TeamID
----@see [LuaHandle.cpp#L1848-L1855](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L1848-L1855)
+---@see [LuaHandle.cpp#L1848-L1855](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L1848-L1855)
 function Callins:UnitLeftUnderwater(unitID, unitDefID, unitTeam) end
 
 ---@param unitID UnitID
 ---@param unitDefID UnitDefID
 ---@param unitTeam TeamID
----@see [LuaHandle.cpp#L1862-L1869](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L1862-L1869)
+---@see [LuaHandle.cpp#L1862-L1869](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L1862-L1869)
 function Callins:UnitLeftWater(unitID, unitDefID, unitTeam) end
 
 ---@param unitID UnitID
 ---@param unitDefID UnitDefID
 ---@param unitTeam TeamID
----@see [LuaHandle.cpp#L1877-L1884](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L1877-L1884)
+---@see [LuaHandle.cpp#L1877-L1884](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L1877-L1884)
 function Callins:UnitEnteredAir(unitID, unitDefID, unitTeam) end
 
 ---Called when a unit cloaks.
@@ -458,7 +458,7 @@ function Callins:UnitEnteredAir(unitID, unitDefID, unitTeam) end
 ---@param unitID UnitID
 ---@param unitDefID UnitDefID
 ---@param unitTeam TeamID
----@see [LuaHandle.cpp#L1892-L1899](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L1892-L1899)
+---@see [LuaHandle.cpp#L1892-L1899](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L1892-L1899)
 function Callins:UnitCloaked(unitID, unitDefID, unitTeam) end
 
 ---Called when a unit decloaks.
@@ -466,7 +466,7 @@ function Callins:UnitCloaked(unitID, unitDefID, unitTeam) end
 ---@param unitID UnitID
 ---@param unitDefID UnitDefID
 ---@param unitTeam TeamID
----@see [LuaHandle.cpp#L1907-L1914](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L1907-L1914)
+---@see [LuaHandle.cpp#L1907-L1914](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L1907-L1914)
 function Callins:UnitDecloaked(unitID, unitDefID, unitTeam) end
 
 ---Called when two units collide.
@@ -475,7 +475,7 @@ function Callins:UnitDecloaked(unitID, unitDefID, unitTeam) end
 ---
 ---@param colliderID UnitID
 ---@param collideeID UnitID
----@see [LuaHandle.cpp#L1922-L1929](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L1922-L1929)
+---@see [LuaHandle.cpp#L1922-L1929](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L1922-L1929)
 function Callins:UnitUnitCollision(colliderID, collideeID) end
 
 ---Called when a unit collides with a feature.
@@ -484,19 +484,19 @@ function Callins:UnitUnitCollision(colliderID, collideeID) end
 ---
 ---@param colliderID UnitID
 ---@param collideeID UnitID
----@see [LuaHandle.cpp#L1973-L1981](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L1973-L1981)
+---@see [LuaHandle.cpp#L1976-L1984](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L1976-L1984)
 function Callins:UnitFeatureCollision(colliderID, collideeID) end
 
 ---@param unitID UnitID
 ---@param unitDefID UnitDefID
 ---@param unitTeam TeamID
----@see [LuaHandle.cpp#L2026-L2033](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L2026-L2033)
+---@see [LuaHandle.cpp#L2032-L2039](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L2032-L2039)
 function Callins:UnitMoveFailed(unitID, unitDefID, unitTeam) end
 
 ---@param unitID UnitID
 ---@param unitDefID UnitDefID
 ---@param unitTeam TeamID
----@see [LuaHandle.cpp#L2048-L2055](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L2048-L2055)
+---@see [LuaHandle.cpp#L2054-L2061](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L2054-L2061)
 function Callins:UnitArrivedAtGoal(unitID, unitDefID, unitTeam) end
 
 ---Called just before a unit is invalid, after it finishes its death animation.
@@ -504,21 +504,21 @@ function Callins:UnitArrivedAtGoal(unitID, unitDefID, unitTeam) end
 ---@param unitID UnitID
 ---@param unitDefID UnitDefID
 ---@param unitTeam TeamID
----@see [LuaHandle.cpp#L2065-L2072](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L2065-L2072)
+---@see [LuaHandle.cpp#L2071-L2078](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L2071-L2078)
 function Callins:RenderUnitDestroyed(unitID, unitDefID, unitTeam) end
 
 ---Called when a feature is created.
 ---
 ---@param featureID FeatureID
 ---@param allyTeamID AllyTeamID
----@see [LuaHandle.cpp#L2103-L2109](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L2103-L2109)
+---@see [LuaHandle.cpp#L2109-L2115](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L2109-L2115)
 function Callins:FeatureCreated(featureID, allyTeamID) end
 
 ---Called when a feature is destroyed.
 ---
 ---@param featureID FeatureID
 ---@param allyTeamID AllyTeamID
----@see [LuaHandle.cpp#L2130-L2136](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L2130-L2136)
+---@see [LuaHandle.cpp#L2136-L2142](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L2136-L2142)
 function Callins:FeatureDestroyed(featureID, allyTeamID) end
 
 ---Called when a feature is damaged.
@@ -532,7 +532,7 @@ function Callins:FeatureDestroyed(featureID, allyTeamID) end
 ---@param attackerID UnitID
 ---@param attackerDefID UnitDefID
 ---@param attackerTeam TeamID
----@see [LuaHandle.cpp#L2157-L2170](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L2157-L2170)
+---@see [LuaHandle.cpp#L2163-L2176](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L2163-L2176)
 function Callins:FeatureDamaged(featureID, featureDefID, featureTeam, damage, weaponDefID, projectileID, attackerID, attackerDefID, attackerTeam) end
 
 ---Called when the projectile is created.
@@ -544,7 +544,7 @@ function Callins:FeatureDamaged(featureID, featureDefID, featureTeam, damage, we
 ---@param weaponDefID WeaponDefID
 ---@see Script.SetWatchProjectile
 ---@see Script.SetWatchWeapon
----@see [LuaHandle.cpp#L2212-L2224](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L2212-L2224)
+---@see [LuaHandle.cpp#L2218-L2230](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L2218-L2230)
 function Callins:ProjectileCreated(proID, proOwnerID, weaponDefID) end
 
 ---Called when the projectile is destroyed.
@@ -554,7 +554,7 @@ function Callins:ProjectileCreated(proID, proOwnerID, weaponDefID) end
 ---@param proWeaponDefID WeaponDefID
 ---@see Script.SetWatchProjectile
 ---@see Script.SetWatchWeapon
----@see [LuaHandle.cpp#L2264-L2273](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L2264-L2273)
+---@see [LuaHandle.cpp#L2270-L2279](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L2270-L2279)
 function Callins:ProjectileDestroyed(proID, ownerID, proWeaponDefID) end
 
 ---Called when an explosion occurs.
@@ -570,7 +570,7 @@ function Callins:ProjectileDestroyed(proID, ownerID, proWeaponDefID) end
 ---@return boolean noGfx if then no graphical effects are drawn by the engine for this explosion.
 ---@see Script.SetWatchExplosion
 ---@see Script.SetWatchWeapon
----@see [LuaHandle.cpp#L2330-L2347](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L2330-L2347)
+---@see [LuaHandle.cpp#L2336-L2353](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L2336-L2353)
 function Callins:Explosion(weaponDefID, px, py, pz, attackerID, projectileID) end
 
 ---Called when a units stockpile of weapons increases or decreases.
@@ -581,20 +581,20 @@ function Callins:Explosion(weaponDefID, px, py, pz, attackerID, projectileID) en
 ---@param weaponNum integer
 ---@param oldCount integer
 ---@param newCount integer
----@see [LuaHandle.cpp#L2396-L2406](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L2396-L2406)
+---@see [LuaHandle.cpp#L2402-L2412](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L2402-L2412)
 function Callins:StockpileChanged(unitID, unitDefID, unitTeam, weaponNum, oldCount, newCount) end
 
 ---Receives messages from unsynced sent via `Spring.SendLuaRulesMsg` or `Spring.SendLuaUIMsg`.
 ---
 ---@param msg string
 ---@param playerID PlayerID
----@see [LuaHandle.cpp#L2431-L2436](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L2431-L2436)
+---@see [LuaHandle.cpp#L2437-L2442](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L2437-L2442)
 function Callins:RecvLuaMsg(msg, playerID) end
 
 ---Called when a chat command '/save' or '/savegame' is received.
 ---
 ---@param zip table a userdatum representing the savegame zip file. See Lua_SaveLoad.
----@see [LuaHandle.cpp#L2567-L2571](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L2567-L2571)
+---@see [LuaHandle.cpp#L2573-L2577](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L2573-L2577)
 function Callins:Save(zip) end
 
 ---Called when the unsynced copy of the height-map is altered.
@@ -603,13 +603,13 @@ function Callins:Save(zip) end
 ---@return integer z1
 ---@return integer x2
 ---@return integer z2
----@see [LuaHandle.cpp#L2593-L2600](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L2593-L2600)
+---@see [LuaHandle.cpp#L2599-L2606](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L2599-L2606)
 function Callins:UnsyncedHeightMapUpdate() end
 
 ---Called for every draw frame (including when the game is paused) and at least once per sim frame except when catching up.
 ---
 ---@param dt number the time since the last update.
----@see [LuaHandle.cpp#L2620-L2624](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L2620-L2624)
+---@see [LuaHandle.cpp#L2626-L2630](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L2626-L2630)
 function Callins:Update(dt) end
 
 ---Called each draw frame before the camera moves. A number returned replaces that value for this frame,
@@ -620,14 +620,14 @@ function Callins:Update(dt) end
 ---@param presentedUpdateSeconds number see `Spring.GetPresentedUpdateSeconds`
 ---@return number? timeOffset clamped to [-0.5, 1.5] (half a sim frame back, for a draw shown late, to one and a half ahead)
 ---@return number? presentedUpdateSeconds clamped to [0, the larger of 4 display periods (0.25 s with no known period) and the engine's value]
----@see [LuaHandle.cpp#L2641-L2650](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L2641-L2650)
+---@see [LuaHandle.cpp#L2647-L2656](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L2647-L2656)
 function Callins:UpdateTimeOffset(timeOffset, drawSimRatio, presentedUpdateSeconds) end
 
 ---Called whenever the window is resized.
 ---
 ---@param viewSizeX integer
 ---@param viewSizeY integer
----@see [LuaHandle.cpp#L2685-L2690](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L2685-L2690)
+---@see [LuaHandle.cpp#L2691-L2696](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L2691-L2696)
 function Callins:ViewResize(viewSizeX, viewSizeY) end
 
 ---Called whenever fonts are updated. Signals the game display lists
@@ -635,10 +635,10 @@ function Callins:ViewResize(viewSizeX, viewSizeY) end
 ---
 ---Gets called before other Update and Draw callins.
 ---
----@see [LuaHandle.cpp#L2724-L2730](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L2724-L2730)
+---@see [LuaHandle.cpp#L2730-L2736](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L2730-L2736)
 function Callins:FontsChanged() end
 
----@see [LuaHandle.cpp#L2745-L2747](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L2745-L2747)
+---@see [LuaHandle.cpp#L2751-L2753](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L2751-L2753)
 function Callins:SunChanged() end
 
 ---Batched nano particle lifecycle changes.
@@ -666,7 +666,7 @@ function Callins:SunChanged() end
 ---@param events number[] Flat event records.
 ---@param eventCount integer Number of records in `events`.
 ---@param gameFrame integer Current simulation frame.
----@see [LuaHandle.cpp#L2761-L2787](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L2761-L2787)
+---@see [LuaHandle.cpp#L2767-L2793](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L2767-L2793)
 function Callins:NanoParticleUpdate(events, eventCount, gameFrame) end
 
 ---Used to set the default command when a unit is selected.
@@ -675,7 +675,7 @@ function Callins:NanoParticleUpdate(events, eventCount, gameFrame) end
 ---@param id ObjectID The `unitID` or `featureID`.
 ---@param cmd integer The current command ID.
 ---@return integer cmdID The command ID to use as the default, or nil to keep the current ID.
----@see [LuaHandle.cpp#L2824-L2831](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L2824-L2831)
+---@see [LuaHandle.cpp#L2830-L2837](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L2830-L2837)
 function Callins:DefaultCommand(type, id, cmd) end
 
 ---Draw* Functions
@@ -685,89 +685,89 @@ function Callins:DefaultCommand(type, id, cmd) end
 ---Inside the Draw* functions, you can use the Lua OpenGL Api to draw graphics.
 ---
 ---Avoid doing heavy calculations inside these callins; ideally, do the calculations elsewhere and use Draw callins only for drawing.
----@see [LuaHandle.cpp#L2909-L2916](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L2909-L2916)
+---@see [LuaHandle.cpp#L2915-L2922](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L2915-L2922)
 
 ---Use this callin to update textures, shaders, etc.
 ---
 ---Doesn't render to screen!
 ---Also available to LuaMenu.
 ---
----@see [LuaHandle.cpp#L2918-L2924](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L2918-L2924)
+---@see [LuaHandle.cpp#L2924-L2930](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L2924-L2930)
 function Callins:DrawGenesis() end
 
 ---Spring draws command queues, 'map stuff', and map marks.
 ---
----@see [LuaHandle.cpp#L2927-L2930](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L2927-L2930)
+---@see [LuaHandle.cpp#L2933-L2936](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L2933-L2936)
 function Callins:DrawWorld() end
 
 ---Spring draws units, features, some water types, cloaked units, and the sun.
 ---
----@see [LuaHandle.cpp#L2933-L2936](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L2933-L2936)
+---@see [LuaHandle.cpp#L2939-L2942](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L2939-L2942)
 function Callins:DrawWorldPreUnit() end
 
 ---Called before decals are drawn
 ---
----@see [LuaHandle.cpp#L2939-L2942](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L2939-L2942)
+---@see [LuaHandle.cpp#L2945-L2948](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L2945-L2948)
 function Callins:DrawPreDecals() end
 
----@see [LuaHandle.cpp#L2945-L2947](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L2945-L2947)
+---@see [LuaHandle.cpp#L2951-L2953](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L2951-L2953)
 function Callins:DrawWaterPost() end
 
 ---Invoked after semi-transparent shadows pass is about to conclude
 ---
 ---This callin has depth and color buffer of shadowmap bound via FBO as well as the FFP state to do "semi-transparent" shadows pass (traditionally only used to draw shadows of shadow casting semi-transparent particles). Can be used to draw nice colored shadows.
 ---
----@see [LuaHandle.cpp#L2950-L2954](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L2950-L2954)
+---@see [LuaHandle.cpp#L2956-L2960](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L2956-L2960)
 function Callins:DrawShadowPassTransparent() end
 
----@see [LuaHandle.cpp#L2957-L2959](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L2957-L2959)
+---@see [LuaHandle.cpp#L2963-L2965](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L2963-L2965)
 function Callins:DrawWorldShadow() end
 
----@see [LuaHandle.cpp#L2962-L2964](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L2962-L2964)
+---@see [LuaHandle.cpp#L2968-L2970](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L2968-L2970)
 function Callins:DrawWorldReflection() end
 
----@see [LuaHandle.cpp#L2967-L2969](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L2967-L2969)
+---@see [LuaHandle.cpp#L2973-L2975](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L2973-L2975)
 function Callins:DrawWorldRefraction() end
 
 ---Runs at the start of the forward pass when a custom map shader has been assigned via `Spring.SetMapShader` (convenient for setting uniforms).
 ---
----@see [LuaHandle.cpp#L2972-L2975](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L2972-L2975)
+---@see [LuaHandle.cpp#L2978-L2981](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L2978-L2981)
 function Callins:DrawGroundPreForward() end
 
----@see [LuaHandle.cpp#L2978-L2980](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L2978-L2980)
+---@see [LuaHandle.cpp#L2984-L2986](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L2984-L2986)
 function Callins:DrawGroundPostForward() end
 
 ---Runs at the start of the deferred pass when a custom map shader has been assigned via `Spring.SetMapShader` (convenient for setting uniforms).
 ---
----@see [LuaHandle.cpp#L2983-L2986](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L2983-L2986)
+---@see [LuaHandle.cpp#L2989-L2992](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L2989-L2992)
 function Callins:DrawGroundPreDeferred() end
 
----@see [LuaHandle.cpp#L2989-L2991](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L2989-L2991)
+---@see [LuaHandle.cpp#L2995-L2997](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L2995-L2997)
 function Callins:DrawGroundDeferred() end
 
 ---This runs at the end of its respective deferred pass.
 ---
 ---Allows proper frame compositing (with ground flashes/decals/foliage/etc, which are drawn between it and `DrawWorldPreUnit`) via `gl.CopyToTexture`.
 ---
----@see [LuaHandle.cpp#L2994-L2999](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L2994-L2999)
+---@see [LuaHandle.cpp#L3000-L3005](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L3000-L3005)
 function Callins:DrawGroundPostDeferred() end
 
 ---Runs at the end of the unit deferred pass.
 ---
 ---Informs Lua code it should make use of the $model_gbuffer_* textures before another pass overwrites them (and to allow proper blending with e.g. cloaked objects which are drawn between these events and DrawWorld via gl.CopyToTexture). N.B. The *PostDeferred events are only sent (and only have a real purpose) if forward drawing is disabled.
 ---
----@see [LuaHandle.cpp#L3002-L3007](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L3002-L3007)
+---@see [LuaHandle.cpp#L3008-L3013](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L3008-L3013)
 function Callins:DrawUnitsPostDeferred() end
 
 ---Runs at the end of the feature deferred pass to inform Lua code it should make use of the $model_gbuffer_* textures before another pass overwrites them (and to allow proper blending with e.g. cloaked objects which are drawn between these events and DrawWorld via gl.CopyToTexture). N.B. The *PostDeferred events are only sent (and only have a real purpose) if forward drawing is disabled.
 ---
----@see [LuaHandle.cpp#L3010-L3013](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L3010-L3013)
+---@see [LuaHandle.cpp#L3016-L3019](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L3016-L3019)
 function Callins:DrawFeaturesPostDeferred() end
 
----@see [LuaHandle.cpp#L3016-L3018](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L3016-L3018)
+---@see [LuaHandle.cpp#L3022-L3024](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L3022-L3024)
 function Callins:DrawShadowUnitsLua() end
 
----@see [LuaHandle.cpp#L3021-L3023](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L3021-L3023)
+---@see [LuaHandle.cpp#L3027-L3029](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L3027-L3029)
 function Callins:DrawShadowFeaturesLua() end
 
 ---Called when build square data is computed, before engine rendering.
@@ -779,7 +779,7 @@ function Callins:DrawShadowFeaturesLua() end
 ---@param z integer build position z
 ---@param facing number build facing
 ---@param statuses table flat 1D row-major array of BuildSquareStatus values: BLOCKED=0, OCCUPIED=1, RECLAIMABLE=2, OPEN=3
----@see [LuaHandle.cpp#L3026-L3035](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L3026-L3035)
+---@see [LuaHandle.cpp#L3032-L3041](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L3032-L3041)
 function Callins:DrawBuildSquare(unitDefID, x, z, facing, statuses) end
 
 ---DrawWorldPreParticles is called multiples times per draw frame.
@@ -789,19 +789,19 @@ function Callins:DrawBuildSquare(unitDefID, x, z, facing, statuses) end
 ---@param drawBelowWater boolean
 ---@param drawReflection boolean
 ---@param drawRefraction boolean
----@see [LuaHandle.cpp#L3061-L3070](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L3061-L3070)
+---@see [LuaHandle.cpp#L3067-L3076](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L3067-L3076)
 function Callins:DrawWorldPreParticles(drawAboveWater, drawBelowWater, drawReflection, drawRefraction) end
 
 ---Also available to LuaMenu.
 ---
 ---@param viewSizeX integer
 ---@param viewSizeY integer
----@see [LuaHandle.cpp#L3109-L3114](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L3109-L3114)
+---@see [LuaHandle.cpp#L3115-L3120](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L3115-L3120)
 function Callins:DrawScreen(viewSizeX, viewSizeY) end
 
 ---@param viewSizeX integer
 ---@param viewSizeY integer
----@see [LuaHandle.cpp#L3126-L3130](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L3126-L3130)
+---@see [LuaHandle.cpp#L3132-L3136](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L3132-L3136)
 function Callins:DrawScreenEffects(viewSizeX, viewSizeY) end
 
 ---Similar to DrawScreenEffects, this can be used to alter the contents of a frame after it has been completely rendered (i.e. World, MiniMap, Menu, UI).
@@ -810,7 +810,7 @@ function Callins:DrawScreenEffects(viewSizeX, viewSizeY) end
 ---
 ---@param viewSizeX integer
 ---@param viewSizeY integer
----@see [LuaHandle.cpp#L3142-L3150](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L3142-L3150)
+---@see [LuaHandle.cpp#L3148-L3156](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L3148-L3156)
 function Callins:DrawScreenPost(viewSizeX, viewSizeY) end
 
 ---Lets the game draw the display pass of the HDR scene target (`SceneTarget=hdr`) instead of the engine.
@@ -822,17 +822,17 @@ function Callins:DrawScreenPost(viewSizeX, viewSizeY) end
 ---@param winSizeX integer
 ---@param winSizeY integer
 ---@return boolean drawn
----@see [LuaHandle.cpp#L3162-L3172](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L3162-L3172)
+---@see [LuaHandle.cpp#L3168-L3178](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L3168-L3178)
 function Callins:DrawSceneDisplay(winSizeX, winSizeY) end
 
 ---@param sx integer relative to the minimap's position and scale.
 ---@param sy integer relative to the minimap's position and scale.
----@see [LuaHandle.cpp#L3197-L3202](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L3197-L3202)
+---@see [LuaHandle.cpp#L3203-L3208](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L3203-L3208)
 function Callins:DrawInMiniMap(sx, sy) end
 
 ---@param sx integer relative to the minimap's position and scale.
 ---@param sy integer relative to the minimap's position and scale.
----@see [LuaHandle.cpp#L3225-L3230](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L3225-L3230)
+---@see [LuaHandle.cpp#L3231-L3236](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L3231-L3236)
 function Callins:DrawInMiniMapBackground(sx, sy) end
 
 ---Called every 60 frames, calculating delta between `GameFrame` and `GameProgress`.
@@ -840,7 +840,7 @@ function Callins:DrawInMiniMapBackground(sx, sy) end
 ---Can give an ETA about catching up with simulation for mid-game join players.
 ---
 ---@param serverFrameNum integer
----@see [LuaHandle.cpp#L3300-L3306](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L3300-L3306)
+---@see [LuaHandle.cpp#L3306-L3312](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L3306-L3312)
 function Callins:GameProgress(serverFrameNum) end
 
 ---Called after a keybinding command runs.
@@ -852,20 +852,20 @@ function Callins:GameProgress(serverFrameNum) end
 ---
 ---Nothing is passed; call `Spring.GetKeyBindings` to read the current state.
 ---
----@see [LuaHandle.cpp#L3343-L3353](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L3343-L3353)
+---@see [LuaHandle.cpp#L3349-L3359](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L3349-L3359)
 function Callins:KeyBindingsChanged() end
 
 ---Called when the keymap changes
 ---
 ---Can be caused due to a change in language or keyboard
 ---
----@see [LuaHandle.cpp#L3369-L3374](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L3369-L3374)
+---@see [LuaHandle.cpp#L3375-L3380](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L3375-L3380)
 function Callins:KeyMapChanged() end
 
 ---Input
 ---
 ---@section input
----@see [LuaHandle.cpp#L3393-L3396](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L3393-L3396)
+---@see [LuaHandle.cpp#L3399-L3402](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L3399-L3402)
 
 ---Key Modifier Params
 ---
@@ -875,7 +875,7 @@ function Callins:KeyMapChanged() end
 ---@field ctrl boolean Ctrl key pressed
 ---@field meta boolean Meta/GUI key pressed
 ---@field shift boolean Shift key pressed
----@see [LuaHandle.cpp#L3399-L3408](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L3399-L3408)
+---@see [LuaHandle.cpp#L3405-L3414](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L3405-L3414)
 local KeyModifiers = {}
 
 ---Called repeatedly when a key is pressed down.
@@ -890,7 +890,7 @@ local KeyModifiers = {}
 ---@param scanCode integer
 ---@param actionList table? the list of actions for this keypress, when available
 ---@return boolean halt whether to halt the chain for consumers of the keypress
----@see [LuaHandle.cpp#L3411-L3425](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L3411-L3425)
+---@see [LuaHandle.cpp#L3417-L3431](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L3417-L3431)
 function Callins:KeyPress(keyCode, mods, isRepeat, label, utf32char, scanCode, actionList) end
 
 ---Called when the key is released.
@@ -902,19 +902,19 @@ function Callins:KeyPress(keyCode, mods, isRepeat, label, utf32char, scanCode, a
 ---@param scanCode integer
 ---@param actionList table? the list of actions for this keyrelease, when available
 ---@return boolean
----@see [LuaHandle.cpp#L3479-L3491](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L3479-L3491)
+---@see [LuaHandle.cpp#L3485-L3497](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L3485-L3497)
 function Callins:KeyRelease(keyCode, mods, label, utf32char, scanCode, actionList) end
 
 ---Called whenever a key press results in text input.
 ---
 ---@param utf8char string
----@see [LuaHandle.cpp#L3540-L3545](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L3540-L3545)
+---@see [LuaHandle.cpp#L3546-L3551](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L3546-L3551)
 function Callins:TextInput(utf8char) end
 
 ---@param utf8 string
 ---@param start integer
 ---@param length integer
----@see [LuaHandle.cpp#L3568-L3575](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L3568-L3575)
+---@see [LuaHandle.cpp#L3574-L3581](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L3574-L3581)
 function Callins:TextEditing(utf8, start, length) end
 
 ---Called when a mouse button is pressed.
@@ -925,7 +925,7 @@ function Callins:TextEditing(utf8, start, length) end
 ---@param y integer
 ---@param button integer
 ---@return boolean becomeMouseOwner
----@see [LuaHandle.cpp#L3598-L3607](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L3598-L3607)
+---@see [LuaHandle.cpp#L3604-L3613](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L3604-L3613)
 function Callins:MousePress(x, y, button) end
 
 ---Called when a mouse button is released.
@@ -936,7 +936,7 @@ function Callins:MousePress(x, y, button) end
 ---@param y integer
 ---@param button integer
 ---@return boolean becomeMouseOwner
----@see [LuaHandle.cpp#L3631-L3641](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L3631-L3641)
+---@see [LuaHandle.cpp#L3637-L3647](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L3637-L3647)
 function Callins:MouseRelease(x, y, button) end
 
 ---Called when the mouse is moved.
@@ -946,14 +946,14 @@ function Callins:MouseRelease(x, y, button) end
 ---@param dx integer distance travelled in x
 ---@param dy integer distance travelled in y
 ---@param button integer
----@see [LuaHandle.cpp#L3660-L3669](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L3660-L3669)
+---@see [LuaHandle.cpp#L3666-L3675](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L3666-L3675)
 function Callins:MouseMove(x, y, dx, dy, button) end
 
 ---Called when the mouse wheel is moved.
 ---
 ---@param up boolean the direction
 ---@param value number the amount travelled
----@see [LuaHandle.cpp#L3695-L3701](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L3695-L3701)
+---@see [LuaHandle.cpp#L3701-L3707](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L3701-L3707)
 function Callins:MouseWheel(up, value) end
 
 ---Called every `Update`.
@@ -963,7 +963,7 @@ function Callins:MouseWheel(up, value) end
 ---@param x integer
 ---@param y integer
 ---@return boolean isAbove
----@see [LuaHandle.cpp#L3722-L3731](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L3722-L3731)
+---@see [LuaHandle.cpp#L3728-L3737](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L3728-L3737)
 function Callins:IsAbove(x, y) end
 
 ---Called when `Spring.IsAbove` returns true.
@@ -971,14 +971,14 @@ function Callins:IsAbove(x, y) end
 ---@param x integer
 ---@param y integer
 ---@return string tooltip
----@see [LuaHandle.cpp#L3753-L3759](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L3753-L3759)
+---@see [LuaHandle.cpp#L3759-L3765](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L3759-L3765)
 function Callins:GetTooltip(x, y) end
 
 ---Called when a command is issued.
 ---
 ---@param cmdId integer?
 ---@param cmdType integer?
----@see [LuaHandle.cpp#L3781-L3786](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L3781-L3786)
+---@see [LuaHandle.cpp#L3787-L3792](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L3787-L3792)
 function Callins:ActiveCommandChanged(cmdId, cmdType) end
 
 ---Called whenever the camera rotation changes
@@ -986,7 +986,7 @@ function Callins:ActiveCommandChanged(cmdId, cmdType) end
 ---@param rotX number Camera rotation around the x axis in radians.
 ---@param rotY number Camera rotation around the y axis in radians.
 ---@param rotZ number Camera rotation around the z axis in radians.
----@see [LuaHandle.cpp#L3807-L3813](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L3807-L3813)
+---@see [LuaHandle.cpp#L3813-L3819](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L3813-L3819)
 function Callins:CameraRotationChanged(rotX, rotY, rotZ) end
 
 ---Called whenever the camera position changes
@@ -994,14 +994,14 @@ function Callins:CameraRotationChanged(rotX, rotY, rotZ) end
 ---@param posX number Camera position x in world coordinates
 ---@param posY number Camera position y in world coordinates
 ---@param posZ number Camera position z in world coordinates
----@see [LuaHandle.cpp#L3830-L3836](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L3830-L3836)
+---@see [LuaHandle.cpp#L3836-L3842](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L3836-L3842)
 function Callins:CameraPositionChanged(posX, posY, posZ) end
 
 ---Called when the MiniMap rotation changes
 ---
 ---@param newRot number MiniMap rotation in radians
 ---@param oldRot number MiniMap old rotation in radians
----@see [LuaHandle.cpp#L3854-L3859](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L3854-L3859)
+---@see [LuaHandle.cpp#L3860-L3865](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L3860-L3865)
 function Callins:MiniMapRotationChanged(newRot, oldRot) end
 
 ---Called when the MiniMap minimizes or maximizes changes
@@ -1009,7 +1009,7 @@ function Callins:MiniMapRotationChanged(newRot, oldRot) end
 ---@param isMinimized boolean
 ---@param isMaximized boolean
 ---@param isSlaved boolean
----@see [LuaHandle.cpp#L3876-L3882](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L3876-L3882)
+---@see [LuaHandle.cpp#L3882-L3888](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L3882-L3888)
 function Callins:MiniMapStateChanged(isMinimized, isMaximized, isSlaved) end
 
 ---Called when the MiniMap Geometry changes
@@ -1022,7 +1022,7 @@ function Callins:MiniMapStateChanged(isMinimized, isMaximized, isSlaved) end
 ---@param oldPosY integer Old y position in pixels.
 ---@param oldDimX integer Old width in pixels.
 ---@param oldDimY integer Old height in pixels.
----@see [LuaHandle.cpp#L3903-L3914](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L3903-L3914)
+---@see [LuaHandle.cpp#L3909-L3920](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L3909-L3920)
 function Callins:MiniMapGeometryChanged(newPosX, newPosY, newDimX, newDimY, oldPosX, oldPosY, oldDimX, oldDimY) end
 
 ---Called when a command is issued.
@@ -1031,7 +1031,7 @@ function Callins:MiniMapGeometryChanged(newPosX, newPosY, newDimX, newDimY, oldP
 ---@param cmdParams table
 ---@param options CommandOptions
 ---@return boolean delete Returning true deletes the command and does not send it through the network.
----@see [LuaHandle.cpp#L3938-L3945](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L3938-L3945)
+---@see [LuaHandle.cpp#L3944-L3951](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L3944-L3951)
 function Callins:CommandNotify(cmdID, cmdParams, options) end
 
 ---Called when the window is about to be closed (close button, Alt+F4, or a quit request from the OS).
@@ -1039,32 +1039,32 @@ function Callins:CommandNotify(cmdID, cmdParams, options) end
 ---Every unsynced handle is asked and one `false` is enough to keep the game running. `Spring.Quit` and `/quitforce` do not ask, so a game that vetoed can still quit later and the user can always force an exit. One click can trigger this twice, once per SDL event. Not asked while the game is still loading, so LuaIntro never receives it.
 ---
 ---@return boolean allow false keeps the game running
----@see [LuaHandle.cpp#L3974-L3980](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L3974-L3980)
+---@see [LuaHandle.cpp#L3980-L3986](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L3980-L3986)
 function Callins:AllowQuit() end
 
 ---Called when text is entered into the console (e.g. `Spring.Echo`).
 ---
 ---@param msg string
 ---@param priority integer
----@see [LuaHandle.cpp#L4000-L4005](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L4000-L4005)
+---@see [LuaHandle.cpp#L4006-L4011](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L4006-L4011)
 function Callins:AddConsoleLine(msg, priority) end
 
 ---Called when a unit is added to or removed from a control group.
 ---
 ---@param groupID GroupID
----@see [LuaHandle.cpp#L4023-L4027](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L4023-L4027)
+---@see [LuaHandle.cpp#L4029-L4033](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L4029-L4033)
 function Callins:GroupChanged(groupID) end
 
 ---@param type "unit"
 ---@param unitId UnitID
 ---@return string tooltip
----@see [LuaHandle.cpp#L4043-L4048](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L4043-L4048)
+---@see [LuaHandle.cpp#L4049-L4054](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L4049-L4054)
 function Callins:WorldTooltip(type, unitId) end
 
 ---@param type "feature"
 ---@param featureId FeatureID
 ---@return string tooltip
----@see [LuaHandle.cpp#L4049-L4054](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L4049-L4054)
+---@see [LuaHandle.cpp#L4055-L4060](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L4055-L4060)
 function Callins:WorldTooltip(type, featureId) end
 
 ---@param type "ground"
@@ -1072,12 +1072,12 @@ function Callins:WorldTooltip(type, featureId) end
 ---@param posY number
 ---@param posZ number
 ---@return string tooltip
----@see [LuaHandle.cpp#L4055-L4062](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L4055-L4062)
+---@see [LuaHandle.cpp#L4061-L4068](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L4061-L4068)
 function Callins:WorldTooltip(type, posX, posY, posZ) end
 
 ---@param type "selection"
 ---@return string tooltip
----@see [LuaHandle.cpp#L4063-L4067](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L4063-L4067)
+---@see [LuaHandle.cpp#L4069-L4073](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L4069-L4073)
 function Callins:WorldTooltip(type) end
 
 ---Asked while placing a building to decide the shape a build-drag traces out.
@@ -1097,7 +1097,7 @@ function Callins:WorldTooltip(type) end
 ---building or a queued build order under the cursor; without such a target
 ---it degrades to a single building.
 ---Return nil (or an unknown name) for the default modifier-key behaviour.
----@see [LuaHandle.cpp#L4111-L4129](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L4111-L4129)
+---@see [LuaHandle.cpp#L4117-L4135](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L4117-L4135)
 function Callins:GetBuildShape(unitDefID, facing, startX, startY, startZ, endX, endY, endZ) end
 
 ---@param playerID PlayerID
@@ -1106,7 +1106,7 @@ function Callins:GetBuildShape(unitDefID, facing, startX, startY, startZ, endX, 
 ---@param posY number
 ---@param posZ number
 ---@param label string
----@see [LuaHandle.cpp#L4174-L4182](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L4174-L4182)
+---@see [LuaHandle.cpp#L4180-L4188](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L4180-L4188)
 function Callins:MapDrawCmd(playerID, type, posX, posY, posZ, label) end
 
 ---@param playerID PlayerID
@@ -1117,7 +1117,7 @@ function Callins:MapDrawCmd(playerID, type, posX, posY, posZ, label) end
 ---@param pos2X number
 ---@param pos2Y number
 ---@param pos2Z number
----@see [LuaHandle.cpp#L4183-L4193](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L4183-L4193)
+---@see [LuaHandle.cpp#L4189-L4199](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L4189-L4199)
 function Callins:MapDrawCmd(playerID, type, pos1X, pos1Y, pos1Z, pos2X, pos2Y, pos2Z) end
 
 ---@param playerID PlayerID
@@ -1126,39 +1126,39 @@ function Callins:MapDrawCmd(playerID, type, pos1X, pos1Y, pos1Z, pos2X, pos2Y, p
 ---@param posY number
 ---@param posZ number
 ---@param radius number
----@see [LuaHandle.cpp#L4194-L4202](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L4194-L4202)
+---@see [LuaHandle.cpp#L4200-L4208](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L4200-L4208)
 function Callins:MapDrawCmd(playerID, type, posX, posY, posZ, radius) end
 
 ---@enum READY_MESSAGE
----@see [LuaHandle.cpp#L4262-L4268](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L4262-L4268)
+---@see [LuaHandle.cpp#L4268-L4274](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L4268-L4274)
 READY_MESSAGE = {
-	---@see [LuaHandle.cpp#L4262-L4268](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L4262-L4268)
+	---@see [LuaHandle.cpp#L4268-L4274](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L4268-L4274)
 	WAITING = "Waiting for players",
 
 	---when waiting and currently the host, key is the first key bound to the action forcestart
-	---@see [LuaHandle.cpp#L4262-L4268](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L4262-L4268)
+	---@see [LuaHandle.cpp#L4268-L4274](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L4268-L4274)
 	HOST_WAITING = "Waiting for players, press key to force start",
 
 	---when current player is not ready and is not a spectator
-	---@see [LuaHandle.cpp#L4262-L4268](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L4262-L4268)
+	---@see [LuaHandle.cpp#L4268-L4274](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L4268-L4274)
 	CHOOSE_POS = "Choose start pos",
 
 	---where n is the number of seconds
-	---@see [LuaHandle.cpp#L4262-L4268](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L4262-L4268)
+	---@see [LuaHandle.cpp#L4268-L4274](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L4268-L4274)
 	STARTING = "Starting in n"
 }
 
 ---@enum READY_STATE
----@see [LuaHandle.cpp#L4270-L4275](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L4270-L4275)
+---@see [LuaHandle.cpp#L4276-L4281](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L4276-L4281)
 READY_STATE = {
 	---when the player hasn't joined yet (NETMSG_PLAYERNAME wasn't received)
-	---@see [LuaHandle.cpp#L4270-L4275](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L4270-L4275)
+	---@see [LuaHandle.cpp#L4276-L4281](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L4276-L4281)
 	MISSING = "missing",
 
-	---@see [LuaHandle.cpp#L4270-L4275](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L4270-L4275)
+	---@see [LuaHandle.cpp#L4276-L4281](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L4276-L4281)
 	READY = "ready",
 
-	---@see [LuaHandle.cpp#L4270-L4275](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L4270-L4275)
+	---@see [LuaHandle.cpp#L4276-L4281](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L4276-L4281)
 	NOT_READY = "notready"
 }
 
@@ -1172,44 +1172,44 @@ READY_STATE = {
 ---@param playerStates table<PlayerID,READY_STATE> indexed by playerID
 ---@return boolean? gameHandled disables the engine ui when true
 ---@return boolean? newReady whether the player is ready (ignored unless `gameHandled = true`)
----@see [LuaHandle.cpp#L4277-L4288](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L4277-L4288)
+---@see [LuaHandle.cpp#L4283-L4294](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L4283-L4294)
 function Callins:GameSetup(state, ready, playerStates) end
 
 ---@param aiTeam TeamID
 ---@param dataStr string
----@see [LuaHandle.cpp#L4331-L4335](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L4331-L4335)
+---@see [LuaHandle.cpp#L4337-L4341](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L4337-L4341)
 function Callins:RecvSkirmishAIMessage(aiTeam, dataStr) end
 
 ---Downloads
 ---
 ---@section downloads
----@see [LuaHandle.cpp#L4372-L4374](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L4372-L4374)
+---@see [LuaHandle.cpp#L4378-L4380](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L4378-L4380)
 
 ---Called when a Pr-downloader download is queued
 ---
 ---@param id integer
 ---@param name string
 ---@param type string
----@see [LuaHandle.cpp#L4376-L4382](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L4376-L4382)
+---@see [LuaHandle.cpp#L4382-L4388](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L4382-L4388)
 function Callins:DownloadQueued(id, name, type) end
 
 ---Called when a Pr-downloader download is started via VFS.DownloadArchive.
 ---
 ---@param id integer
----@see [LuaHandle.cpp#L4404-L4408](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L4404-L4408)
+---@see [LuaHandle.cpp#L4410-L4414](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L4410-L4414)
 function Callins:DownloadStarted(id) end
 
 ---Called when a Pr-downloader download finishes successfully.
 ---
 ---@param id integer
----@see [LuaHandle.cpp#L4427-L4431](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L4427-L4431)
+---@see [LuaHandle.cpp#L4433-L4437](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L4433-L4437)
 function Callins:DownloadFinished(id) end
 
 ---Called when a Pr-downloader download fails to complete.
 ---
 ---@param id integer
 ---@param errorID integer
----@see [LuaHandle.cpp#L4450-L4455](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L4450-L4455)
+---@see [LuaHandle.cpp#L4456-L4461](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L4456-L4461)
 function Callins:DownloadFailed(id, errorID) end
 
 ---Called incrementally during a Pr-downloader download.
@@ -1217,61 +1217,61 @@ function Callins:DownloadFailed(id, errorID) end
 ---@param id integer
 ---@param downloaded integer
 ---@param total integer
----@see [LuaHandle.cpp#L4475-L4481](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L4475-L4481)
+---@see [LuaHandle.cpp#L4481-L4487](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L4481-L4487)
 function Callins:DownloadProgress(id, downloaded, total) end
 
----@see [LuaHandle.cpp#L4599-L4599](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L4599-L4599)
+---@see [LuaHandle.cpp#L4605-L4605](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L4605-L4605)
 Script.NO_ACCESS_TEAM = -1
 
----@see [LuaHandle.cpp#L4601-L4601](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L4601-L4601)
+---@see [LuaHandle.cpp#L4607-L4607](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L4607-L4607)
 Script.ALL_ACCESS_TEAM = -2
 
 ---@return string name
----@see [LuaHandle.cpp#L4622-L4625](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L4622-L4625)
+---@see [LuaHandle.cpp#L4628-L4631](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L4628-L4631)
 function Script.GetName() end
 
 ---@return boolean synced
----@see [LuaHandle.cpp#L4633-L4636](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L4633-L4636)
+---@see [LuaHandle.cpp#L4639-L4642](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L4639-L4642)
 function Script.GetSynced() end
 
 ---@return boolean fullCtrl
----@see [LuaHandle.cpp#L4644-L4647](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L4644-L4647)
+---@see [LuaHandle.cpp#L4650-L4653](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L4650-L4653)
 function Script.GetFullCtrl() end
 
 ---@return boolean fullRead
----@see [LuaHandle.cpp#L4655-L4658](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L4655-L4658)
+---@see [LuaHandle.cpp#L4661-L4664](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L4661-L4664)
 function Script.GetFullRead() end
 
 ---@return TeamID teamID
----@see [LuaHandle.cpp#L4666-L4669](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L4666-L4669)
+---@see [LuaHandle.cpp#L4672-L4675](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L4672-L4675)
 function Script.GetCtrlTeam() end
 
 ---@return TeamID teamID
----@see [LuaHandle.cpp#L4677-L4680](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L4677-L4680)
+---@see [LuaHandle.cpp#L4683-L4686](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L4683-L4686)
 function Script.GetReadTeam() end
 
 ---@return AllyTeamID allyTeamID
----@see [LuaHandle.cpp#L4688-L4691](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L4688-L4691)
+---@see [LuaHandle.cpp#L4694-L4697](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L4694-L4697)
 function Script.GetReadAllyTeam() end
 
 ---@return TeamID teamID
----@see [LuaHandle.cpp#L4699-L4702](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L4699-L4702)
+---@see [LuaHandle.cpp#L4705-L4708](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L4705-L4708)
 function Script.GetSelectTeam() end
 
 ---@return integer? global
----@see [LuaHandle.cpp#L4710-L4713](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L4710-L4713)
+---@see [LuaHandle.cpp#L4716-L4719](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L4716-L4719)
 function Script.GetGlobal() end
 
 ---@return integer? registry
----@see [LuaHandle.cpp#L4724-L4727](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L4724-L4727)
+---@see [LuaHandle.cpp#L4730-L4733](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L4730-L4733)
 function Script.GetRegistry() end
 
 ---@param frameDelay integer
 ---@param func fun(...)
----@see [LuaHandle.cpp#L4744-L4748](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L4744-L4748)
+---@see [LuaHandle.cpp#L4750-L4754](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L4750-L4754)
 function Script.DelayByFrames(frameDelay, func) end
 
 ---@param name string
 ---@return nil
----@see [LuaHandle.cpp#L4794-L4798](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Lua/LuaHandle.cpp#L4794-L4798)
+---@see [LuaHandle.cpp#L4800-L4804](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Lua/LuaHandle.cpp#L4800-L4804)
 function Script.UpdateCallIn(name) end

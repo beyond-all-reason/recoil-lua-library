@@ -6,51 +6,51 @@
 -- ------------
 
 ---@type integer
----@see [Colour.cpp#L64-L64](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Rml/SolLua/bind/Colour.cpp#L64-L64)
+---@see [Colour.cpp#L64-L64](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Rml/SolLua/bind/Colour.cpp#L64-L64)
 ---@diagnostic disable-next-line: assign-type-mismatch
 RmlUi.Colourb.red = nil
 
 ---@type integer
----@see [Colour.cpp#L66-L66](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Rml/SolLua/bind/Colour.cpp#L66-L66)
+---@see [Colour.cpp#L66-L66](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Rml/SolLua/bind/Colour.cpp#L66-L66)
 ---@diagnostic disable-next-line: assign-type-mismatch
 RmlUi.Colourb.green = nil
 
 ---@type integer
----@see [Colour.cpp#L68-L68](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Rml/SolLua/bind/Colour.cpp#L68-L68)
+---@see [Colour.cpp#L68-L68](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Rml/SolLua/bind/Colour.cpp#L68-L68)
 ---@diagnostic disable-next-line: assign-type-mismatch
 RmlUi.Colourb.blue = nil
 
 ---@type integer
----@see [Colour.cpp#L70-L70](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Rml/SolLua/bind/Colour.cpp#L70-L70)
+---@see [Colour.cpp#L70-L70](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Rml/SolLua/bind/Colour.cpp#L70-L70)
 ---@diagnostic disable-next-line: assign-type-mismatch
 RmlUi.Colourb.alpha = nil
 
 ---@type [integer, integer, integer, integer]
----@see [Colour.cpp#L72-L72](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Rml/SolLua/bind/Colour.cpp#L72-L72)
+---@see [Colour.cpp#L72-L72](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Rml/SolLua/bind/Colour.cpp#L72-L72)
 ---@diagnostic disable-next-line: assign-type-mismatch
 RmlUi.Colourb.rgba = nil
 
 ---@type number
----@see [Colour.cpp#L84-L84](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Rml/SolLua/bind/Colour.cpp#L84-L84)
+---@see [Colour.cpp#L84-L84](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Rml/SolLua/bind/Colour.cpp#L84-L84)
 ---@diagnostic disable-next-line: assign-type-mismatch
 RmlUi.Colourf.red = nil
 
 ---@type number
----@see [Colour.cpp#L86-L86](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Rml/SolLua/bind/Colour.cpp#L86-L86)
+---@see [Colour.cpp#L86-L86](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Rml/SolLua/bind/Colour.cpp#L86-L86)
 ---@diagnostic disable-next-line: assign-type-mismatch
 RmlUi.Colourf.green = nil
 
 ---@type number
----@see [Colour.cpp#L88-L88](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Rml/SolLua/bind/Colour.cpp#L88-L88)
+---@see [Colour.cpp#L88-L88](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Rml/SolLua/bind/Colour.cpp#L88-L88)
 ---@diagnostic disable-next-line: assign-type-mismatch
 RmlUi.Colourf.blue = nil
 
 ---@type number
----@see [Colour.cpp#L90-L90](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Rml/SolLua/bind/Colour.cpp#L90-L90)
+---@see [Colour.cpp#L90-L90](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Rml/SolLua/bind/Colour.cpp#L90-L90)
 ---@diagnostic disable-next-line: assign-type-mismatch
 RmlUi.Colourf.alpha = nil
 
 ---@type [number, number, number, number]
----@see [Colour.cpp#L92-L92](https://github.com/beyond-all-reason/RecoilEngine/blob/6bcb5aeaf9/rts/Rml/SolLua/bind/Colour.cpp#L92-L92)
+---@see [Colour.cpp#L92-L92](https://github.com/beyond-all-reason/RecoilEngine/blob/793f507a11/rts/Rml/SolLua/bind/Colour.cpp#L92-L92)
 ---@diagnostic disable-next-line: assign-type-mismatch
 RmlUi.Colourf.rgba = nil
